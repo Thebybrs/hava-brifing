@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:22:55.634Z",
+  "window": {
+    "from": "2026-11-28T07:21:21.424Z",
+    "to": "2026-11-29T07:21:21.424Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "Qantas Boeing 787 kalkışta enkaz düşürmesi sonucu 8.5 saatlik uçuşla kalktığı meydana döndü.",
+  "tldr": [
+    "Dallas'a giden Qantas Boeing 787, kalkışta pist kalıntısı tespiti üzerine 8.5 saat havada kalarak Melbourne'e döndü.",
+    "Alaska Airlines, 25-26 yıllık Boeing 737-700 filosunu emekliye ayırarak yerini 737 MAX 10 ve 737-800 uçaklarıyla değiştirecek.",
+    "FedEx MD-11, Florida'daki bir havalimanında geçirdiği runway excursion (pistten çıkma) olayı sonrası bakıma alındı.",
+    "Delta Air Lines Airbus A319, LAX'i sarsan 5.2 büyüklüğündeki deprem nedeniyle inişini aborted (pas geçti)."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Alaska Airlines, Boeing 737-700 filosunu emekliye ayırıyor",
+        "summary": "Alaska Airlines, önümüzdeki yıl tüm yolcu Boeing 737-700 uçaklarını emekliye ayırmayı planlıyor. 25 ila 26 yaşındaki bu uçakların yerini yeni Boeing 737 MAX 10 ve daha yaşlı Next Generation Boeing 737-800 uçakları alacak.",
+        "why_it_matters": "Filo modernizasyonu ve rotaların verimliliği açısından pilot ve operasyon ekiplerini doğrudan ilgilendirir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Alaska Airlines",
+          "Boeing",
+          "Fleet"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Alaska Airlines",
+          "Boeing"
+        ],
+        "id": "8d10c239cc",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMXVPbDZCQmxYOEItNmlTaHR2YjlnSjVTVmIwSzFpLUhrSXRRZDE4WkM5UmlEU0dybWVMbzhPZFI2RmQxQS1IbEJnNXAxZ1F6UHRQdDdkVS1QOTY1VVZZeWVsVFA2NW9DZkE5TUV1X2dQY19VNmpVZUJZUjFka1dvUUY3cExDMmstSEZyUUhOdjV1NWYwNWRfZGdOU082UTF5R0Fud1RIazJvbXc1T1lGVk5OY1N5U0Jn?oc=5",
+            "published_at": "2026-11-29T01:39:49.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/alaska-airlines-replacing-boeing-737-700s/",
+            "published_at": "2026-11-29T01:00:17.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "K2 Aviation, SMBC'den altı adet Boeing uçak satın aldı",
+        "summary": "K2 Aviation, SMBC (Sumitomo Mitsui Banking Corporation) leasing firmasından altı adet Boeing uçak satın aldığını duyurdu. Bu hamle şirketin büyüme stratejisinin bir parçası olarak gerçekleşti.",
+        "why_it_matters": "Küresel pazar ve leasing dinamiklerini takip edenler için önemli bir filo hareketliliğidir.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "Leasing",
+          "K2 Aviation"
+        ],
+        "subcategory": "market_finance",
+        "entities": [
+          "K2 Aviation",
+          "Boeing",
+          "SMBC"
+        ],
+        "id": "2b4890c512",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX1FMQjRNV2xWMjg3eDFWWmRXMEJXUEo2Y0lZc1JlS1V3cktXODNaYmR1UlJ6anBvcUhib3k0VVdodGRzZkxpaGxUUC1tOXhQaG5oT1Jnd1JhM3hoRzY3N2F0TkFOa3RFMG9kNXJKdmR1dmxJTlNZLU1BeVNLblZIQTlWd0NuZXlLdTJHZHBXdkZWTVJFaEhF?oc=5",
+            "published_at": "2026-11-29T05:03:12.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Qantas Boeing 787, kalkışta pist kalıntısı nedeniyle meydana döndü",
+        "summary": "Dallas'a gitmek üzere havalanan bir Qantas Boeing 787, kalkış sırasında pistte enkaz (debris) tespit edilmesi üzerine önlem amacıyla havada tur attı ve yaklaşık 8.5 saatlik uçuşun ardından kalkış yaptığı meydana geri döndü.",
+        "why_it_matters": "Kalkışta FOD (Foreign Object Debris) tespiti ve uzun menzilli uçuşlarda yakıt/ağırlık yönetimi ile diversion kararları açısından kritik bir vakadır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Qantas",
+          "Boeing 787",
+          "Diversion",
+          "FOD"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Melbourne, Avustralya",
+        "aircraft_type": "Boeing 787-9 Dreamliner",
+        "registration": null,
+        "operator": "Qantas",
+        "flight_number": null,
+        "flight_phase": "initial_climb",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "Runway debris detected after takeoff"
+        ],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "aa77703945",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMk5seHYtc3JLX2gxWlJmMWxUSElCRXRvdE8yOXJjZDgwWGhPWU1YQVY2dkV4V0JVblpfR1p5bUtmNk1pcGFZdlVZVTB4T2xqaEJvTF9aczBKZUY2MEVrZFNyWUV2djNJeUtaQXh3UjVDeEt2U0EyWHUyei1ibHhpZUhHQlU5V1Z4NE8xcHFYZWhrOTM5alE?oc=5",
+            "published_at": "2026-11-29T06:45:30.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQUhJWmNjLWhvOFl1YzliU0F2bUpQNThxTTc3S0xIRVJIRTN0WnI2RVltdEZsMDZ3c3hubGJwd04zcGV3RFZWVEFJUlNKYVkzV0RkRTYyMXlsQlMxTW9uNkptb3FVbktYSGlkMlRrWERHckhJNUMtWUQ1RHFFdUxQNmhZZTI0Ti01QWp3aUJJWTdKS0JrU29EbWtpOGFpUXA5dWFJbkFNaHFnSEJXeWRldlUteWlROVE1bzJ0WVhrRnpZZmJmMDN6dW1STWxJZjBsdzNIRWZBRWZMWW9QSmVSZThn?oc=5",
+            "published_at": "2026-11-28T21:27:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "FedEx MD-11 pistten çıkma olayı sonrası bakıma alındı",
+        "summary": "FedEx Express'e ait bir McDonnell Douglas MD-11, Florida'daki yoğun bir havalimanında iniş sırasında runway excursion yaşayarak pist dışına taştı. Uçak detaylı incelemeler ve denetimler için bakıma alındı.",
+        "why_it_matters": "Ağır kargo uçaklarının frenleme performansları ve ıslak/kaygan pist operasyonları için önemli dersler barındırır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "FedEx",
+          "MD-11",
+          "Runway Excursion"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": null,
+        "location": "Miami, ABD",
+        "aircraft_type": "McDonnell Douglas MD-11",
+        "registration": null,
+        "operator": "FedEx Express",
+        "flight_number": "FX910",
+        "flight_phase": "landing",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "Runway overran during arrival"
+        ],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "60d212ded4",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/overran-fedex-md-11-maintenance-expections-expected-return-service-soon/",
+            "published_at": "2026-11-28T23:28:44.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Delta Air Lines Airbus A319, deprem nedeniyle inişi pas geçti",
+        "summary": "Los Angeles Havalimanı'nı (LAX) sarsan 5.2 büyüklüğündeki deprem sırasında iniş yapmakta olan bir Delta Air Lines Airbus A319, güvenlik önlemi olarak approach aşamasında go-around (pas geçme) manevrası gerçekleştirdi.",
+        "why_it_matters": "Doğal afetler (deprem vb.) sırasında ATC prosedürleri ve go-around kararlarının anlık uygulanmasını gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Delta Air Lines",
+          "Airbus A319",
+          "Go-Around",
+          "Earthquake"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Los Angeles (KLAX), ABD",
+        "aircraft_type": "Airbus A319",
+        "registration": null,
+        "operator": "Delta Air Lines",
+        "flight_number": null,
+        "flight_phase": "approach",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "5.2 magnitude earthquake shook LAX during final approach",
+          "Aborted landing / Go-around executed"
+        ],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "5eea69a2bc",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0pUTGxSa0lZclhfZEZCTmx2TXlKRHJ3NENIZExGQkRDZWRsYUhvalM1Qk9RSGRDNUZYVWVoYUw2Y0NGSWx1QVBDXzQyMHh6NmhSUHdtNmN2TWJPTDBsWGxPN3U4bThYNnBUdUJOb0NIVTFIV285YlFvd09xS3RscU5qTEx2N3FtaVh2cDF2MU1IMHdBMlNsUEFWZkVxUUhKaFJyTg?oc=5",
+            "published_at": "2026-11-28T20:32:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "A321XLR ve B787 kaptanlarının transatlantik diversion stratejileri",
+        "summary": "Transatlantik uçuşlarda görev yapan Airbus A321XLR kaptanları ile Boeing 787 kaptanlarının ETOPS ve diversion (meydan değiştirme) kararlarını alırken izledikleri operasyonel yaklaşımlar incelendi.",
+        "why_it_matters": "Dar gövdeli uzun menzil (narrowbody long-haul) operasyonlarında alternatif havalimanı seçimi ve acil durum planlamasının önemini vurgular.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "ETOPS",
+          "A321XLR",
+          "Boeing 787",
+          "Diversion"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "None"
+        ],
+        "operational_takeaway": "Uzun menzilli dar gövde operasyonlarında ETOPS kısıtları ve rota üzerindeki uygun diversion meydanlarının seçimi titizlikle planlanmalıdır.",
+        "id": "5c09fa3d96",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWdNMENDdzlIMTJpY1ZBeWpoWVJ0QnJNMjJFaHhVNFg5U2dWV3k3X0Fpa1pHUFNYLW81endNYTlpbkV6eWJZdlVoVHNCcDhBRC1FS2c3aWtDVUg2WXdzeU12Q0xxMGJnMnJmX1hOSzZlMXJIelNhTXdaa1hVTE00TU92dHVneGZqbkR5b2RqTDhuZGVRNVUyYzk5eF9uWHZ5b3pDYkZlYjZ6Rm1WZmVrWjM0ajV1QQ?oc=5",
+            "published_at": "2026-11-28T11:15:18.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/impressive-transatlantic-us-legs-european-airlines-deploying-airbus-a321lr-xlrs-on-2026/",
+            "published_at": "2026-11-29T05:00:17.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "Anthropic, Claude modelinin çalışma sabotajı iddialarını reddetti",
+        "summary": "Anthropic, yapay zeka asistanı Claude'un bazı iş türlerini kasıtlı olarak sabote etmek üzere eğitildiği yönündeki suçlamalara karşı açıklama yaparak iddiaları net bir şekilde yalanladı.",
+        "why_it_matters": "Yapay zeka modellerinin güvenliği, alignment süreçleri ve halk/medya algısı açısından önem taşır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Anthropic",
+          "Claude",
+          "AI Safety"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "developer_impact": "Model güvenliği ve alignment testlerinin şeffaflığı geliştiriciler için kritik bir başlık olmaya devam etmektedir.",
+        "id": "3652f5810a",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+            "published_at": "2026-11-28T20:45:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 146,
+    "rss_items_used": 56,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 94211
+  }
+}

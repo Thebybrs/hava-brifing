@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T07:44:13.374Z",
-  "latest": "2026-11-28",
+  "updated_at": "2026-11-29T07:22:55.638Z",
+  "latest": "2026-11-29",
   "briefings": [
+    {
+      "date": "2026-11-29",
+      "path": "2026-11-29.json",
+      "headline": "Qantas Boeing 787 kalkışta enkaz düşürmesi sonucu 8.5 saatlik uçuşla kalktığı meydana döndü.",
+      "counts": {
+        "commercial_aviation": 2,
+        "accidents_and_incidents": 3,
+        "piloting_and_ops": 1,
+        "ai_developments": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-11-29T07:22:55.634Z"
+    },
     {
       "date": "2026-11-28",
       "path": "2026-11-28.json",
