@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:14:05.322Z",
+  "window": {
+    "from": "2026-11-29T08:12:52.869Z",
+    "to": "2026-11-30T08:12:52.869Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "PAL Airbus A320 hidrolik arızası ve lastik patlaması yaşarken, FAA yeni A350 denetimleri önerdi.",
+  "tldr": [
+    "PAL Airbus A320 uçuş sırasında hidrolik arızası yaşadı ve inişte lastikleri patladı.",
+    "FAA, Airbus A350 modelleri için revize edilmiş yeni denetim teklifinde bulundu.",
+    "Boeing, 6,300 uçağı bulan teslim edilmemiş sipariş backlog'u ile zorluklar yaşıyor.",
+    "Amatör bir gökbilimci, Claude modelini kullanarak olası bir cüce gezegen adayı keşfetti."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Boeing’in 6,300 uçaklık dev sipariş backlog’u savunma sektörünü zorluyor",
+        "summary": "Boeing'in elinde bulunan 6,300 adetten oluşan teslim edilmemiş sipariş backlog'u, American savunma gruplarının Pentagon'un taleplerini karşılamada yaşadığı zorluklarla birlikte sektörün gündeminde yer alıyor. Üretim hatlarındaki yoğunluk ve tedarik zinciri dinamikleri, OEM'lerin kapasite yönetimini kritik hale getiriyor.",
+        "why_it_matters": "Tedarik zinciri darboğazları ve devasa backlog, teslimat tarihlerini ve havayolu filo planlamalarını doğrudan etkiler.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "backlog",
+          "production",
+          "defense"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "Pentagon"
+        ],
+        "id": "c5cbd04b95",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQMTZYeEFHczk5bjJ5UGdheW9mT2NBT2pETU8wNWxabkRVYklsRFdpLTZRd0g2Mm5DbEtuRklRa2pVY191WFZzZWZsbWNIOEttM29UMlFFOGxIWUF5a3RKMnpPTDk3dGJuSG5oYkRzanVvSzlFZGVidHQ1YzFubHFESy03Z2dvRTJfOFI4aDlOTHdLUXZHbE9falNzUlpsbTRibmxYVzNpazJaNy1aRlU5SFg2ak9QRk5wRTE4a1lPenhFWXpnRjk2WktYRWE5WXRUZWZSOFlFZ05tY3lqdGhJQkNCdHZYMTJQMlJmSXRRRzlndlp4LW1ObWtJdWNNTmo2OGw1RFFhZC1ONDFhcHFEM3RFaDhOc0lCcnNVbG40SzRWZ2xYclN2aUMzbUdnTUJ5S1VRejIxYU5EenlBMVZOUXhhcGFQSE1YRDNhNWxpcUNlU1piV3dYOGFHOTZ4TXlkOWdhanVyQmdqOXFlbFlmctIB8AJBVV95cUxQMTZYeEFHczk5bjJ5UGdheW9mT2NBT2pETU8wNWxabkRVYklsRFdpLTZRd0g2Mm5DbEtuRklRa2pVY191WFZzZWZsbWNIOEttM29UMlFFOGxIWUF5a3RKMnpPTDk3dGJuSG5oYkRzanVvSzlFZGVidHQ1YzFubHFESy03Z2dvRTJfOFI4aDlOTHdLUXZHbE9falNzUlpsbTRibmxYVzNpazJaNy1aRlU5SFg2ak9QRk5wRTE4a1lPenhFWXpnRjk2WktYRWE5WXRUZWZSOFlFZ05tY3lqdGhJQkNCdHZYMTJQMlJmSXRRRzlndlp4LW1ObWtJdWNNTmo2OGw1RFFhZC1ONDFhcHFEM3RFaDhOc0lCcnNVbG40SzRWZ2xYclN2aUMzbUdnTUJ5S1VRejIxYU5EenlBMVZOUXhhcGFQSE1YRDNhNWxpcUNlU1piV3dYOGFHOTZ4TXlkOWdhanVyQmdqOXFlbFlmcg?oc=5",
+            "published_at": "2026-11-30T05:14:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Airbus, Toulouse yatırımları ve US Space & Defense satışı ile yapılanıyor",
+        "summary": "Airbus, 600 milyon euro'yu aşan Toulouse yatırımları ve US Space & Defense biriminin Cerberus'a satışı ile ilgili stratejik adımlarını şekillendiriyor. Program lansman planları tedarik zincirini etkilerken, Airbus Corporate Helicopters da 10. yıl dönümüne yaklaşıyor.",
+        "why_it_matters": "Üreticinin endüstriyel ayak izindeki değişimler ve portföy optimizasyonu, küresel havacılık ekosistemini etkiler.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Toulouse",
+          "supply_chain",
+          "Cerberus"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "Cerberus"
+        ],
+        "id": "d148e7a99a",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMTc3MGJvRmdlUHlzejUxaVJMTlVETU9lSkpEV2x4ajZ2cUIzQk1PMDZKUkJjcTY1amlQLUtyRXRkMllwWk53NmctOUxPb0JRaUZoMGNESThYMzFBWXMyTzRHbjhIZ195TVRURDFCdkItN3psX2JhYm5kNmV5Y3hUX3lMUDZGLXNKcXF6Ry1FYl94Qlh1UmpkUTBMa0tPYld1M3JSU2lrcjQ0SnoyRGFPS192U01xYU5y?oc=5",
+            "published_at": "2026-11-30T07:27:44.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGdMM1BFRWdSakhmQ25YUEYxOXhZczFEN25aaEFnUl9hOUlUUjNQcWxmXzNTZG9sbUVHY29qeGVUVEQ1bUFIMFFTdng1TTlxdG9iSG5FWDNOaVVNRHhoek5IZm1BY3Q2WHRxbWZ6SFZBOV9CT3JCUWd4OTNnckU0MmREWHpuSzAyYnBjUm05MFV3d3VtaVY3bnBpU29aMDBmM2NhYkRIVlNkMHFXaDlrMkpidGhGWGYzcko3Wk5GeW5tUEtQdWNUcm5B?oc=5",
+            "published_at": "2026-11-30T05:00:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFJUdm1fWVV2RDdja0pSRzhsRmNkM2dQaFZjYlc3cURGYWozY0JfeHdGWnNQc0JmRmxwMHpSOHc1cVBUanZqelZ2cnhhYWxaWHVZbllUYzQtTUIyODZEM0pwMC1xcDFZR0JOdUozdWlVWVBNM3NtNzBZUklvR0NrNllRcjJoSi1Bd1cxVVphZ3E3Nnl2MU5NdWk1X3hWSHdxMUp2M0l3?oc=5",
+            "published_at": "2026-11-30T03:32:42.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTDY3aDh3WTYwcUNGQ0liUGMtNjdJTS05ZkI2Z0Y5MEViTDNjaW83cXJLUmNZbUJYdWJJa3VfSml6ckF2QnFhLXd3U3oxeDJITjcxQmQxNDdoU05iS3lMQUcxU2RKdjhqTkxJTjZUdnkycUIzWE9hVllUSFJoMkh6NV9zbGdaRTNzUUU1cnMxLW93TnJLX3ctanRHUV9GX0dUOHNCd0F6a2xXR3hkTVA2RHdUU1ZjU2s?oc=5",
+            "published_at": "2026-11-30T02:52:19.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Jetstar Airways, Melbourne-Singapur rotasını 2027'de sonlandıracak",
+        "summary": "Avustralyalı düşük maliyetli havayolu Jetstar Airways, Melbourne Havalimanı (MEL) ile Singapur Changi Havalimanı (SIN) arasındaki yaklaşık sekiz saatlik direkt uçuşlarını önümüzdeki yıl sonlandırma kararı aldı. Son uçuşun 30 Temmuz 2027'de yapılması planlanıyor.",
+        "why_it_matters": "Uzun menzilli düşük maliyetli operasyonlardaki rota optimizasyonları pazar dinamiklerini yansıtır.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "Jetstar",
+          "route_network",
+          "Melbourne",
+          "Singapore"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "Jetstar Airways",
+          "Melbourne Airport",
+          "Singapore Changi Airport"
+        ],
+        "id": "cbddacdb8b",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/jetstar-axes-8-hour-nonstop-route-from-australia/",
+            "published_at": "2026-11-30T07:59:18.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "PAL Airbus A320 hidrolik arızası sonrası inişte lastik patlattı",
+        "summary": "Philippine Airlines (PAL) işletmesindeki bir Airbus A320, 29 Kasım 2026 tarihinde gerçekleştirdiği uçuş sırasında hydraulic failure yaşadı. Uçağın iniş sırasında lastiklerinin patladığı (tyres burst on landing) rapor edildi.",
+        "why_it_matters": "Hidrolik sistemi arızalarının uçuş kontrol ve frenleme performansına etkileri açısından kritik bir vaka çalışmasıdır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "A320",
+          "hydraulic_failure",
+          "tyre_burst"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-11-29T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Airbus A320-214",
+        "registration": "RP-C8609",
+        "operator": "Philippine Airlines",
+        "flight_number": null,
+        "flight_phase": "landing",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "Hydraulic failure",
+          "Tyres burst on landing"
+        ],
+        "operational_findings": [
+          "Enroute hydraulic system degradation"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "8d8b2af04b",
+        "sources": [
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DWXJHTjhycmNVTzM0VGxsd3p2aFpLbFZoQk13YTBXWkJ2MnZmaXdmQWk0RTZPTW1GYUU5eWJTV3ZwWDVhTHJKOFFjRTA4aTZY?oc=5",
+            "published_at": "2026-11-29T18:34:58.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BbUQ0U2ZEMDRLLTZSN3JjZUtOQnl5dFhFQmViYWZjR29CLXhmdGcxNlEyN2RrZDVFb2RCdjJaQ0hMTV9kaWppZ2pRdTEtRllidElFWlln?oc=5",
+            "published_at": "2026-11-29T09:31:29.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA, Airbus A350 uçakları için revize edilmiş denetimler öneriyor",
+        "summary": "FAA, Airbus A350 filosu için revize edilmiş yeni denetim prosedürleri önererek 11 Ocak tarihine kadar havacılık endüstrisinden görüş talep etti. Benzer şekilde Airbus helikopterleri için de yeni kontrol teklifleri kamuoyuna duyuruldu.",
+        "why_it_matters": "EASA ve FAA AD/SIB süreçleri, filoların operasyonel uygunluğu ve airworthiness takibi açısından pilotlar ve mühendisler için elzemdir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "Airbus",
+          "A350",
+          "airworthiness",
+          "regulation"
+        ],
+        "subcategory": "regulation",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Filo operasyonlarında FAA ve EASA airworthiness direktiflerinin (AD) periyodik olarak takip edilmesi ve bakım planlamasına entegre edilmesi gereklidir.",
+        "id": "be57c9fa1c",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FaHgxZ0NVcUc2QUFTdWxKazNOT0xtUDYzaDY2eE5JQW9iZ1E1bzliRE5VSS1kaVh6VzMzaUppVl9zMDRjRThNZ0ZZTlVMX0dfMHFWMHB0bFhaZ1k4cElzRF9OSEV1dnlnSUZNYk10NlV1MEdvMmVoWVVqZUpsQQ?oc=5",
+            "published_at": "2026-11-29T14:19:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BOVNBMl9rWEdRRjBzYjJpMmJUZ0Nic0FJRWw0RGZEWkRUT0VrVU9jSkthWGF6ek9hcXB2T1F2YVpwVS1aelJrNkF2RTRDSmJiVFhYWVpZQ1pqNWhwZEc5VElIQkZ2b29JbkIycEw0U0RHU0E?oc=5",
+            "published_at": "2026-11-29T14:09:15.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Il-114-300 ıslak pist testlerinden geçerek operasyonel kabiliyetini artırıyor",
+        "summary": "Il-114-300 tipi uçak, operasyonel kabiliyetlerini genişletmek amacıyla ıslak pist (wet-runway) test süreçlerinden geçiyor. Testler, zorlu hava ve pist koşullarındaki performans sınırlarını belirlemeyi hedefliyor.",
+        "why_it_matters": "Islak pist kalkış/iniş performans testleri, düşük sürtünme katsayısına sahip yüzeylerde uçuş operasyon emniyeti açısından temel veriler sağlar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Il-114-300",
+          "wet_runway",
+          "testing",
+          "performance"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "Other"
+        ],
+        "operational_takeaway": "Islak pist operasyonlarında aquaplaning riskleri ve frenleme mesafesi hesaplamalarının güncel performans verilerine göre yapılması şarttır.",
+        "id": "de60a3d2f9",
+        "sources": [
+          {
+            "name": "FlightGlobal",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZzVUdja0p1TkZRU2lrZ3k1QktNb1BycktNcE4xd0N1N3RJa1UycmEwU3plV003SlBpU3BYSXBsUjRuMUpTcDlQbVp5SVhhaFFTbC1NRldNaTdEVmhpWWZ3M2RUd2lZamxPN3pDNU45ZFp5T29aV0d5TElhcm5pLVRFa3dqSXoxNUVpMFM2cUNiQnF5Wm1PVnREM25RVVRlcjZTaVFsaUl2MlVkUTNUVC05UWlDT291NTVJT1JobVpRYWgxOXRnT2tR?oc=5",
+            "published_at": "2026-11-30T07:45:37.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "Amatör gökbilimci Claude modelini kullanarak olası bir cüce gezegen keşfetti",
+        "summary": "Bir amatör gökbilimci, yapay zeka modeli Claude'u verileri analiz etmek için kullanarak olası bir cüce gezegen adayı keşfettiğini bildirdi. Bu gelişme, bilimsel araştırmalarda ve veri analizinde LLM'lerin rolünü bir kez daha gözler önüne serdi.",
+        "why_it_matters": "Büyük dil modellerinin karmaşık veri setlerinin analizinde araştırma aracı olarak kullanılabilirliğini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Claude",
+          "AI",
+          "research",
+          "astronomy"
+        ],
+        "subcategory": "research",
+        "entities": [
+          "Claude",
+          "Scientific American"
+        ],
+        "developer_impact": "LLM'lerin özel veri analitiği ve araştırma asistanlığı rollerinde yüksek doğrulukla çalışabildiğini doğrular.",
+        "id": "f376c1ca66",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+            "published_at": "2026-11-29T23:39:37.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Google Gemini kullanımına bağlı Google hesap askıya almaları tartışılıyor",
+        "summary": "Hacker News topluluğunda, Google kullanıcılarının Gemini modelini kullanımları sonrasında hesaplarının askıya alındığına dair iddialar ve tartışmalar geniş yankı uyandırdı. Geliştiriciler ve kullanıcılar platform politikaları konusunda endişelerini dile getirdi.",
+        "why_it_matters": "Bulut tabanlı AI servislerinin kullanım şartları ve otomatik güvenlik filtrelerinin geliştiriciler üzerindeki operasyonel etkilerini gösterir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "Gemini",
+          "Google",
+          "policy_safety"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "Google",
+          "Gemini"
+        ],
+        "developer_impact": "API ve tüketici düzeyindeki AI araçlarının kullanım şartlarının ve güvenlik politikalarının yakından takip edilmesi gerektiğini hatırlatır.",
+        "id": "17d66eb059",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+            "published_at": "2026-11-29T14:01:07.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 159,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 72454
+  }
+}
