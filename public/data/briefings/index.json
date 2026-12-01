@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T08:37:40.547Z",
+  "updated_at": "2026-12-01T09:01:29.582Z",
   "latest": "2026-12-01",
   "briefings": [
     {
       "date": "2026-12-01",
       "path": "2026-12-01.json",
-      "headline": "Incident Airbus A320-214 G-EZWB, Monday 30 November 2026 - Aviation Safety Network",
+      "headline": "FAA, Pratt & Whitney motor riski nedeniyle Airbus A220 donan sis kalkışlarını yasakladı.",
       "counts": {
-        "commercial_aviation": 6,
-        "accidents_and_incidents": 5,
-        "piloting_and_ops": 0,
-        "ai_developments": 5
+        "commercial_aviation": 2,
+        "accidents_and_incidents": 3,
+        "piloting_and_ops": 1,
+        "ai_developments": 2
       },
       "has_fatal_accident": false,
-      "max_importance": 4,
-      "generated_at": "2026-12-01T08:37:40.540Z"
+      "max_importance": 5,
+      "generated_at": "2026-12-01T09:01:29.577Z"
     },
     {
       "date": "2026-11-30",

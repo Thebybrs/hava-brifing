@@ -1,174 +1,89 @@
 {
   "schema_version": 1,
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T08:37:40.540Z",
+  "generated_at": "2026-12-01T09:01:29.577Z",
   "window": {
-    "from": "2026-11-30T08:35:48.969Z",
-    "to": "2026-12-01T08:35:48.969Z"
+    "from": "2026-11-30T09:00:05.612Z",
+    "to": "2026-12-01T09:00:05.612Z"
   },
-  "model": "rss-fallback",
-  "headline": "Incident Airbus A320-214 G-EZWB, Monday 30 November 2026 - Aviation Safety Network",
+  "model": "gemini-flash-lite-latest",
+  "headline": "FAA, Pratt & Whitney motor riski nedeniyle Airbus A220 donan sis kalkışlarını yasakladı.",
   "tldr": [
-    "Incident Airbus A320-214 G-EZWB, Monday 30 November 2026 - Aviation Safety Network",
-    "FAA Bans Airbus A220 Takeoffs in Freezing Fog Over Pratt & Whitney Engine Stall Risk - Avi-Go",
-    "Boeing 777-9 Entry Into Service Now Expected in 2027, Over 13 Years After Launch - Avi-Go",
-    "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "Incident Airbus A321-252NX VT-ILV, Monday 30 November 2026 - Aviation Safety Network"
+    "FAA, Pratt & Whitney motor stall riski nedeniyle Airbus A220 uçaklarının freezing fog koşullarında kalkışını yasakladı.",
+    "EasyJet uçuşunda Edinburgh inişi sırasında burun tekerleği ayrılması yaşandı, uçak güvenli şekilde durdu.",
+    "THY, 2027'de Crystal Business ve 2028'de Premium Economy kabin sınıflarını tanıtmaya hazırlanıyor.",
+    "Anthropic, sonraki AI modelinin ön eğitimini altı hafta erteledi ve regülasyon çağrısı yaptı."
   ],
   "categories": {
     "commercial_aviation": [
       {
-        "headline": "FAA Bans Airbus A220 Takeoffs in Freezing Fog Over Pratt & Whitney Engine Stall Risk - Avi-Go",
-        "summary": "FAA Bans Airbus A220 Takeoffs in Freezing Fog Over Pratt & Whitney Engine Stall Risk Avi-Go",
-        "why_it_matters": "Airbus News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "headline": "THY'den Kabin Yatırımları: Crystal Business ve Premium Economy",
+        "summary": "Türk Hava Yolları, yeni kabin yatırımları kapsamında Crystal Business sınıfını 2027 yılında, Premium Economy sınıfını ise 2028 yılında yolcularıyla buluşturacağını açıkladı. Ayrıca kurum, yeni filo planlamaları ve uzun menzilli hat hedefleri üzerinde çalışıyor.",
+        "why_it_matters": "THY'nin ürün ve kabin konfigürasyonundaki bu değişimler, uzun menzilli operasyon stratejilerini ve pazar konumlandırmasını doğrudan etkiler.",
         "importance": 4,
-        "confidence": "preliminary",
+        "confidence": "confirmed",
         "tags": [
-          "aviation",
-          "Airbus",
-          "FAA",
-          "rss_fallback"
+          "THY",
+          "Cabin",
+          "Fleet",
+          "Business"
         ],
-        "subcategory": "airbus",
+        "subcategory": "airline_fleet",
         "entities": [
+          "Turkish Airlines",
           "Airbus",
-          "FAA"
+          "Boeing"
         ],
-        "id": "dc06686f7c",
+        "id": "2fe68d0dca",
         "sources": [
           {
-            "name": "Airbus News (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOZ3lzbEpwZ1l6eWlTdU5OWDFuTGZmVEN2REtCY3o1R1RMSFFWUWZfTllrYkxtNEhRdDVPNWJnak5Gc0U3X3hXSm41MWZlaHBhOGl2cE9nNXIxQ2RvRHhHWWpyZTA4Sk9YTUtiWnA0d09zVXc?oc=5",
-            "published_at": "2026-12-01T08:12:15.000Z",
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0pfOGRTa1hGWVdFeU10MmVkM3RBSHozNGZIUTM2aFI2OU5YYnFBcjRiNFhJdHg1dkRjV0xidWF2Q3NxSE82M01MbXdoQVVUckY0Ml9nZ1dwWWUtUE5YaG5zanJPSjJsV1BKdWYzcV9nTnhZZFRmc0h4bnNKR25GX3JfMnF2ZkctR2ZDQ0VRSDB1eTRKTkRCQnZMMnFaWE9qZDV1U3dB?oc=5",
+            "published_at": "2026-11-30T20:58:32.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd2NMQS1jd3Ytbkc0Z3g3QWZGT3pHcWlXUXVkLUFnVlZYSHdDNkM3V1o1TndUOUl1eE0tdlB5X1hVTmFEWWJVOU9Bclk3U3l0cUplbV95WmRxbmVZVlBFLTlJaTB5eVBEYlY4YTdrMThHVUhLSTBRcmZId2xxNVFKSjlGRDVDSi1oLUZkMVA0ejVIdzBXWk9zdQ?oc=5",
+            "published_at": "2026-11-30T19:40:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVzV1UlRWdEJlWElxSUtxanNvX21lT0FPUUhoaEJiOXJITE9vdktIRFc2UVBXRF9UWncxNHo4X0dubGRlVVN5WWRfRGdleUJPdk5jVHlCREYxd2J3UDlFSk9ILXdpY0RQUnRESXJYYzlJQlYtU1FTeGtrcGtmSV80dTMwNExVSW1FZF9rWlRtRGUxYTg?oc=5",
+            "published_at": "2026-11-30T17:27:32.000Z",
             "origin": "rss"
           }
         ]
       },
       {
-        "headline": "Boeing 777-9 Entry Into Service Now Expected in 2027, Over 13 Years After Launch - Avi-Go",
-        "summary": "Boeing 777-9 Entry Into Service Now Expected in 2027, Over 13 Years After Launch Avi-Go",
-        "why_it_matters": "Boeing News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "headline": "Boeing 777X Teslimatları 2027'ye Ertelendi",
+        "summary": "Boeing 777-9 modelinin Entry Into Service (hizmete giriş) takviminin 2027 yılına kaydığı bildirildi. Proje, lansmanından bu yana geçen uzun yıllar ve çeşitli gecikmelerin ardından geniş gövde pazarındaki rekabeti şekillendirmeye devam ediyor.",
+        "why_it_matters": "Geniş gövde uçak pazarındaki tedarik zinciri ve havayolu filo planlamaları bu gecikmeden doğrudan etkilenmektedir.",
         "importance": 4,
-        "confidence": "preliminary",
+        "confidence": "confirmed",
         "tags": [
-          "aviation",
           "Boeing",
-          "rss_fallback"
+          "777X",
+          "Widebody"
         ],
         "subcategory": "boeing",
         "entities": [
-          "Boeing"
+          "Boeing",
+          "Boeing 777-9"
         ],
-        "id": "3f180eb857",
+        "id": "27fb98b88a",
         "sources": [
           {
             "name": "Boeing News (GNews)",
             "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZXlXWE9xeGN3WXYtU1hQTURyOE5va2gzTWxXcmJhazRYR05fQWZfY0xWRlRadXNfZzJDTlRRcUxUcW5VYURNWEZMMFRnRzJlV2pUYnlBdThxMk5xMDN6TUxTOC1hc0pqSklZWHkxQ3VuLUU?oc=5",
             "published_at": "2026-12-01T08:12:13.000Z",
             "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Boeing to build 15 additional US Air Force KC-46A tankers - Aerospace Manufacturing and Design",
-        "summary": "Boeing to build 15 additional US Air Force KC-46A tankers Aerospace Manufacturing and Design",
-        "why_it_matters": "Boeing News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "aviation",
-          "Boeing",
-          "rss_fallback"
-        ],
-        "subcategory": "boeing",
-        "entities": [
-          "Boeing"
-        ],
-        "id": "1abc6ac400",
-        "sources": [
+          },
           {
             "name": "Boeing News (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFZLWWttWE90dkZ4cFNmZWQ0OWdTcUJsYUZvdkIzMUxNMjdKMEJkUFZ4V0l2YWRXRGxIOEFWNEtyMndDQjZIaWhGODZfMDJwRjN0RlpmRVVJOTZJbnhFMk54T2xpT0VKbTJwSEZQbFBCNXg0Z29PeGw4aGJkdHlXSm90bUdCamE4dUVFQ0NnN2pEYXJDdFpaT2M3Sk9XQnNXZjdmamhGZEY1RF9t?oc=5",
-            "published_at": "2026-12-01T07:00:00.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "FAA Fast-Tracks Ban On Airbus A220 Takeoffs In Freezing Fog Over Engine Stall Risk - Simple Flying",
-        "summary": "FAA Fast-Tracks Ban On Airbus A220 Takeoffs In Freezing Fog Over Engine Stall Risk Simple Flying",
-        "why_it_matters": "Airbus News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "aviation",
-          "Airbus",
-          "FAA",
-          "rss_fallback"
-        ],
-        "subcategory": "airbus",
-        "entities": [
-          "Airbus",
-          "FAA"
-        ],
-        "id": "edfd11b25c",
-        "sources": [
-          {
-            "name": "Airbus News (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON0Z2RGlQbkdzUG16dnZRdFdydG1pTjBzR3ZKaFVzdW5TdkVLWVkzT3dDZWNYanJwdDE0aXk3SjYtQy0zM1Y3cXZyc0txZFczTVMtOVdyazJlMHV5WkJfakQ5VDk5ZEEzaEw0YWxPc0paZ3luUm9yNW56VHhFRnc5ODdrY2NLQQ?oc=5",
-            "published_at": "2026-12-01T06:49:55.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "THY’nin Yeni Airbus A321neo Uçağı Hamburg’da Görüntülendi - HavaSosyalMedya",
-        "summary": "THY’nin Yeni Airbus A321neo Uçağı Hamburg’da Görüntülendi HavaSosyalMedya",
-        "why_it_matters": "Türk Hava Yolları / THY (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "aviation",
-          "Airbus",
-          "THY",
-          "rss_fallback"
-        ],
-        "subcategory": "airbus",
-        "entities": [
-          "Airbus",
-          "THY"
-        ],
-        "id": "ff290e0a76",
-        "sources": [
-          {
-            "name": "Türk Hava Yolları / THY (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWIydlFnZGlyODR5WDV6ZDNKc0lCcUtMdTVEVEpZY1dnWlZmQ2tBRlFYSmFGS0dwZ0lZUFhQTnZsREJFekd3UHJneDNJSVIzUmNDV0FJM0t5bTBaNWx4Y3R2Tm85X3NZY0lxX3hmVWx4MFN6UE5vVEZhaFg5RXJJM2tjSmozQlltc0JMbA?oc=5",
-            "published_at": "2026-12-01T06:30:07.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Boeing MQ-28 Ghost Bat Executes First Air-To-Ground Strike - TradingView",
-        "summary": "Boeing MQ-28 Ghost Bat Executes First Air-To-Ground Strike TradingView",
-        "why_it_matters": "Boeing News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "aviation",
-          "Boeing",
-          "rss_fallback"
-        ],
-        "subcategory": "boeing",
-        "entities": [
-          "Boeing"
-        ],
-        "id": "ec65813589",
-        "sources": [
-          {
-            "name": "Boeing News (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUFlJSEs0d3dOS3ZSV1Jzc3lwQWpIRVB4eDRoX1gxTG9BUXBVN3RqNkRtUlZ6VTgyc21iRGluOUhTV2UtU1BqNXpyTGQ5T2poN0lUSHJkNU9lWmNjbVU2TG1EWHllSEpFOHJJY01sak1MSmROaXJLVy1VOTBVMi1EY1U0SE83c3V1VGZxUVh4b3M5eHpNNXFMSG5sVkVPNS0wRU9DQXNhd2dNbkNRWVpJZXNrZFl3UHA4TC04MDdFVTdiQVZtYnBv?oc=5",
-            "published_at": "2026-12-01T06:14:00.000Z",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdXIweFcwNXo3amRObE9Lel9vZkVmMkFXc2xiamM4NGxaUWpHOE5UVk1GUWc1TlR1eUZYWVN4UzBzUFA3Y2JYVHRkN0l2N2hYTjZTY2Y4X0lLeU1Ycll0TW91eklIQ2dlbnoydV80S21RN2tNY2lzTDk2U0I2dG5ZT2cyWQ?oc=5",
+            "published_at": "2026-12-01T06:00:18.000Z",
             "origin": "rss"
           }
         ]
@@ -176,34 +91,50 @@
     ],
     "accidents_and_incidents": [
       {
-        "headline": "Incident Airbus A320-214 G-EZWB, Monday 30 November 2026 - Aviation Safety Network",
-        "summary": "Incident Airbus A320-214 G-EZWB, Monday 30 November 2026 Aviation Safety Network",
-        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
+        "headline": "EasyJet Airbus A320 Edinburgh'da Burun Tekerleği Arızası Yaşadı",
+        "summary": "EasyJet işletmesindeki bir Airbus A320-214 uçağı (tescil G-EZWB), 30 Kasım 2026 tarihinde Edinburgh Havalimanı'na inişi sırasında havadayken burun tekerleğinin ayrılması olayını yaşadı. Olay sonrası uçak güvenli iniş gerçekleştirirken, yolculara hazırlık yapılması uyarısı verildi.",
+        "why_it_matters": "İniş takımı bütünlüğü ve hidrolik/mekanik sistem arızaları açısından incelenmesi gereken ciddi bir olaydır.",
         "importance": 4,
         "confidence": "preliminary",
         "tags": [
-          "accidents",
-          "safety",
-          "Airbus",
-          "rss_fallback"
+          "EasyJet",
+          "A320",
+          "LandingGear",
+          "Edinburgh"
         ],
-        "occurrence_class": "incident",
-        "occurred_at_utc": "2026-11-30T14:35:53.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
-        "registration": null,
-        "operator": null,
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-11-30T20:56:00Z",
+        "location": "Edinburgh (EGPH), United Kingdom",
+        "aircraft_type": "Airbus A320-214",
+        "registration": "G-EZWB",
+        "operator": "EasyJet",
         "flight_number": null,
-        "flight_phase": "unknown",
+        "flight_phase": "landing",
         "occupants": null,
         "fatalities": null,
         "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
+        "technical_findings": [
+          "Nosewheel detached in flight"
+        ],
+        "operational_findings": [
+          "Landing at Edinburgh Airport"
+        ],
         "investigation_status": "ongoing",
-        "investigating_authority": null,
-        "id": "c0d3428e0b",
+        "investigating_authority": "AAIB",
+        "id": "a86ae09e8e",
         "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDRMTTNjLWFjbWxBeDJkVzNYZ0JCVjB0ekdpSXh5TUV6c2FEeHctYXpVd21LcDdnVDdkejZ2aTkyRmp0cXUyQldmTFpjdVZYbmJNMm8tOGFYdlNHdW5DRmhtS3hDNENZZXptWGNNWEgxS28tTG5JRnRBX1Z5dE5fRlU3NXNLSlJna1F5RTNBZVRzVHNLM2RYZGdfUmdlcjdrRmtPUkYyOGgxT2VYdktRRlhMWUQ0QjdtdVlBSjJ3T3pVX0ZNMTlYOGdON3p2MTRDX2ppOGsyZloyeEtLbTc3Nm5lRGNlSUk?oc=5",
+            "published_at": "2026-11-30T21:17:22.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLQnJPT3lJU3VCNGhYdWpuOEN0UGJfcmk3aFVTTnRobk5SemJwWGxPMUQ3ZGxpM0JBelNha1ZnMTdTQXZsX3FoYlBGUU9RQUtuRG9oa3dudHY?oc=5",
+            "published_at": "2026-11-30T20:56:34.000Z",
+            "origin": "rss"
+          },
           {
             "name": "Aviation Safety Network",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Ul9JV0VmeGlIMG4ydnN4OE5mRmRwYmVwWXBtYnQ1MGdBZFRNWi1OYmNNSEV3V2kzeGtlUTFvWklFZkIyclVNb3RLUTVxN0lVR1BPVVpn?oc=5",
@@ -213,144 +144,36 @@
         ]
       },
       {
-        "headline": "Incident Airbus A321-252NX VT-ILV, Monday 30 November 2026 - Aviation Safety Network",
-        "summary": "Incident Airbus A321-252NX VT-ILV, Monday 30 November 2026 Aviation Safety Network",
-        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
+        "headline": "LATAM Brasil Airbus A321neo Motor Durdurma Olayı Yaşadı",
+        "summary": "LATAM Brasil şirketine ait bir Airbus A321neo (A21N) uçağı, 30 Kasım 2026'da Sao Luis kalkışı sonrasında uçuş esnasında motor durdurma (engine shut down in flight) durumu ile karşılaştı. Uçak güvenli prosedürleri uygulayarak operasyonu tamamladı.",
+        "why_it_matters": "Tek motorlu uçuş prosedürleri (ETOPS/EDTO dışı hatlar) ve FADEC/motor güvenilirliği açısından kritik bir olaydır.",
         "importance": 4,
         "confidence": "preliminary",
         "tags": [
-          "accidents",
-          "safety",
-          "Airbus",
-          "rss_fallback"
+          "LATAM",
+          "A321neo",
+          "EngineFailure"
         ],
-        "occurrence_class": "incident",
-        "occurred_at_utc": "2026-11-30T10:52:35.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-11-30T20:56:34Z",
+        "location": "Sao Luis, Brazil",
+        "aircraft_type": "Airbus A321-252NX",
         "registration": null,
-        "operator": null,
+        "operator": "LATAM Brasil",
         "flight_number": null,
-        "flight_phase": "unknown",
+        "flight_phase": "climb",
         "occupants": null,
         "fatalities": null,
         "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
-        "investigation_status": "ongoing",
-        "investigating_authority": null,
-        "id": "292ab7bdf1",
-        "sources": [
-          {
-            "name": "Aviation Safety Network",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EdkFfWUhUUUhHYTdCdlp1NjNWVjN3SnVRVUltZW1NMmpxRjNYQ2F2YnY1VlYxelJCdFdaTW0tSE5rT3RYVDR1WENkSWNyZnhVUWtDdnVB?oc=5",
-            "published_at": "2026-11-30T10:52:35.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Incident Candair CRJ-200LR N471CA, Monday 30 November 2026 - Aviation Safety Network",
-        "summary": "Incident Candair CRJ-200LR N471CA, Monday 30 November 2026 Aviation Safety Network",
-        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "accidents",
-          "safety",
-          "Aviation Safety Network",
-          "rss_fallback"
+        "technical_findings": [
+          "Engine shut down in flight"
         ],
-        "occurrence_class": "incident",
-        "occurred_at_utc": "2026-12-01T08:14:44.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
-        "registration": null,
-        "operator": null,
-        "flight_number": null,
-        "flight_phase": "unknown",
-        "occupants": null,
-        "fatalities": null,
-        "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
-        "investigation_status": "ongoing",
-        "investigating_authority": null,
-        "id": "4adb584be7",
-        "sources": [
-          {
-            "name": "Aviation Safety Network",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44REdoRmV5M19BYkJRcDUySzMxQ0NITGJ0SS10Uk9sOG4wbFJSMXBJejNYTkgwUGZBQ1FaY1FFOVRnaGtnTE9ZSVRWRTdRbGtWYk9ITGFn?oc=5",
-            "published_at": "2026-12-01T08:14:44.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Incident: Easyjet A320 at Edinburgh on Nov 30th 2026, dropped nosewheel in flight - The Aviation Herald",
-        "summary": "Incident: Easyjet A320 at Edinburgh on Nov 30th 2026, dropped nosewheel in flight The Aviation Herald",
-        "why_it_matters": "The Aviation Herald kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "accidents",
-          "safety",
-          "The Aviation Herald",
-          "rss_fallback"
+        "operational_findings": [
+          "In-flight emergency procedure executed"
         ],
-        "occurrence_class": "incident",
-        "occurred_at_utc": "2026-11-30T20:56:34.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
-        "registration": null,
-        "operator": null,
-        "flight_number": null,
-        "flight_phase": "unknown",
-        "occupants": null,
-        "fatalities": null,
-        "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
         "investigation_status": "ongoing",
         "investigating_authority": null,
-        "id": "ef50850b0f",
-        "sources": [
-          {
-            "name": "The Aviation Herald",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLQnJPT3lJU3VCNGhYdWpuOEN0UGJfcmk3aFVTTnRobk5SemJwWGxPMUQ3ZGxpM0JBelNha1ZnMTdTQXZsX3FoYlBGUU9RQUtuRG9oa3dudHY?oc=5",
-            "published_at": "2026-11-30T20:56:34.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Incident: LATAM Brasil A21N at Sao Luis on Nov 30th 2026, engine shut down in flight - The Aviation Herald",
-        "summary": "Incident: LATAM Brasil A21N at Sao Luis on Nov 30th 2026, engine shut down in flight The Aviation Herald",
-        "why_it_matters": "The Aviation Herald kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "accidents",
-          "safety",
-          "The Aviation Herald",
-          "rss_fallback"
-        ],
-        "occurrence_class": "incident",
-        "occurred_at_utc": "2026-11-30T20:56:34.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
-        "registration": null,
-        "operator": null,
-        "flight_number": null,
-        "flight_phase": "unknown",
-        "occupants": null,
-        "fatalities": null,
-        "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
-        "investigation_status": "ongoing",
-        "investigating_authority": null,
-        "id": "114fe22f52",
+        "id": "e1cd273d72",
         "sources": [
           {
             "name": "The Aviation Herald",
@@ -359,131 +182,145 @@
             "origin": "rss"
           }
         ]
+      },
+      {
+        "headline": "Indigo Airbus A321neo Srinagar'da Touchdown Zone Öncesi Temas Yaşadı",
+        "summary": "Indigo şirketine ait bir Airbus A321neo uçağı, 30 Kasım 2026 tarihinde Srinagar Havalimanı'na inişi sırasında belirlenen touchdown zone bölgesinden önce piste temas etti.",
+        "why_it_matters": "Stabilized approach kriterleri ve yere yaklaşma dinamiklerinin izlenmesi açısından önem taşır.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "Indigo",
+          "A321neo",
+          "HardLanding"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-11-30T17:10:17Z",
+        "location": "Srinagar, India",
+        "aircraft_type": "Airbus A321-252NX",
+        "registration": null,
+        "operator": "Indigo",
+        "flight_number": null,
+        "flight_phase": "landing",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "Touchdown before touchdown zone"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "f398f1f1e0",
+        "sources": [
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwOTJ0aDFIUlZlRDJXeUtsR1B4Ri1VNkVkQWI4NWVWQXlCMEJLTmJRcnZHWUp4aHhuaFpOQmpiNHpoekNVNEE5d0lhdVhobjlv?oc=5",
+            "published_at": "2026-11-30T17:10:17.000Z",
+            "origin": "rss"
+          }
+        ]
       }
     ],
-    "piloting_and_ops": [],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA'den Airbus A320 Ailesi / A220 Donan Sis Kalkış Yasağı Tedbiri",
+        "summary": "FAA, Pratt & Whitney motor stall riski gerekçesiyle Airbus A220 uçaklarının donan sis (freezing fog) koşullarında kalkış yapmasını yasaklayan acil regülasyon ve kısıtlama adımları attı.",
+        "why_it_matters": "Meteorolojik kısıtlamaların motor operasyonlarına doğrudan etkisini gösteren kritik bir operasyonel güvenlik bültenidir.",
+        "importance": 5,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "A220",
+          "FreezingFog",
+          "SafetyAlert"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Düşük sıcaklık ve sis kombinasyonlarında (freezing fog) motor stall riskine karşı FCOM/QRH limitlerinin ve hava durumu raporlarının titizlikle incelenmesi şarttır.",
+        "id": "dcdf86285f",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOZ3lzbEpwZ1l6eWlTdU5OWDFuTGZmVEN2REtCY3o1R1RMSFFWUWZfTllrYkxtNEhRdDVPNWJnak5Gc0U3X3hXSm41MWZlaHBhOGl2cE9nNXIxQ2RvRHhHWWpyZTA4Sk9YTUtiWnA0d09zVXc?oc=5",
+            "published_at": "2026-12-01T08:12:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON0Z2RGlQbkdzUG16dnZRdFdydG1pTjBzR3ZKaFVzdW5TdkVLWVkzT3dDZWNYanJwdDE0aXk3SjYtQy0zM1Y3cXZyc0txZFczTVMtOVdyazJlMHV5WkJfakQ5VDk5ZEEzaEw0YWxPc0paZ3luUm9yNW56VHhFRnc5ODdrY2NLQQ?oc=5",
+            "published_at": "2026-12-01T06:49:55.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFlETjFHcVd1YThVM21EUm42LThBTlAzQ3BkaWRTS2VPNWpVRlRvN3NVNDVrVDNWLUNaMERYelhLUl80Tmg4MmNfQTZDejZOVzNOYWFXd0JDdjI0bUpTaDdKT0dmUzV3V2dfazIybS05dE1nUVlmMzdhdjM3V21pZXk5TVFmaWZQQlE3YkZNMDNRQQ?oc=5",
+            "published_at": "2026-12-01T04:46:02.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXBjanhxanQ0UmY0ZDJzV1pDUDRYb1A2blJlYWtJc25VWC0yLXdCaDBqRzVVcnRLYmFNelZYUk41SmNfaUhlSkh3Z1V0bGR4WmI5R1FoclZiVHZhRVYxcFNTMHMxaGI0ZG5QWERuQ1ZodjRYR0FIb3Y5T3FfblRiX3NsTVdmVG1sNXpQcHB1UTdPQnZjNng4R1I1MlplMjJwWThJTi1CMVdrTUpTQ3JB?oc=5",
+            "published_at": "2026-12-01T04:30:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
     "ai_developments": [
       {
-        "headline": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-        "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-        "why_it_matters": "TechCrunch AI kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
-        "importance": 3,
-        "confidence": "preliminary",
+        "headline": "Anthropic Model Eğitimini Ertelerken Regülasyon Çağrısı Yaptı",
+        "summary": "Anthropic, sonraki öncü AI modelinin pretraining sürecini altı hafta ertelediğini duyururken, yapay zeka gelişim hızının yavaşlatılması için yasal düzenlemeler yapılması çağrısında bulundu.",
+        "why_it_matters": "Sektördeki güvenlik standartları ve endüstri liderlerinin yapay zeka güvenliği konusundaki politika yaklaşımları açısından önem taşır.",
+        "importance": 4,
+        "confidence": "confirmed",
         "tags": [
-          "ai",
-          "rss_fallback"
+          "Anthropic",
+          "Safety",
+          "Policy",
+          "LLM"
         ],
-        "subcategory": "product_launch",
+        "subcategory": "policy_safety",
         "entities": [
-          "TechCrunch AI"
+          "Anthropic"
         ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "5a7d23eea4",
+        "developer_impact": "Model sürüm takvimlerinde olası gecikmeler ve güvenlik denetimlerinin sıkılaşması beklenmektedir.",
+        "id": "ceb15ceb24",
         "sources": [
           {
             "name": "TechCrunch AI",
-            "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-            "published_at": "2026-12-01T08:30:00.000Z",
+            "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+            "published_at": "2026-11-30T15:59:45.000Z",
             "origin": "rss"
           }
         ]
       },
       {
-        "headline": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-        "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-        "why_it_matters": "TechCrunch AI kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
+        "headline": "Google ve Molecule.one Yapay Zeka ile Kimyasal Keşif Yaptı",
+        "summary": "Google ve Molecule.one, yapay zeka destekli yeni kimyasal keşif yöntemleriyle ticari açıdan önemli bir kimyasal reaksiyonun bulunduğunu açıkladı. Bu gelişme, otomatik laboratuvarların ilaç keşfi ve malzeme bilimine olan etkisini artırıyor.",
+        "why_it_matters": "Bilimsel araştırmalarda yapay zeka ajanlarının rolünün somut bir örneğidir.",
         "importance": 3,
-        "confidence": "preliminary",
+        "confidence": "confirmed",
         "tags": [
-          "ai",
-          "rss_fallback"
+          "Google",
+          "DeepMind",
+          "Chemistry",
+          "Research"
         ],
-        "subcategory": "product_launch",
+        "subcategory": "research",
         "entities": [
-          "TechCrunch AI"
+          "Google",
+          "Molecule.one"
         ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "853517004c",
+        "developer_impact": "Bilimsel hesaplama ve otomasyon araçları geliştirenler için yeni iş akışı olanakları sunar.",
+        "id": "d4f4fe00b8",
         "sources": [
           {
             "name": "TechCrunch AI",
-            "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-            "published_at": "2026-12-01T08:00:00.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Credit grants - OpenAI Platform - OpenAI Platform",
-        "summary": "Credit grants - OpenAI Platform OpenAI Platform",
-        "why_it_matters": "OpenAI News kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
-        "importance": 3,
-        "confidence": "preliminary",
-        "tags": [
-          "ai",
-          "rss_fallback"
-        ],
-        "subcategory": "product_launch",
-        "entities": [
-          "OpenAI News"
-        ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "f8f470b182",
-        "sources": [
-          {
-            "name": "OpenAI News",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uUmxqaWRhOW91WmIxVWZEcXluWlhGLU5TZ2U4aUdNRndWVEtNUU40MDRPY04zVzZKcm4tS09QS0VtQU9ldTJpZV9XOU1TY1N1NGgxWkZNV3BhcW9tYWFoZUVERWRlY1BrOU14ZGZMTHFOZ3FyZXYtS1FoUQ?oc=5",
-            "published_at": "2026-12-01T04:57:16.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Projects - OpenAI Platform - OpenAI Platform",
-        "summary": "Projects - OpenAI Platform OpenAI Platform",
-        "why_it_matters": "OpenAI News kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
-        "importance": 3,
-        "confidence": "preliminary",
-        "tags": [
-          "ai",
-          "rss_fallback"
-        ],
-        "subcategory": "product_launch",
-        "entities": [
-          "OpenAI News"
-        ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "c7bf2c1db1",
-        "sources": [
-          {
-            "name": "OpenAI News",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMUNYUzdnanc1VzlBc0kzR2l6ZDdsbDA2QV9NcEJBUjNZUnMxWHRzd1Jvc2dyWTJIRllQR2lzV29uLVhOVVhiVE54ZUVLV0ZtdU9FM19fdWZfVi00R2E5Q0pVNmYzRktmLVE?oc=5",
-            "published_at": "2026-12-01T04:33:10.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center - OpenAI Help Center",
-        "summary": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center OpenAI Help Center",
-        "why_it_matters": "OpenAI News kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
-        "importance": 3,
-        "confidence": "preliminary",
-        "tags": [
-          "ai",
-          "rss_fallback"
-        ],
-        "subcategory": "product_launch",
-        "entities": [
-          "OpenAI News"
-        ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "41de58533d",
-        "sources": [
-          {
-            "name": "OpenAI News",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXlabXh1MWFtTlJjbmJNZmZ1MlRfczh2RFIyT3ZOdDQxNDNtQUtfOF9keFdXMmtTZDFIN0xvenVELXNNYVdsQzZnT3Jud3phMTcxTVEtanVsRmJZeXJZYlI4RVRySkpwQmUxT3JjVGJUTlNQNDF0LXJiSkF2aDdBRzczbVhyVXlHNzNpZlp6UWpyQTg?oc=5",
-            "published_at": "2026-11-30T22:29:35.000Z",
+            "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+            "published_at": "2026-11-30T17:00:00.000Z",
             "origin": "rss"
           }
         ]
@@ -491,19 +328,18 @@
     ]
   },
   "warnings": [
-    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80",
-    "Gemini API geçici yoğunluk (503/429) nedeniyle yanıt veremedi; bugünün brifingi doğrudan RSS kaynaklarından derlendi. API normale döndüğünde otomatik güncellenecektir."
+    "Hacker News (AI) RSS alınamadı: This operation was aborted"
   ],
   "meta": {
     "rss_feeds_ok": 12,
     "rss_feeds_failed": [
       "hn_ai"
     ],
-    "rss_items_fetched": 147,
+    "rss_items_fetched": 146,
     "rss_items_used": 65,
     "grounding_used": false,
     "grounding_queries": [],
     "dropped_items_no_source": 0,
-    "duration_ms": 111573
+    "duration_ms": 83967
   }
 }
