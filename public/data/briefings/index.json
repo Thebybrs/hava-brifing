@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T09:01:29.582Z",
-  "latest": "2026-12-01",
+  "updated_at": "2026-12-02T15:11:27.514Z",
+  "latest": "2026-12-02",
   "briefings": [
+    {
+      "date": "2026-12-02",
+      "path": "2026-12-02.json",
+      "headline": "FedEx, MD-11 Filosunu Yenilemek İçin 16 Boeing Kargo Uçağı Sipariş Etti",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 0,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-02T15:11:27.510Z"
+    },
     {
       "date": "2026-12-01",
       "path": "2026-12-01.json",

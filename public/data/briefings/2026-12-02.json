@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:11:27.510Z",
+  "window": {
+    "from": "2026-12-01T15:11:06.564Z",
+    "to": "2026-12-02T15:11:06.564Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "FedEx, MD-11 Filosunu Yenilemek İçin 16 Boeing Kargo Uçağı Sipariş Etti",
+  "tldr": [
+    "FedEx, MD-11 filosunu emekliye ayırmak amacıyla Boeing 777F ve 777-8F modellerinden oluşan 16 kargo uçağı siparişi verdi.",
+    "Airbus, Kasım ayında toplam 83 uçak teslimatı gerçekleştirdiğini açıkladı.",
+    "Finnair'e ait bir Airbus A321, Helsinki'de kokpitte duman kokusu hissedilmesi üzerine olay yaşadı.",
+    "AWS, Anthropic Claude modellerini ilk kez şirket içi veri merkezlerine (on-premises) sunmaya başladı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "FedEx, MD-11 Filosunu Emekliye Ayırarak 16 Boeing Kargo Uçağı Sipariş Etti",
+        "summary": "FedEx, emekliye ayrılmaya başlayan MD-11 kargo uçaklarının yerini almak üzere 16 adet Boeing kargo uçağı (Boeing 777F ve Boeing 777-8F) siparişi verdi. Bu anlaşma ile Boeing'in widebody kargo sipariş defteri güçlenirken, operatör uzun vadeli filo modernizasyonuna gidiyor.",
+        "why_it_matters": "Geniş gövde kargo pazarındaki büyük filo değişimleri ve üretici sipariş dengeleri açısından kritik bir hamledir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "FedEx",
+          "Cargo",
+          "Fleet"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Boeing",
+          "FedEx",
+          "MD-11",
+          "Boeing 777F",
+          "Boeing 777-8F"
+        ],
+        "id": "f97411eb0c",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0Y4QUxnZFI0MTVxRWJ6QWVmY0RMLU1NNFdFeTVVcy1tU081RW1pY09KcmpONFZYa0s1ODJ4NjE1TlNPTXRTZWdvQ0draFBxTzR4OHJqakxXNGY4aU5vSnowa0tBVEpDdl9PcW5sRlFKcGdGZ1hVSU9xQzVMdlRXekcwQlBGSnAxcmozczVPTXdNWTJKcDNF?oc=5",
+            "published_at": "2026-12-02T14:12:50.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWdUdTJNMHRsYTEzVHhoVHpRTXkweGdHRGl5ZGtPSXlUR1RDaXcyenVlbDlJVWNvY1YzYXlfbGNkMjlIVmhwd0ViUFBjbWZVZVdQaWdHY1dVZDhKT1JiLTZqUmpTckpyRVNLSXVFSTAyOG1UaUotQU5naHhjeGhoNEtSZWd6ODQzNFFpbGJpdjBURHlW?oc=5",
+            "published_at": "2026-12-02T13:38:32.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaklTakZpWjZlMmI1bjdqWmc3Y0dqS25HcDJXYlgtTUdLOEtLb0pCb2VrcTNSbEpzMUpfM1VwQjhqaWJ2Ukh6Nl9KdjAxRXNlSkp4X3F1VFQ3bTg5TDEyNGxubk5ia0hla3dNdU1aNWdFZmVKV3lBSmlSMEd1Tk5LSVdtV3lJeVljNWVOR1NHenJobzZz?oc=5",
+            "published_at": "2026-12-02T11:58:54.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Airbus, Kasım Ayında 83 Uçak Teslimatı Gerçekleştirdi",
+        "summary": "Airbus tarafından paylaşılan geçici verilere göre üretici, Kasım ayında toplam 83 uçak teslimatı gerçekleştirdi. Yıl sonu teslimat hedefleri doğrultusunda imalatçı tempoyu artırmaya devam ediyor.",
+        "why_it_matters": "Üreticilerin tedarik zinciri ve üretim kapasitesi performansını izlemek için temel bir göstergedir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Deliveries",
+          "Production"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "bd47bcefa0",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdzBobkNISDZseUMtS2RDVkNsRF9JN0F6UzlaTEo2cUVwdDhNZXI2RGZfUHJ4X0hBTUVJTlZiTFRQbGt5UVhLdTE1cjBXRXBnSjNtalg5aFZvMVVTWDlMQ3FYV1o3cmdqamZiWk5BT1pBNnpoYW5lYnFZYzR2WkN4SUhzRlczQ29odEJ2Zk1kNGRobFhqMlE0aUZNc0l2eUVSS0xNYlVicXlPdHYzVF9GeEJDdXVKSDk4M28ydm1n?oc=5",
+            "published_at": "2026-12-02T13:43:12.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEdXaUJFX0g4S0stZWhMLXVWTnBuN1VidXZoQWtpM201V21yWGt6dWt6Njh1ZE9fMGt0NDhmQXRzMUdDQTNkN092UEt5YWtwSDRqY1Z0bGJOYjFzck0zQ19IMVdRUmVHZkpmRnQ2WXhkNG82bjFfOUtmNTMtUkJXT2E2S2JQenBrREt2NkNzY2ZrUUFuNEtLYWZPRm5ya0N1Tk5yU2JJNWZuckg4azJvZ1dDVlI?oc=5",
+            "published_at": "2026-12-02T13:39:38.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Türk Hava Yolları ve Finnair Ortak Uçuş Ağını Genişletti",
+        "summary": "Türk Hava Yolları (THY) ve Finnair, kod paylaşımı (codeshare) anlaşmasını genişleterek ortak uçuş ağlarına yeni hatlar ekledi. İki havayolu arasındaki iş birliği operasyonel erişimi artırıyor.",
+        "why_it_matters": "Ortak uçuş anlaşmaları pilot adayları ve operasyon planlamacıları için rota entegrasyonu açısından önemlidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Finnair",
+          "Codeshare"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "Türk Hava Yolları",
+          "Finnair"
+        ],
+        "id": "3492a68a54",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11Q1N4ZmhkeHVFM1huUjFGMC1tSjZob3YycXNzLS1ISXB6S2ltamVmTUR3TnpPbDZES0c2TjRSNS1hRlY0LUc1Zm9SX3B5SGctRlN2VUMwb0FtMGR0RGxQemU3a2oyYkl4Z25hQUZfY0FIanVucFU1elpxYW0?oc=5",
+            "published_at": "2026-12-02T06:16:10.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ09IOGZoWVN3OW9BZG9hREFITGRNV0hCWGNJbk4yY1c3MkVRem1xQW5odGpKQ3JTYWJGVWJWbXJIVmdCOFVRWXBjb2NaOUcxNU51VFVNVkVDVlZXMkNWUjlEdllZMDYyRzExS2YtUUVUX0xaeWl4VXhab2huU21OY0dlTWlmLXpCdk8wTTloLUtETkFxSkhTR0ppV1JEd2JiaUtmS0RBdDhEQQ?oc=5",
+            "published_at": "2026-12-01T21:45:31.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Finnair Airbus A321 Helsinki'de Kokpitte Duman Kokusu Yaşadı",
+        "summary": "Finnair'e ait bir Airbus A321, 1 Aralık 2026 tarihinde Helsinki'de gerçekleşen uçuş sırasında kokpitte duman kokusu (smell of smoke in cockpit) algılanması üzerine olay yaşadı. Ekipler standart acil durum prosedürlerini uyguladı.",
+        "why_it_matters": "Kokpitte duman/koku vakalarında ECAM/EICAS yönlendirmeleri ve QRH adımlarının hızlı uygulanması kritik önem taşır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Finnair",
+          "Airbus A321",
+          "Smoke",
+          "Incident"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-01T16:20:54Z",
+        "location": "Helsinki, Finlandiya",
+        "aircraft_type": "Airbus A321",
+        "registration": null,
+        "operator": "Finnair",
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "Kokpitte duman kokusu (smell of smoke in cockpit)"
+        ],
+        "operational_findings": [],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "04aa22febe",
+        "sources": [
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14TDNSYnEySGVKZjM2cmFlR2ZqYnRuVWt4em8xdGlvTTJhMXkxUkdvSjNkLXJzdHFYcXBESWw0T1JKODZHcVhZbzh1MUYzd21tMDdxcFFPWFU?oc=5",
+            "published_at": "2026-12-01T16:20:54.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [],
+    "ai_developments": [
+      {
+        "headline": "AWS, Anthropic Claude Modellerini İlk Kez Şirket İçi Veri Merkezlerine Taşıyor",
+        "summary": "AWS, yönetilen AI Factories altyapısı üzerinden Anthropic Claude modellerini müşterilerin kendi veri merkezlerinde (on-premises) çalıştırma seçeneği sunmaya başladı. Bu hamle, gizlilik odaklı kurumsal müşteriler için önemli bir altyapı alternatifi yaratıyor.",
+        "why_it_matters": "Hassas kurumsal verilerin dışarı çıkmadan güvenli altyapılarda model çalıştırabilmesi için kritik bir adımdır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "AWS",
+          "Anthropic",
+          "Claude",
+          "On-Premises"
+        ],
+        "subcategory": "infrastructure_chips",
+        "entities": [
+          "AWS",
+          "Anthropic",
+          "Claude"
+        ],
+        "developer_impact": "Geliştiriciler ve kurumlar, veri gizliliği gereksinimleri doğrultusunda Claude modellerini kendi yerel altyapılarında barındırabilecek.",
+        "id": "f4e22d2710",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+            "published_at": "2026-12-02T14:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI, ChatGPT Plus İçin 'Dots' Agent Özelliğini Kullanıma Sundu",
+        "summary": "OpenAI, ChatGPT Plus kullanıcıları için yeni 'Dots' agent yeteneğini ve mobil uygulama tasarım güncellemelerini sunmaya başladı. Bu güncelleme yapay zeka asistanlarının etkileşim biçimini genişletiyor.",
+        "why_it_matters": "Agent tabanlı yapay zeka sistemlerinin mobil ve son kullanıcı ürünlerine entegrasyonunu gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "ChatGPT",
+          "Agent"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "OpenAI",
+          "ChatGPT"
+        ],
+        "developer_impact": "Yeni agent özellikleri ve arayüz güncellemeleri, uygulama içi otomasyon iş akışlarının geliştirilmesine olanak tanır.",
+        "id": "70290845e9",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+            "published_at": "2026-12-02T14:35:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
+            "published_at": "2026-12-01T19:09:48.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 149,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 20948
+  }
+}
