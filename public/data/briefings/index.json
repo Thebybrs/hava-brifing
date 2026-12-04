@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T15:11:27.514Z",
-  "latest": "2026-12-02",
+  "updated_at": "2026-12-04T05:31:18.786Z",
+  "latest": "2026-12-04",
   "briefings": [
+    {
+      "date": "2026-12-04",
+      "path": "2026-12-04.json",
+      "headline": "FAA, Airbus A220 uçaklarında donan sis koşullarında kalkışları yasaklarken Rolls-Royce A330 motorlarında parça değişimi yapıyor.",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 0,
+        "piloting_and_ops": 2,
+        "ai_developments": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-04T05:31:18.783Z"
+    },
     {
       "date": "2026-12-02",
       "path": "2026-12-02.json",
