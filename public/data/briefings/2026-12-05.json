@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:42:02.621Z",
+  "window": {
+    "from": "2026-12-04T07:40:08.148Z",
+    "to": "2026-12-05T07:40:08.148Z"
+  },
+  "model": "gemini-3.5-flash",
+  "headline": "Boeing 737 MAX 7 Teslimatlarına Yaklaşırken THY Kabin Anons Uygulamasını Durdurdu",
+  "tldr": [
+    "THY, kabin ekiplerinin tepkisini çeken anons değerlendirme uygulamasını durdurma kararı aldı.",
+    "Boeing, Southwest Airlines'a yapacağı ilk 737 MAX 7 teslimatı öncesinde depodaki uçakları teste aldı.",
+    "American Airlines A319 uçağı New York uçuşunda jeneratör arızası yaşadı.",
+    "TSMC, küresel AI çip talebini karşılamak üzere Arizona tesisine 100 milyar dolar ek yatırım açıkladı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Boeing, Southwest Airlines'a İlk 737 MAX 7 Teslimatına Hazırlanıyor",
+        "summary": "Boeing, uzun süredir depoda bekleyen 737 MAX 7 uçaklarını tekrar gökyüzüyle buluşturarak Southwest Airlines'a yapacağı ilk teslimat için son aşamaya geldi. Uçakların operasyonel test uçuşlarının tamamlanmasıyla birlikte ilk teslimatların birkaç gün içinde gerçekleşmesi bekleniyor.",
+        "why_it_matters": "737 MAX ailesinin en küçük üyesinin hizmete girmesi dar gövde filosundaki kapasite planlamasını doğrudan etkileyecektir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "boeing",
+          "737-max-7",
+          "southwest",
+          "teslimat"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "Southwest Airlines",
+          "Boeing 737 MAX 7"
+        ],
+        "id": "b49d34a9d6",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNekdpaVE0cWE3b193aWk2eThkVDlycGE1NUpTTnVQdHczbmlfOXNpb05tTkN0VWlwbUFsNkpkSENBQnhBOW5SY0d0ZXdVaWczV1EzbF9EWHNjT0JnTlg2cmRXZF96LVp1RzV3R0RuajNOQ0JVQ3Q5YlVlZE5UY3JDYldXM3owUHN1TnJ0bUd6WXdtOHBr?oc=5",
+            "published_at": "2026-12-04T18:32:07.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeHlmdlpZaFU0QThpUGg1enZRWVk3NUhSazMzMEZGZDYzcmpwenoxNTJ2YmhwNy1xWUI2c0dZSEcxcURJdnVBY19ydFRJWFMyY3Y2dXFrTEZqZkRDTlcxaFFhTXUzQkJKT3R4TmJhY3picHZoVXVMVi11SFo1dVczc1FoSVVXcVM3MXRxNFpSZzVVWFN2QzVobGxjaVhmZlVSckM4aVBycE45QkZQOHFtcno3bDJMZDQ?oc=5",
+            "published_at": "2026-12-04T18:02:52.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY, Kabin Ekiplerine Yönelik Anons Değerlendirme Uygulamasını Durdurdu",
+        "summary": "Türk Hava Yolları, kabin ekiplerinin tepkisine neden olan ve uçuş sırasında anons performanslarının değerlendirilmesini içeren uygulamayı durdurma kararı aldı. Şirket yönetimi ile Hava-İş sendikasının 7 Aralık'taki görüşmesi öncesinde alınan karar operasyonel huzuru hedefliyor.",
+        "why_it_matters": "Kabin içi ekip iletişimi ve iş tanımı üzerindeki baskıların azaltılması uçuş emniyetine olumlu yansır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "thy",
+          "kabin-ekibi",
+          "hava-is",
+          "operasyon"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları",
+          "Hava-İş"
+        ],
+        "id": "6b895c6d59",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHBIUGVPVmVXN0V4SVItU0JRNVctZUt0dUlrVW4wUDFVOHpYNGU1VkxJMEFLYWhFZjQ1bHJPbnJjdHRzR1VZOVlGXzhFQ1hGal9qbjFlQWFtMG9JMklnLVFtaUwtLWNYNlpfYXZjTW5tRmlOX2cwNF9rYlA5aWhGQV85RFZvaWxxYm9wVU1NMEkzUTVxcjdnb1h5REZrYmliT2pPQjZn?oc=5",
+            "published_at": "2026-12-04T21:38:32.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQnhEY1NjN29aTUdYa3ZTWkFPUWY1elRrWXJyd0RkdzJoZTc5dWFuaUM1b1Jjb09zSFdnZGE5QWo2NXZfblAzRnk3S0FSajY5OFctRi0yazUtLVRwQlItcVdiaWdxRTR2RnVyUkhSVW13Q3UzdGItYms0WTdyc3FhZmdMcEZGZ2Rpcmd4R3laTQ?oc=5",
+            "published_at": "2026-12-04T21:33:29.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGdQZEZlYlg3UVprLXA3Y2pMMnI1OHoyVTdmV0xNMExvT3MtNXhrdjdzTmlpWW5hSmhTMEFoRmtSY0szWVlCMWtwbFcyU2Nfandqc2xDZzI4cjVtR0Vkb0t1eENjcUN6XzNGYTNoRGxFY1JpeGZsSkxibnVsbUN3TTQya3pmYkF3dF9WbFhqc3owbl9GN0xQc2d1bHBVaU1Qcmxxd1NrbnJ6cFNQZV9PeVlxakcyVDlWN0FiNlVFXzRYeVFpLWc?oc=5",
+            "published_at": "2026-12-04T13:42:50.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Kansas Fabrikasındaki Aksamalar Boeing 737 Üretim Hedeflerini Risklendiriyor",
+        "summary": "Boeing'in Kansas'taki tedarikçi fabrikalarında yaşanan üretim darboğazları ve parça gecikmeleri, 737 üretim hızını artırma planlarını riske soktu. Üretim hattındaki aksaklıklar şirketin nakit akışı ve yıl sonu teslimat hedeflerini zorlaştırıyor.",
+        "why_it_matters": "Tedarik zinciri aksamaları havayollarının yeni uçak teslimat takvimlerini doğrudan geciktirmektedir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "boeing",
+          "737",
+          "tedarik-zinciri",
+          "uretim"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing"
+        ],
+        "id": "54905d841f",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbVFMcUptS0VnZElndDBrM0M3MEtIR0R6UndoeUdMajBvNThTU1IwSEl2ckVYaE1KS3JUWU5maS1yb0gtM240eGNUX01Oa0hUdno3TzMxMmE1Q0lhd3RTeGJQMU13N2RTNmk0TEdLR3N2VFJOZm82TEdhLUtoZnNteEhzVkFhcm5EMVRVdFZ3d25idGJ0a1ZoWnVNbm1TcXJYQXlPZXFtRnQtQldjeGU0?oc=5",
+            "published_at": "2026-12-05T01:30:04.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZG91UHRnOWw5Q2hnc2xTNTRWMmFBVGxRaHNrTGlSWXY0cXFpbWVjNmxUS2FZTnNFYzFER0hidzdKTUJhbmQ5M01lWE9JQmRPNmZ0MTFNdGcwekl1MHM4UXlXczBnX0drSXlGZGNYRmVGb25TRmtEcEdMZWV0ZDFyLS1xT3VDNHMwaTFnWGladXM5V0lWejJ4cU5PT1VQX3cyS1NPb0dPcl9sYjFMQkhjYnRDd2sydVJMcnZBNlk5QVJJYWhUNDZMUmsxa3NNR2g2?oc=5",
+            "published_at": "2026-12-04T23:28:46.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXNTV2FMbUc5NWYyMW01R2VCSmIxMXgyeGo3SEZPVFpaMGltSHppa0NrbkxOZk4tWlVYbU52VS1zVXdBUHUzY0JsY253eW00anl2SDJMX1RaRnZpaXNtVWhPUlJGcXV0Z2w5aGYzZ0xhc0NKeGNXZlBkcmpXSUxGTVp1N2NuNHVaOWtzcUJpX3kwbmNXSDA2RjhVN0g4dUNwdzY3NVR5QWMzVGJQeTlmMGZsX2JoWjJW?oc=5",
+            "published_at": "2026-12-04T20:50:09.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "American Airlines A319 Uçağında New York Uçuşunda Jeneratör Arızası Yaşandı",
+        "summary": "American Airlines'a ait bir Airbus A319 uçağı, New York uçuşu sırasında jeneratör arızası (generator failure) bildirdi. Uçuş ekibi ilgili prosedürleri uygulayarak emniyetli şekilde inişini gerçekleştirdi.",
+        "why_it_matters": "Elektrik sistemi arızalarında QRH prosedürlerinin eksiksiz uygulanması ve yük atma (bus tie) takibi hayati önem taşır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "a319",
+          "american-airlines",
+          "generator-failure",
+          "incidents"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-04T00:00:00Z",
+        "location": "New York, ABD",
+        "aircraft_type": "Airbus A319",
+        "registration": null,
+        "operator": "American Airlines",
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": 0,
+        "injuries": 0,
+        "technical_findings": [
+          "Jeneratör arızası (generator failure)"
+        ],
+        "operational_findings": [],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "0e0d3426dd",
+        "sources": [
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEekJzQmJPUWtjVmh6RWxWdFZ0MkJvUUJMMHdWdmk3bnBfcWhPSE9MREF5TkxTMlRVaWxqNUUteThCTF9EZTR2bDRGOUZ4OFVIcl9laWViQ00?oc=5",
+            "published_at": "2026-12-04T16:59:36.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Kenya Tescilli Mil Mi-17-1V Helikopteri Kaza Yaptı",
+        "summary": "5Y-SFA tescilli Mil Mi-17-1V tipi helikopter kaza kırıma uğradı. Olayla ilgili resmi soruşturma başlatıldı.",
+        "why_it_matters": "Döner kanat operasyonlarında teknik arıza ve çevresel faktörlerin analizi için soruşturma sonuçları takip edilmelidir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "mil-mi-17",
+          "helikopter",
+          "kaza",
+          "kenya"
+        ],
+        "occurrence_class": "accident",
+        "occurred_at_utc": "2026-12-04T00:00:00Z",
+        "location": "Kenya",
+        "aircraft_type": "Mil Mi-17-1V",
+        "registration": "5Y-SFA",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "3401ea5b97",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUk5rS2hOazNmMWNORXdNeTRjSFF6ZU0wSnh5alIzZ3VzWFo2V080R3doYzItT0lzVmExSG92NDE3QjIwSW5xLTRjYVdITEg2N2JrcFRB?oc=5",
+            "published_at": "2026-12-05T07:34:55.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "737-900ER ve MAX 9 Uçaklarının High-Hot Meydanlardaki Kalkış Performansı Analizi",
+        "summary": "Denver ve Mexico City gibi yüksek irtifa ve yüksek sıcaklık (high-hot) şartlarına sahip meydanlarda Boeing 737-900ER ve MAX 9 modellerinin oldukça uzun kalkış koşusu mesafelerine ihtiyaç duyduğu belirtiliyor. Düşük hava yoğunluğu nedeniyle V1 ve VR hızlarının yükselmesi pist uzunluğu limitlerini kritik hale getiriyor.",
+        "why_it_matters": "Yüksek irtifa ve sıcaklık koşullarında performans hesaplamalarının EFB üzerinden doğru doğrulanması emniyetli kalkış için zorunludur.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "737-900er",
+          "737-max-9",
+          "takeoff-roll",
+          "performance",
+          "high-hot"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Yüksek irtifa ve sıcaklık kısıtlamalarında kalkış mesafesi (TODR) hesaplamalarında rüzgar ve pist eğimi verilerinin eksiksiz girilmesi gerekir.",
+        "id": "fe68831173",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnNJeFU3ZURYNzZSOGUybGlXRkh3ZGtyeHBZZ2tlVnhSSVpYUV82QWpDa0VwSXJ2X25JRjVHM3FMbWdXQnJaSjZkMVBmb1lUaVlyQnlZZFpkWjhTNkFXbjRDMXRiWWZkNWNYcVZiOW1XdENIUjI4bkFoTUV3aVhPUnB0b1k4aVdObUVTaGxqekRmRzgtbG43b1pCN2xQblBsZ3lxTm50dDk4Qms?oc=5",
+            "published_at": "2026-12-05T06:00:18.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Ultra Uzun Menzilli Uçuşlarda Uçuş ve Kabin Ekibi Planlama Farklılıkları",
+        "summary": "Ultra uzun menzilli (ULH) rotalarda uçan havayolları, uçuş ekibi ve kabin ekibi için farklı görev süresi ve dinlenme planlamaları uyguluyor. Pilot kadrosu uçuş süresine göre kokpit rotasyonuna tabi tutulurken kabin ekibi uçak bazlı görev takvimini takip ediyor.",
+        "why_it_matters": "Ekip yorgunluk yönetimi (FRMS) uzun menzilli uçuşlarda CRM ve emniyet zincirinin temel parçasıdır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "ulh",
+          "frms",
+          "crm",
+          "pilot-duty"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "ICAO",
+          "FAA"
+        ],
+        "operational_takeaway": "ULH operasyonlarında yorgunluk limitlerinin (FTL) kokpit ve kabin için ayrı dinamiklerle yönetilmesi zihinsel zindeliği korur.",
+        "id": "831f67209d",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/pilot-numbers-follow-clock-cabin-crew-follow-aircraft-qantas-staffs-ulr-flights/",
+            "published_at": "2026-12-04T21:00:19.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Airbus A350 ve Boeing 787 Arasında Kokpit Tasarım ve Prosedür Farklılıkları",
+        "summary": "Geniş gövdeli uçaklar arasında geçiş yapan pilotlar, fly-by-wire felsefesi, kumanda kolları (side-stick vs control column) ve ekran arayüzleri arasındaki temel farkları değerlendiriyor. Airbus'ın otomasyon mantığı ile Boeing'in pilot girdisi odaklı tasarımı operasyonel alışkanlıkları şekillendiriyor.",
+        "why_it_matters": "Farklı uçak imalatçılarının kokpit felsefeleri arasındaki farkları anlamak tip geçiş eğitimlerinde adapte olma süresini hızlandırır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "a350",
+          "b787",
+          "cockpit-design",
+          "human-factors"
+        ],
+        "subcategory": "human_factors",
+        "regulators": [
+          "EASA",
+          "FAA"
+        ],
+        "operational_takeaway": "Çapraz tip eğitimlerinde (CCQ) otomasyon modları ve manuel kumanda hissi farklılıklarına hassasiyetle yaklaşılmalıdır.",
+        "id": "131f2f3ab9",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/what-pilots-notice-when-switching-between-airbus-a350-boeing-787-cockpits/",
+            "published_at": "2026-12-04T20:57:59.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "TSMC, Çip Üretim Kapasitesini Artırmak İçin Arizona Yatırımını 100 Milyar Dolar Artırdı",
+        "summary": "Yapay zeka modellerinin çip talebini karşılamak amacıyla TSMC, ABD Arizona'daki fabrika tesislerine 100 milyar dolar daha ek yatırım yapacağını duyurdu. Yatırım, küresel donanım tedarik zincirindeki üretim darboğazlarını hafifletmeyi hedefliyor.",
+        "why_it_matters": "Geliştiriciler ve veri merkezleri için donanım arzının artması çıkarım (inference) maliyetlerini düşürebilir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "tsmc",
+          "chips",
+          "hardware",
+          "ai-infrastructure"
+        ],
+        "subcategory": "infrastructure_chips",
+        "entities": [
+          "TSMC"
+        ],
+        "developer_impact": "Gelişmiş GPU ve hızlandırıcı arzı artarak büyük ölçekli model sunum maliyetlerinin dengelenmesine yardımcı olacaktır.",
+        "id": "8da2c466a8",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+            "published_at": "2026-12-04T22:07:35.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI Bağımsız Yapay Zeka Güvenlik Değerlendiricilerine Erişim Kısıtlaması Getirdi",
+        "summary": "Apollo Research yöneticisinin açıklamasına göre OpenAI, laboratuvarında bağımsız model değerlendiricilerine ev sahipliği yapma pilot programında erişim kısıtlamaları uygulamaya başladı. Güvenlik araştırmacıları modellerin risk analizlerinde şeffaflık eksikliği yaşandığını ifade ediyor.",
+        "why_it_matters": "Model emniyeti ve hizalama denetimlerinin kısıtlanması bağımsız güvenlik doğrulamasını zorlaştırabilir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "openai",
+          "apollo-research",
+          "ai-safety",
+          "evaluations"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "OpenAI",
+          "Apollo Research"
+        ],
+        "developer_impact": "Üçüncü taraf denetimlerin azalması, kritik kurumsal uygulamalarda model güvenilirliği testlerinin dahili yürütülmesini gerektirebilir.",
+        "id": "02f4707f64",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+            "published_at": "2026-12-04T21:02:42.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI Yıllıklandırılmış Gelirinin 50 Milyar Dolara Ulaştığını Bildirdi",
+        "summary": "OpenAI'ın çeyreklik gelir artışı sabit kalmasına rağmen yıllıklandırılmış gelirinin 50 milyar dolar seviyesinde olduğu belirtildi. Şirket, yeni öncü modellerindeki faturalandırma sorunları ve reklam gelirleriyle finansal altyapısını geliştirmeyi hedefliyor.",
+        "why_it_matters": "Şirketin finansal büyümesi altyapı ve yeni frontier model araştırmalarına ayrılan kaynakları doğrudan etkiler.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "openai",
+          "revenue",
+          "ai-market"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "OpenAI"
+        ],
+        "developer_impact": "API sağlayıcısının finansal sürdürülebilirliği, geliştiricilere sunulan servis sürekliliğini ve model çeşitliliğini destekler.",
+        "id": "59d81ffa02",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+            "published_at": "2026-12-05T00:14:47.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 146,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 114475
+  }
+}

@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T05:31:18.786Z",
-  "latest": "2026-12-04",
+  "updated_at": "2026-12-05T07:42:02.627Z",
+  "latest": "2026-12-05",
   "briefings": [
+    {
+      "date": "2026-12-05",
+      "path": "2026-12-05.json",
+      "headline": "Boeing 737 MAX 7 Teslimatlarına Yaklaşırken THY Kabin Anons Uygulamasını Durdurdu",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 2,
+        "piloting_and_ops": 3,
+        "ai_developments": 3
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-05T07:42:02.621Z"
+    },
     {
       "date": "2026-12-04",
       "path": "2026-12-04.json",
