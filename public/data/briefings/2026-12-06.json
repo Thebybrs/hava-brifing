@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:29:11.591Z",
+  "window": {
+    "from": "2026-12-05T07:26:54.039Z",
+    "to": "2026-12-06T07:26:54.039Z"
+  },
+  "model": "gemini-3.5-flash",
+  "headline": "FAA, Airbus A220 filosu için gaz kolu AD'si yayımladı; THY Air Europa hisse devrini 2027'ye erteledi.",
+  "tldr": [
+    "FAA, mid-flight thrust lever jam vakası sonrası Airbus A220 filosunda throttle quadrant değişimini emreden AD yayımladı.",
+    "THY'nin Air Europa'ya 300 milyon avroluk yatırım süreci, AB sübvansiyon incelemesi nedeniyle 2027 yılına ertelendi.",
+    "KLM, uçak kullanılabilirliği ve teknik aksaklıklar nedeniyle Aralık ayında 92 kıtalararası uçuşunu iptal etti.",
+    "OpenAI ve Anthropic, kriptografi zafiyetleri ve yapay zeka güvenliğine ilişkin ortak açıklama yayımladı.",
+    "TC-CYY tescilli Glasair GS-2 Sportsman genel havacılık uçağı kaza yaptı; soruşturma sürdürülüyor."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "THY'nin 300 Milyon Avroluk Air Europa Ortaklık Süreci 2027'ye Ertelendi",
+        "summary": "Türk Hava Yolları'nın (THY) Air Europa firmasına yapacağı 300 milyon euro tutarındaki ortaklık yatırımı 2027 yılına kaldı. Sürecin gecikmesinde Avrupa Birliği'nin yabancı sübvansiyon düzenlemeleri kapsamında beklenen onayların henüz tamamlanamaması etkili oldu.",
+        "why_it_matters": "THY'nin Latin Amerika ve İspanya pazarındaki küresel ağ genişlemesi zaman alacaktır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Air Europa",
+          "Filo",
+          "Yatırım",
+          "AB"
+        ],
+        "subcategory": "market_finance",
+        "entities": [
+          "THY",
+          "Air Europa"
+        ],
+        "id": "47e48ed7f3",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOW1xbFBaX0NfUEoyWGY4QVk0aUNJNWZhcmpzVTBQMlRYbDhZdWVBSXQ3dlVUMVNJb01MbU1QbEhyNGhSSFFoZ3lFYUNEcG5Dc19JQkZsZFJFVG94Tl8wN2FHUW5peFV1NFlyanBBVEI0bzZNdU8xMXBqNnliOFhVSHpXQ09ORFNTWC1EdGV5Y1RPMURUenlMS2c0Y0M5ZURmMElrZU1mLWw5dlhzWUw4ZHNaVmxjdG9CVHRaTThKMDZaM0ozQ0s1TkMzZExoODhWTzVoT01yVzIzbXY2YjFqR3lkblF5dFlZQ09sM28wbjI?oc=5",
+            "published_at": "2026-12-05T08:42:23.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "KLM Kıtalararası Filosundaki Uçak Yetersizliği Nedeniyle 92 Seferini İptal Etti",
+        "summary": "KLM Royal Dutch Airlines, uçak bulunabilirliği ve bakım aksaklıkları nedeniyle Aralık ayı süresince 92 uzun menzilli uçuşunu iptal ettiğini doğruladı. Geniş gövdeli filoda yaşanan teknik tedarik ve bakım süreçleri havayolunun kıtalararası uçuş ağını kısıtladı.",
+        "why_it_matters": "Havayollarının MRO ve yedek parça tedarik zinciri aksamaları uzun menzilli operasyonel kapasiteyi kısıtlamaktadır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "KLM",
+          "MRO",
+          "Filo",
+          "Uçuş İptali"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "KLM"
+        ],
+        "id": "6e23f9ac4b",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/klm-cancels-over-90-intercontinental-flights-december-aircraft-availability/",
+            "published_at": "2026-12-05T21:17:57.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY Küba Seferlerinin Başlangıç Tarihini Bir Kez Daha Erteledi",
+        "summary": "Türk Hava Yolları, Küba'nın başkenti Havana'ya düzenlemeyi planladığı seferlerin başlangıç tarihini operasyonel değerlendirmeler doğrultusunda bir kez daha erteledi. Yeni uçuş takviminin ilerleyen süreçte netleştirilmesi bekleniyor.",
+        "why_it_matters": "THY'nin Karayipler uçuş ağı operasyonel planlamasında güncellemeleri beraberinde getirmektedir.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Havana",
+          "Küba",
+          "Rota"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "THY"
+        ],
+        "id": "2cc5d7a4f8",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWlad0xodUtLS0VkSnRMOFQ4TWl3Y0xyV0lmaVY4VDZrN25yVFFySkljN3dzZEQ3WmowNFN3dDNKdldFM21pbTdMX05sb19wUnAwdi1xYzBTN2ZaSkhGTm1uTWxQWmVYUmpJUGFzSlNaMVU3NnZEWGNiZDFZTHRDMERReFpCQVlCMHZibkRkY1ZDZw?oc=5",
+            "published_at": "2026-12-06T07:24:38.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVlRS242cDZMR0RORnBTZEg0Vm5vbHVFTFZlOWdKNzlpRHgxTTVWUFY1bE9vdXdkeGpzMEcyTjdZT1I5RjNHQjJLQnJiQ3F2dmY3YkxVWm1XeDZBZWttNjFMV1BQdm44Ulk3cW1LMUJ6OXlINmRIaVJIaGcydmRuaXlpVExGcllYMzVTSHNqcHZ0VjdEMkdncjFlc18?oc=5",
+            "published_at": "2026-12-06T06:38:37.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Türkiye Tescilli Glasair GS-2 Sportsman Uçağı Kaza Yaptı",
+        "summary": "Glasair GS-2 Sportsman 2+2 tipi TC-CYY tescilli genel havacılık uçağı kaza yaptı. Olayla ilgili resmi otorite soruşturması devam etmekte olup can kaybı veya yaralanma durumuna dair detaylar henüz netleşmemiştir.",
+        "why_it_matters": "Genel havacılık uçaklarının bakımı ve uçuş emniyeti takibi açısından önemlidir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "Kaza",
+          "TC-CYY",
+          "Glasair",
+          "Genel Havacılık"
+        ],
+        "occurrence_class": "accident",
+        "occurred_at_utc": "2026-12-05T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Glasair GS-2 Sportsman 2+2",
+        "registration": "TC-CYY",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "84be85d5c9",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56cmdaUWY5cm9yVVZoT2xXcFl6OTZXWlY0Nm9GcVlJaFFqVTNsc3pTX05RYlRCQ1o5V1l4S1BMMTZkdWR3VjBES1BudXVwaUsxcUh6R1lB?oc=5",
+            "published_at": "2026-12-05T16:19:51.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Phoenix Sky Harbor Havalimanı Pistine Koşan Şahıs Nedeniyle Uçuşlar Durduruldu",
+        "summary": "Phoenix Sky Harbor Uluslararası Havalimanı'nda bir şahsın Terminal 3 kısıtlı alanından aprona geçerek piste koşması üzerine hava trafiği geçici olarak durduruldu. Olay sonrası şahıs güvenlik güçleri tarafından gözaltına alındı.",
+        "why_it_matters": "Havalimanı apron ve pist güvenlik ihlalleri (runway incursion riskleri) kalkış ve iniş trafiğini doğrudan tehdit eder.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "PHX",
+          "Runway Incursion",
+          "Havalimanı Güvenliği",
+          "ATC"
+        ],
+        "occurrence_class": "ground_event",
+        "occurred_at_utc": "2026-12-05T00:00:00Z",
+        "location": "Phoenix (PHX), ABD",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "standing",
+        "occupants": null,
+        "fatalities": 0,
+        "injuries": 0,
+        "technical_findings": [],
+        "operational_findings": [
+          "Terminal 3 kapısından kısıtlı alana izinsiz giriş yapılması ve pist sahasına koşulması"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "afac25a2b8",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/man-arrested-breaching-security-running-across-runway-phoenix-sky-harbor/",
+            "published_at": "2026-12-05T20:11:39.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "İspanya Tescilli Cessna F177RG Cardinal Uçağı Kaza Yaptı",
+        "summary": "EC-GQQ tescilli Reims Cessna F177RG Cardinal RG tipi hafif uçak kaza yaptı. Olayla ilgili soruşturma başlatılmıştır.",
+        "why_it_matters": "Genel havacılık ve tek motorlu uçak emniyet kayıtları için önem arz eder.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Kaza",
+          "Cessna",
+          "EC-GQQ"
+        ],
+        "occurrence_class": "accident",
+        "occurred_at_utc": "2026-12-05T00:00:00Z",
+        "location": "İspanya",
+        "aircraft_type": "Cessna F177RG Cardinal RG",
+        "registration": "EC-GQQ",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "3fd65e9efd",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBESHdSS3BfSnRsWUF3M1lmQnRqLWN4X0EtdFJaQ3ZhLWxJMk5NUTAwUTI2YmxtT2VOUnMyMWVtOTJQcTBkZGMtOUp4c2RkYkZGaXFsbGRR?oc=5",
+            "published_at": "2026-12-05T19:14:55.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA, Airbus A220 Filosu İçin Gaz Kolu Değişimini Zorunlu Kılan Yeni AD Yayımladı",
+        "summary": "FAA, uçuş sırasında yaşanan thrust lever jam (gaz kolu sıkışması) olayı üzerine Airbus A220 uçaklarında throttle quadrant değişimini emreden emniyet direktifi (AD) yayımladı. Bu karar, otoritenin son bir hafta içinde A220 filosu için çıkardığı ikinci AD oldu.",
+        "why_it_matters": "Uçuş sırasında autothrust ve manuel thrust lever kumandalarının kilitlenmesi kokpit emniyetini ve pas geçme prosedürlerini doğrudan etkiler.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "Airbus A220",
+          "AD",
+          "Thrust Lever",
+          "Safety"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Uçuş ekiplerinin thrust lever kilitlenmesi veya autothrust arızalarında QRH prosedürlerini ve engine thrust control sınırlamalarını eksiksiz uygulaması gerekmektedir.",
+        "id": "d49fa67af3",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14enc4UEdQaHZwaE5jdWhNeGdxYWh1N204MjZWMEpOR0tpTnFHSmg4ZW45QWtsRGY5NGpqMVVYTFNnTmlzdE1BX0FBM0J0UWhKR0pFZzlyN0V0WlllTk5qWWlqeFR2eW5VbWRIbDZOVkN1UjA?oc=5",
+            "published_at": "2026-12-06T04:38:31.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2ktZmFPNV9HYmlfQ3ZneHF1bGZ6VzFkYVBMdG1DRGxQMUpVQkxHM3pOU3BPWHRTM0NxVHZsOTd3RHA3Vl9lT0ZHQ0pwTDdHQjZwZ1NhZDd3QmxYZHVqeU1vd1lGZUxyNDZlblZRSldPY3lwQzgydHk5OVdCYktGX0RDRnBwSzAtR18wTy13?oc=5",
+            "published_at": "2026-12-06T04:09:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMTBKWEhsVnV2QVl5QV81eEFlbG9EZWRsUHlaOXJXLUMxVjVoU2k1WmkxUDhlSnBoTVFuNW5aaDdIQXZwNDRuVURBUmpueUVnaWdBNmllSWNrMWpOUm1SbVRoWVptWWJlM0RnV3dENER6elE2VjlyMDdaTmU0SXNxal9nSnZ6ek4xNHRONnRuSUpMa0EwdUJFdXc3UEZ3QU5JeUEzYXJxaUxzY2VPeHluX2RXcmVOd1BXMjBsbHJxTks?oc=5",
+            "published_at": "2026-12-06T00:00:02.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Motor Üreticilerinin Turbofan Testlerinde Uyguladığı Kanat Koparma Test Prosedürleri",
+        "summary": "Motor üreticileri, turbofan motorların sertifikasyon testlerinde fan kanadının kopma (containment) dayanımını ölçmek için patlayıcı düzenekler kullanmaktadır. En yüksek rotor devrinde gerçekleştirilen testlerde kanat kökü patlatılarak motor gövdesinin parçaları tutma kabiliyeti doğrulanır.",
+        "why_it_matters": "Motor uç muhafaza testleri (blade-off test), uncontained engine failure risklerini önlemek açısından hayati önem taşır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Turbofan",
+          "Engine Testing",
+          "Certification",
+          "Blade-Off"
+        ],
+        "subcategory": "avionics_technology",
+        "regulators": [
+          "FAA",
+          "EASA"
+        ],
+        "operational_takeaway": "Uncontained engine failure durumlarında motor kaplamasının parçaları tutma kapasitesi, uçuş ekibine gövde ve hidrolik sistem bütünlüğünü koruma zamanı kazandırır.",
+        "id": "5deb29a498",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/engine-manufacturers-detonate-engines-rigorous-testing-phases/",
+            "published_at": "2026-12-05T23:00:18.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "OpenAI ve Anthropic Kriptografi Zafiyetleri Hakkında Ortak Bildiri Yayımladı",
+        "summary": "OpenAI ve Anthropic, yapay zeka modellerinin kriptografik zafiyetler üzerindeki etkilerine dair yayımlanan araştırma notları üzerine ortak bir bildiri paylaştı. Şirketler, tespit edilen kriptografi zafiyetlerinin mevcut sistemler için anlık bir tehdit oluşturmadığını duyurdu.",
+        "why_it_matters": "AI sistemlerinin siber güvenlik ve şifreleme altyapıları üzerindeki potansiyel etkilerinin takibi açısından kritiktir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "Anthropic",
+          "Cryptography",
+          "AI Safety",
+          "Cybersecurity"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "developer_impact": "Kriptografik kütüphaneler ve RAG/LLM güvenlik mimarilerinde acil bir yama gereksinimi olmadığını doğrulamaktadır.",
+        "id": "58830ef7a5",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "published_at": "2026-12-05T20:22:40.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+            "published_at": "2026-12-05T17:35:04.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Claude Modeli İle Ticari Drone Kumandası Sağlanan Otonom Deney Gerçekleştirildi",
+        "summary": "Bir yazılım geliştiricisi, Anthropic'in Claude modelini 100 dolarlık bir drone cihazına bağlayarak sistem talimatlarıyla otonom uçuş ve kumanda denemesi gerçekleştirdi. Deney, LLM tabanlı agent mimarilerinin fiziksel donanım kontrolündeki yeteneklerini gösterdi.",
+        "why_it_matters": "Yapay zeka agentlarının gerçek dünya enstrümanları ve robotics entegrasyonu potansiyelini sergilemektedir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Claude",
+          "Drone",
+          "Robotics",
+          "Agent",
+          "Tool Use"
+        ],
+        "subcategory": "dev_tools",
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "developer_impact": "Function calling ve tool use mekanizmaları ile donanım donatılı AI agent entegrasyonuna dair somut bir konsept kanıtı sunmaktadır.",
+        "id": "8fcc6fa638",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://oleksgorpynich.com/blog/claude-drone",
+            "published_at": "2026-12-05T23:13:03.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "YouTube Tamamen Yapay Zeka Üretimi Müziklerin Gelir Paylaşımını Kısıtlıyor",
+        "summary": "YouTube, tamamen yapay zeka tarafından üretilen müzik parçalarını abonelik gelir paylaşımlarından çıkaracağını açıkladı. Şirket, içerikleri tamamen kaldırmak yerine sentetik müziklerin monetizasyon haklarını kısıtlama yoluna gitti.",
+        "why_it_matters": "Multimodal AI içeriklerinin telif hakkı ve gelir modelleri üzerindeki düzenlemelere emsal teşkil eder.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "YouTube",
+          "AI Music",
+          "Monetization",
+          "Copyright"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "YouTube",
+          "Google"
+        ],
+        "developer_impact": "Generative AI içerik üreticilerinin ve platform geliştiricilerinin monetization algoritmalarını güncellenmiş kurallara göre uyarlaması gerekecektir.",
+        "id": "c2c7c42f56",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+            "published_at": "2026-12-05T18:51:03.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 162,
+    "rss_items_used": 54,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 137554
+  }
+}

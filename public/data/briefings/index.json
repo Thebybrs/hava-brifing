@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T07:42:02.627Z",
-  "latest": "2026-12-05",
+  "updated_at": "2026-12-06T07:29:11.595Z",
+  "latest": "2026-12-06",
   "briefings": [
+    {
+      "date": "2026-12-06",
+      "path": "2026-12-06.json",
+      "headline": "FAA, Airbus A220 filosu için gaz kolu AD'si yayımladı; THY Air Europa hisse devrini 2027'ye erteledi.",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 3,
+        "piloting_and_ops": 2,
+        "ai_developments": 3
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-06T07:29:11.591Z"
+    },
     {
       "date": "2026-12-05",
       "path": "2026-12-05.json",
