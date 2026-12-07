@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:03:39.883Z",
+  "window": {
+    "from": "2026-12-06T08:01:56.552Z",
+    "to": "2026-12-07T08:01:56.552Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "THY Van Seferi Teknik Arıza Nedeniyle İptal Edilirken, British Airways A320 Münih Yakınlarında Kabin Basıncı Kaybetti",
+  "tldr": [
+    "THY'nin Medine'den gelen uçağının Van seferi teknik arıza nedeniyle yapılamadı ve rota değiştirildi.",
+    "British Airways Airbus A320 uçağı Münih yakınlarında kabin basınç kaybı yaşayarak acil durum prosedürü uyguladı.",
+    "Toshiba ve Airbus hidrojenli uçaklar için süperiletken motor prototipi geliştirmek üzere mutabakat imzaladı.",
+    "NSA, yapay zeka destekli kriptografi çalışmaları üzerinde kısıtlamalar getirmeyi değerlendiriyor."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Toshiba ve Airbus Hidrojenli Uçaklar İçin Süperiletken Motor Prototipi Geliştiriyor",
+        "summary": "Toshiba ve Airbus, hidrojenli ticari uçaklar için tam ölçekli prototip süperiletken motor inşa etmek amacıyla bir mutabakat zaptı imzaladı. Bu iş birliği, sıfır emisyonlu havacılık teknolojileri ve elektrikli tahrik sistemleri alanında kritik bir adım teşkil ediyor.",
+        "why_it_matters": "Hidrojen yakıtlı ve elektrikli tahrikli geleceğin uçak mimarileri için motor teknolojilerindeki Ar-Ge yönünü gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Toshiba",
+          "hydrogen",
+          "propulsion"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "Toshiba"
+        ],
+        "id": "124e198daf",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10UDdpRnEtUENOb1I4U1Q2Z1BYai1PV3NMaEFsa3B4SzZpUm03X1ZYd09WVDlxR0laTVZVcUNtclppQkxWd1BoSkJoZmpSM3NCQjY4Z0w0ZmZ0NEJ4UWpoUkY4WnVMUXF1Nlp1aFYxR0lDWHpfMVE?oc=5",
+            "published_at": "2026-12-07T06:55:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Comac, Airshow China Fuarında Yerli C919 Modeli İçin Yeni Taahhütler Aldı",
+        "summary": "Comac, Zhuhai kentinde düzenlenen Airshow China etkinliğinde yerli C919 yolcu uçağı için yeni iç pazar taahhütleri aldığını duyurdu. Çin merkezli üretici, dar gövde pazarındaki payını artırma stratejisini sürdürüyor.",
+        "why_it_matters": "Dar gövde pazarında Airbus ve Boeing ikilisine karşı Comac'ın bölgesel ve küresel rekabet gücünü izlemek açısından önemlidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Comac",
+          "C919",
+          "Airshow China"
+        ],
+        "subcategory": "other_oem",
+        "entities": [
+          "Comac"
+        ],
+        "id": "dfd092e60c",
+        "sources": [
+          {
+            "name": "FlightGlobal",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEFfZXlvcE1UVHctdHBjNUpDc2t4aFFmQW9mMDFUdWttZkpNeVVibms2SUhtbVpLZFF5ZlVQNDg4U2tJd1BEVGl2dUtJSlVMMFZKajVDcFFBbmVZOHd3MnlQOEo3UXNKZ1o1cGNXR0ZqVFR1anI3MHBOckpndzVGNWtpQTRqRHp6eVU4b2laNWQwRnEwWFl4UWZKNWxUSUVhMk5lQ21YVVZtQ2p0Y3c?oc=5",
+            "published_at": "2026-12-07T07:38:32.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "British Airways Airbus A320 Münih Yakınlarında Kabin Basınç Kaybı Yaşadı",
+        "summary": "British Airways işletmesindeki bir Airbus A320-232, 6 Aralık 2026 tarihinde Münih yakınlarında seyir halindeyken kabin basınç kaybı (loss of cabin pressure) yaşadı. Olay sonrasında uçuş ekibi acil alçalma ve standart emniyet prosedürlerini uygulayarak güvenli iniş gerçekleştirdi.",
+        "why_it_matters": "Kabin basınç kaybı senaryolarında acil alçalma (emergency descent) ve ECAM prosedürlerinin uygulanması açısından kritik bir operasyonel vakadır.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "A320",
+          "cabin_pressure",
+          "emergency"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-12-06T17:59:47Z",
+        "location": "Münih, Almanya",
+        "aircraft_type": "Airbus A320-232",
+        "registration": "G-EUUU",
+        "operator": "British Airways",
+        "flight_number": null,
+        "flight_phase": "cruise",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "Kabin basınç kaybı meydana geldi"
+        ],
+        "operational_findings": [
+          "Münih yakınlarında acil durum prosedürleri uygulandı"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "c06f3741e1",
+        "sources": [
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jY1ZiXzlLN21NYlQ2dGJhZGlSNHh2eHVURUZOeW5PeE9sZS1MMnFTc1lrZlNfYzZFUWZQX0lSYmR6eXFYOU1KTGNwNk96UG5WYXI1WlZ3X3Y?oc=5",
+            "published_at": "2026-12-06T17:59:47.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY'nin Van Seferi Teknik Arıza Nedeniyle İptal Edildi",
+        "summary": "Türk Hava Yolları'nın Medine'den gelen uçağının gerçekleştireceği Van-İstanbul seferi teknik arıza nedeniyle yapılamadı. Arıza sonrasında uçağın rotası ve operasyonel planlaması değiştirildi.",
+        "why_it_matters": "Hat bakım süreçleri, beklenmeyen teknik arızalar ve operasyonel aksaklıkların rotalama üzerindeki etkisini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "teknik_ariza",
+          "Van"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Van, Türkiye",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": "Türk Hava Yolları",
+        "flight_number": null,
+        "flight_phase": "standing",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "Teknik arıza tespit edildi"
+        ],
+        "operational_findings": [
+          "Sefer iptal edildi ve rota değiştirildi"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "677acbce98",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2REekxzU0xYQ1QxaUZHR0U2UzBvSG1uNFNBeTBtb0F2b2ZCNWlYV2RPTFZ5cFc0VzB2ckxjMXBjcUpaV0hWSlNoaHp4WkxJTjJiU21kdHp2OWdvSm5qbzJybGhmZmcwUnpJVlpJam1WV2xabmhUZlV3STR2MlAzLXRaXzNTeVZEUkVOVGhKVWw4cS1LS1RBMVpyb3JRdw?oc=5",
+            "published_at": "2026-12-06T19:25:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZEVkUVhXeE9VMXZzM3JWLURtWUhoTlhNcmNQMjFfV2pIVlhRalFBRUhGQmVKWnJSc3dJekFacC1jNTZXeDJnLTRrV0tYQzJSeEc1djJYNk1HX0ZBV3ZJN0dsTXFWbXBLZ2xFdC1lTTJuSHF2R2o2Y1hjUGEzQVhHUlNTdUFvTkVMN3V0akZzZG9kSWR2UzY0MUZPZVhfRWxIYkhlSlNscWU4OExmdjUyWU00SHFWNkh6TTN3Z1lnc2htdw?oc=5",
+            "published_at": "2026-12-06T15:37:21.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "THY Uçuş Akademisi'ne İki Yeni Uçuş Simülatörü Eklendi",
+        "summary": "Türk Hava Yolları Uçuş Akademisi, pilot eğitim kapasitesini artırmak amacıyla filosuna iki yeni uçuş simülatörü dahil etti. Bu yatırım, cadet pilotların tip eğitimi ve CRM/TEM odaklı hazırlık süreçlerini destekleyecek.",
+        "why_it_matters": "Pilot eğitimi ve simülatör tabanlı yetkinlik kazanımı operasyonel emniyet için temel unsurlardır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "simulator",
+          "flight_training"
+        ],
+        "subcategory": "training_crm",
+        "regulators": [
+          "SHGM"
+        ],
+        "operational_takeaway": "Simülatör eğitimlerinin artırılması, anormal durum (abnormal/emergency) yönetim becerilerini doğrudan güçlendirir.",
+        "id": "14902191fc",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MYnRaM2V0ME5PRXlGWTdaWWF6aHI4TU1TdTh4Qm5NWG9GeUwtTmhwQU1IRVZaX1hzMkV0b0hnMTlfNTdQQmNYbEI0UFdYbGkzVU5tTVM3MGtzQld4YlN5S0NzNy1EUzhabEtuZW5qdGxHUnVaOWZseTVnZ2otTzA?oc=5",
+            "published_at": "2026-12-06T18:08:34.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "NSA, Yapay Zeka Destekli Kriptografi Çalışmalarına Yönelik Kısıtlamaları Değerlendiriyor",
+        "summary": "ABD Ulusal Güvenlik Ajansı (NSA), yapay zeka destekli kriptografi çalışmaları ve güvenlik açığı analizleri üzerinde olası kısıtlamalar getirmeyi tartışıyor. Bu hamle, hassas şifreleme teknolojilerinde yapay zeka modellerinin denetlenmesini hedefliyor.",
+        "why_it_matters": "Kriptografik sistemlerin güvenliği ve yapay zeka modellerinin güvenlik politikalarıyla uyumu açısından kritik bir regülasyon gelişmesidir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "NSA",
+          "cryptography",
+          "policy_safety"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "NSA"
+        ],
+        "developer_impact": "Kriptografi odaklı yapay zeka araçları geliştiren ekipler için olası yasal ve teknik uyumluluk kısıtlamaları getirebilir.",
+        "id": "16c3a58a9c",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+            "published_at": "2026-12-06T20:29:13.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Google, Gemini API İçin Konuşma Ortasında Sistem Talimatı Güncellemesini Duyurdu",
+        "summary": "Google, geliştiricilerin Gemini API üzerinden aktif bir sohbet oturumu esnasında sistem talimatlarını güncelleyebilmesine olanak tanıyan yeni bir özellik yayımladı. Bu yenilik, modelin çalışma anındaki yönlendirme esnekliğini artırıyor.",
+        "why_it_matters": "Geliştiricilerin yapay zeka ajanları ve akış kontrolü üzerindeki dinamik müdahale imkanlarını genişletir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Gemini",
+          "API",
+          "dev_tools"
+        ],
+        "subcategory": "dev_tools",
+        "entities": [
+          "Google",
+          "Gemini API"
+        ],
+        "developer_impact": "Chatbot ve ajan mimarilerinde oturum sonlandırmadan dinamik prompt adaptasyonu sağlar.",
+        "id": "f2ac58bbb6",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+            "published_at": "2026-12-06T17:08:35.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 162,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 103333
+  }
+}

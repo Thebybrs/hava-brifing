@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:29:11.595Z",
-  "latest": "2026-12-06",
+  "updated_at": "2026-12-07T08:03:39.887Z",
+  "latest": "2026-12-07",
   "briefings": [
+    {
+      "date": "2026-12-07",
+      "path": "2026-12-07.json",
+      "headline": "THY Van Seferi Teknik Arıza Nedeniyle İptal Edilirken, British Airways A320 Münih Yakınlarında Kabin Basıncı Kaybetti",
+      "counts": {
+        "commercial_aviation": 2,
+        "accidents_and_incidents": 2,
+        "piloting_and_ops": 1,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-07T08:03:39.883Z"
+    },
     {
       "date": "2026-12-06",
       "path": "2026-12-06.json",
