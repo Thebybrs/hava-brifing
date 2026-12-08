@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:09:22.056Z",
+  "window": {
+    "from": "2026-12-07T06:08:23.748Z",
+    "to": "2026-12-08T06:08:23.748Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "THY uçağına asılsız bomba ihbarı Zagreb Havalimanı'nda geçici olarak trafiği durdurdu.",
+  "tldr": [
+    "İstanbul'dan kalkan THY uçağına yapılan asılsız bomba ihbarı nedeniyle Zagreb Havalimanı geçici olarak uçuşlara kapatıldı.",
+    "Airbus, yıllık teslimat hedefine ulaşabilmek için aralık ayında rekor düzeyde 161 uçak teslimatı yapma baskısıyla karşı karşıya.",
+    "ABD Kongresi, 2031 yılına kadar ADS-B In sisteminin zorunlu hale getirilmesini öngören bir uzlaşma metni açıkladı.",
+    "Archer Aviation, Boeing'in birimlerini satın almasının ardından iş gücünün %20'sini işten çıkaracağını duyurdu."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Airbus, Yıl Sonu Hedefi İçin Aralık Ayında 161 Uçak Teslim Etmek Zorunda",
+        "summary": "Airbus, kasım ayında 88 uçak teslimatı gerçekleştirdi. Yıllık teslimat hedefine ulaşabilmesi için aralık ayında rekor kırarak 161 uçak teslim etmesi gerekiyor.",
+        "why_it_matters": "Üreticinin tedarik zinciri ve üretim kapasitesindeki son durumu doğrudan gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "deliveries",
+          "fleet",
+          "manufacturing"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "0cbbea511d",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb0pacDdIY0VTVW1zSW0yaEJwNkZrTVlGNWI5SjlBeGRtRnRhZjhZNmItdnpiUEZvR012OHMwMlZKYTFMaXV1dGQ5U2ZzMGdoY2JGWTMxdVpwRkVjYldFQmxFaTJzLVpZRkhrSjVJZ0Rka2FYbklrUHV4anZ4cXh1QkFJNVJwbGU2OHNmXzh6eWZyZw?oc=5",
+            "published_at": "2026-12-08T02:39:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWnprbU9obzVpcEk5NUNESnhOd1lZbXNxcWJmY1F2SFlMT04tXzctNWtJSmp5cTM1cVpfTGNfMkQ4Ylh2WllLcEp0cTdWeWFzVVp2ZTN1TS1oTl9FQU9SR2ZlWGU1clhyWnNMOUJlSWNLZUtwSzRQZTJVTW5uRnhIX0JZdE54dUZxRGpkd0pCYm9QOURPV1RxeGQxWVNtTlBpaERMU0R3Y01GOWlXT2JDWEdTeFZJUzJW?oc=5",
+            "published_at": "2026-12-08T01:59:26.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVXlyOXYxQUZEVXVwbWVLT2RuNTNtOGNsMkNGblpEX3podld4dUtDLTE4SDZRRGVYa1UxejhNRlNySTYzN0NQTUgyYjVQR3VFS3F0SkpnZkxGakFjWERwck5TMEtSOXloUUN6a24zaXBwV2V1eElMZExfcmlnaEJTc3Y4WFpSc1lfdWtMTjhzYVNtdncyTzlXRmlDYjFiaUJJNU1DRTc2WmY0c1pKUDJCcEJhaVJOUVNORnVBdWtRRE5URk5pcHZUQkNRQQ?oc=5",
+            "published_at": "2026-12-07T23:05:19.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GOW51SlU0dDE2Wmc3RzdPNjR4TWtFRTVOM2x0aUJ5cWtoaXRFWnIzMGhlbTg2RUViNnlncmphYU5OSlIzVG9ETFdEbmYyTnhCcVZiVFlyTWhUNzRUYWJYUDhselFYZzdPT3RRNncwSGEwTEFTeXNPNUJhbm95d9IBgwFBVV95cUxPWFFWX1pnaUVLRGgxV29xZWZWOGlZaXdwZms1X1BiR3RGMkhzTWhkME40UUlLVXMwTkVEUnBkTGx1QVE4QjI4TE9uc0ZWUGMxaFJVeHNkYUp3cnlMZ2dwNUlRRGZoWVdvRUdQZlhLZEJqcklkNDVqRjBmUmdtT292b0FsRQ?oc=5",
+            "published_at": "2026-12-07T21:57:07.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Archer Aviation, Boeing'in Birimlerini Almasının Ardından İş Gücünü Azaltıyor",
+        "summary": "Archer Aviation, Boeing'e ait bazı birimleri bünyesine kattıktan sonra iş gücünün %20'sini ve 400'den fazla çalışanı işten çıkaracağını açıkladı.",
+        "why_it_matters": "Havacılık sektöründeki konsolidasyonlar ve eVTOL pazarındaki operasyonel yeniden yapılanmaları izlemek açısından önemlidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "Archer Aviation",
+          "workforce"
+        ],
+        "subcategory": "other_oem",
+        "entities": [
+          "Boeing",
+          "Archer Aviation"
+        ],
+        "id": "0943c704c7",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeC1XYnRac2JfcWYyWUxoVWFVd1RfU2E1cmFLb2sweXdxdUpMMGNMZmpXZTU5NXFRSExQUGltelBWOUhWRzl1TjNVNHlESURtcy1HZVlWaVNIY2dZUWYxQ2tIcFByY19vU0lsZUEzTHluRjIycHR5czFMNnZiS3hKVmZTTUMwc3dJNkVRMTlocFRHbTZ4a0ltR2xIQzNEekx0UkE?oc=5",
+            "published_at": "2026-12-08T06:00:13.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXB4WGVEQ2JfVkFDdVI1X2g1QWZwU2xZWnoxWGJwRFp3VllPWVFpOVdXMFpRS3l1WlQyenBfOHlJQnNPYUhYQWFJaktIcXU2ZGhLSzNmX1pRSUIzUXdWRXR5c19WOUY3RXpTN0Q4d19Zdnk2RHJiQkEybHpzWmNGNEU4ZV9BOUVwWG04TXVpTlNZeGZEX1JzWEtuNFUwOGhBVlFTRlh3MWtoS3VqdTB4RnRQRlY?oc=5",
+            "published_at": "2026-12-07T17:39:46.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Emirates'in 38 Milyar Dolarlık Boeing 777-9 Siparişi Liste Fiyatına Dayanıyor",
+        "summary": "Emirates'in verdiği 38 milyar dolarlık dev Boeing 777-9 siparişinin gerçek ödenen tutarı yansıtmadığı, liste fiyatı üzerinden hesaplandığı bildirildi.",
+        "why_it_matters": "Geniş gövde pazarındaki finansal büyüklüklerin ve liste fiyatı ile gerçek maliyet arasındaki farkların anlaşılmasını sağlar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "Emirates",
+          "777-9",
+          "orders"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "Emirates",
+          "Boeing 777-9"
+        ],
+        "id": "26191282a2",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFY28yMmpoMV9XVlZOYkhsOW5na1FDSEdSc2RxVVFLbXVyZlJ1VHV4bjE5T25HSXpLeFMtajFoUTRXZ2UxanR6MXU0aGR4QnlRU0MwZTktSUV3M1Q2cWhRYnZWT1g2S2tpbzZuZFFJRWZZZ1U?oc=5",
+            "published_at": "2026-12-08T02:14:41.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc3Fyd1ZNMVVKU25LRG1Jb1ktM0szc3JJLUQxM0o3N29xcUlFRUxPYmlfUGFKTGJPQU5reHRwN29ubjhFR2tsYmpJSXRiNUhUMVdTaVNTT09Ob3JZZXduY3VXc3pBSlZENG5tcmdmZzRCdDJiUXJPSnAwMUdPV092MDF5NlRhLVJEbjc4ZERpbWZOTWo1cFBIMy1BWWNUUm5hMFl5STRR?oc=5",
+            "published_at": "2026-12-08T01:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY, Küba Seferlerini Bir Kez Daha Erteledi",
+        "summary": "Türk Hava Yolları, planlanan Küba uçuşlarını ileri bir tarihe bir kez daha ertelediğini duyurdu.",
+        "why_it_matters": "Havayolunun uzun menzil rota planlaması ve operasyonel kapasite yönetimi açısından takip edilmelidir.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "route_network",
+          "Cuba"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "Türk Hava Yolları"
+        ],
+        "id": "2d29d259ab",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVlRS242cDZMR0RORnBTZEg0Vm5vbHVFTFZlOWdKNzlpRHgxTTVWUFY1bE9vdXdkeGpzMEcyTjdZT1I5RjNHQjJLQnJiQ3F2dmY3YkxVWm1XeDZBZWttNjFMV1BQdm44Ulk3cW1LMUJ6OXlINmRIaVJIaGcydmRuaXlpVExGcllYMzVTSHNqcHZ0VjdEMkdncjFlc18?oc=5",
+            "published_at": "2026-12-07T11:22:03.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "İstanbul'dan Kalkan THY Uçağına Bomba İhbarı: Zagreb Havalimanı Kapatıldı",
+        "summary": "İstanbul'dan kalkış yapan bir Türk Hava Yolları uçağına yönelik asılsız bomba ihbarı yapıldı. Uçak Zagreb Havalimanı'na güvenle indi ancak ihbar sebebiyle havalimanındaki uçuşlar geçici olarak durduruldu ve trafik aksadı.",
+        "why_it_matters": "Uluslararası uçuş güvenliği protokolleri, kriz yönetimi ve havalimanı acil durum prosedürlerinin işleyişi açısından kritik bir olaydır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Zagreb",
+          "bomb_threat",
+          "security"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Zagreb Havalimanı (LDZA), Hırvatistan",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": "Türk Hava Yolları",
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": 0,
+        "technical_findings": [],
+        "operational_findings": [
+          "Asılsız bomba ihbarı",
+          "Zagreb Havalimanı geçici uçuş kısıtlaması ve trafik durdurulması"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "ef5c52f4b5",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeVdxd1M1QnllMGZTNFhTQnBHR2FVdllELV9XSllaV1FteWhHV0ktLTJEdldPRGF5dkNfaEEzU1l3UURSTV9HX1RvTUJQcnRmOE4wYlBqZHZINVl4NWNWbkxFWDdWVjhSMS1uTGdfM2dsTW8wMG9NVFpJU01NV2hYY0t1T1NZY3M0aUFGamJUT3lkY3FqMEttb0d3NXJua1pHNWlId0NCS2wtaXZvYzFsUURObURxV2ZCWlE?oc=5",
+            "published_at": "2026-12-08T05:23:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9saW5BN2FkLWVjZWl1a0wxWmhBN2dCeldmeUJieWhDT3NPWXU1VDgtdkM2ZzBtZzFiWjd1MjdkZjY4aHFsOWVfcUhONWFrQnNER1Q5Mk1hOVlGbHJUT1FpQndxTTVtd0FkQklqZ2VWY09fYks3UUZ0OHFmTQ?oc=5",
+            "published_at": "2026-12-07T14:33:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4X3l1YVI1dy1ZYi03cWx2Qk1WdWEtbjJucmYxRDUtak9HMWEzSmphWm9ZYjJTVlJ2WGRydnM1VHlvWEVwSXhjc0VfMmhITGp2RURF?oc=5",
+            "published_at": "2026-12-07T14:05:36.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjVIdGNWX2FYWTRfbm9WOUM1UVBfek4tNUNYbTBKTVUwQWxCUFBYeFRLNE83bWxmU3pMd01LQThIVmVvcE5EVmYwTng4WTczQkhqTnJtbHh0SXY2bS1CU0FZazRVUHZnV0FLdndtYzEwbldtUGV4RU9pUEtGdDI1Qkw3aUtGTTBQLTAxVHNMeUl0bFZhc2VONzZBX3I3TkhDbDU5NDVlVkI5bjJGbEE?oc=5",
+            "published_at": "2026-12-07T12:40:01.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Learjet 36A N527PA Olayı Raporlandı",
+        "summary": "Learjet 36A tipi N527PA tescilli uçak ile ilgili Aviation Safety Network kayıtlarında bir olay (incident) raporlandı.",
+        "why_it_matters": "Genel havacılık ve iş jeti operasyonlarındaki emniyet olaylarının takibi için önem taşır.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Learjet",
+          "incident",
+          "N527PA"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-07T22:55:54Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Learjet 36A",
+        "registration": "N527PA",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "21759dc044",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YblNlU21lbkJkN3pfLWZNWXRnc21wOG9xQmJGQVRSODNWYUQ1VG5BZHBlWlFkS1lfYkd4bDRISEJzaW9CcUZESzhsQlpRN3FDRjM1aHB3?oc=5",
+            "published_at": "2026-12-07T22:55:54.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "ABD Kongresi 2031 Yılı İçin ADS-B In Zorunluluğu Uzlaşmasını Açıkladı",
+        "summary": "ABD Kongresi, hava sahası gözetimi ve durumsal farkındalığı artırmak amacıyla kokpitlerde ADS-B In sisteminin 2031 yılına kadar zorunlu hale getirilmesini öngören bir uzlaşma metni yayınladı.",
+        "why_it_matters": "Aviyonik sistem güncellemeleri ve gelecek dönem regülasyon uyumu açısından pilotlar ve operatörler için bağlayıcıdır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "ADS-B In",
+          "FAA",
+          "regulation",
+          "avionics"
+        ],
+        "subcategory": "regulation",
+        "regulators": [
+          "FAA",
+          "Other"
+        ],
+        "operational_takeaway": "Gelecek dönem aviyonik modernizasyon planlarında ADS-B In gereksinimlerinin operasyonel takvime göre ele alınması gerekir.",
+        "id": "20d6322845",
+        "sources": [
+          {
+            "name": "FlightGlobal",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY09iMGlzWHRrMjRod0p1M0VnNnpNdFJmcThVci04b0pGN0dWUERBY3hZV0Q2Mms3a2Y2UkZDRkg5VVR0M0JETVlpYUNfcHRqSmM0UGpzTloyWDEyWVg4eV9tbS11SHN0X1M1TjE3Zmt6bEVERDNhOTFKa2UxOTB4ajYxTmtpTTljZ0hBS213cWw2eUtLLVVIN2o5NTdEUS02dGF2OEs4ZmxqQQ?oc=5",
+            "published_at": "2026-12-08T01:52:30.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "OpenAI, Tumbler Ridge Okul Çatışması Davalarının Düşürülmesini Talep Ediyor",
+        "summary": "OpenAI, federal bir hakimin ChatGPT konuşma dökümlerinin mühürlenmesi talebini reddetmesinin ardından Tumbler Ridge okul çatışması davalarının düşürülmesini talep etti ve yasal sorumluluk iddialarını reddetti.",
+        "why_it_matters": "Yapay zeka modellerinin hukuki sorumluluğu ve kullanıcı veri gizliliği sınırları açısından emsal teşkil edebilir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "ChatGPT",
+          "lawsuit",
+          "policy_safety"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "OpenAI",
+          "ChatGPT"
+        ],
+        "developer_impact": "Model çıktıları ve kullanıcı verilerinin gizliliği ile ilgili hukuki süreçlerin geliştirici platformlarını nasıl etkileyeceği yakından izlenmelidir.",
+        "id": "b370e42f63",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+            "published_at": "2026-12-07T15:47:33.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Cohere, Açık Kaynak Transkripsiyon Modelini Güncelledi ve Nano Versiyonunu Çıkardı",
+        "summary": "Cohere, dikte ve konuşma temizleme modlarına sahip güncellenmiş açık kaynak transkripsiyon modelini ve yeni nano versiyonunu piyasaya sürdü.",
+        "why_it_matters": "Konuşma tanıma ve ses işleme projeleri için alternatif hafif modeller sunar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Cohere",
+          "open_source",
+          "transcription",
+          "ai"
+        ],
+        "subcategory": "open_source",
+        "entities": [
+          "Cohere"
+        ],
+        "developer_impact": "Nano transkripsiyon modeli, cihaz içi veya düşük kaynaklı ses işleme uygulamaları için yeni entegrasyon imkanları tanır.",
+        "id": "f47b0f5f74",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+            "published_at": "2026-12-07T14:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 145,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 58309
+  }
+}
