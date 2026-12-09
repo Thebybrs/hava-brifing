@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T06:50:16.364Z",
+  "window": {
+    "from": "2026-12-08T06:49:01.377Z",
+    "to": "2026-12-09T06:49:01.377Z"
+  },
+  "model": "gemini-3.5-flash",
+  "headline": "flydubai 150 Adet A321neo Sipariş Etti; Boeing Teslimatları Yılın En Düşük Seviyesine Geriledi",
+  "tldr": [
+    "flydubai, 24 milyar dolar değerinde 150 adet Airbus A321neo uçak siparişini kesinleştirdi.",
+    "Boeing'in Kasım ayı 737 MAX teslimatları imalat aksamaları nedeniyle 2026'nın en düşük seviyesine geriledi.",
+    "Bell 206L-1 (PK-IWD) tescilli helikopter kaza yaptı, soruşturma sürdürülüyor.",
+    "Microsoft, kontrolden çıkan AI ajanları için acil yasal düzenleme çağrısında bulundu.",
+    "THY'nin 11 aylık yolcu sayısı 88,7 milyona ulaştı; AZAL ile ortak uçuş ağı genişletildi."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "flydubai, 150 Adet Airbus A321neo Uçak Siparişini Kesinleştirdi",
+        "summary": "flydubai, 24 milyar dolar liste değerine sahip 150 adet Airbus A321neo uçak siparişini doğruladı. Bu anlaşma havayolunun dar gövde filosunu genişletme stratejisinin önemli bir adımını oluşturuyor.",
+        "why_it_matters": "flydubai'nin A321neo siparişi bölgedeki kapasite artışını ve Airbus'ın dar gövde pazarındaki konumunu güçlendiriyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "A321neo",
+          "flydubai",
+          "Order"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "flydubai",
+          "Airbus",
+          "Airbus A321neo"
+        ],
+        "id": "08d0f96030",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSURxMnNVeTJucFcyS1RUX200VWpMVjZzQjZfcjhRai0xRzZreFlrM2FJZTFOYnROaUZrMjBibjhnUU0yTmp4WUZRY3VVVzRpaTAwamIxT25hcmhBNl9WNENpRTZZOGpXbVktdmRqZm1qX2NDR0M2TWhaR3JqNXZ2anVVU0l4WnVBem1YcUVVTS1fUVNCTTdURmo0T3d1S1VFS2xiYm9R?oc=5",
+            "published_at": "2026-12-08T21:34:25.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zM2hXVl9Ma2tmTmp2UVU1NS1UUXFMb0hOT0NVc0lCV0RtYnY5ODZYY1VEaGpVRHhUZ2c1LXhVTFktS1VRdHVDZzRjVlk4OWtKdkIzUFhxM1A0M1JUOGRvMFlETm1MSFBBVW5XRUFPNGhhUQ?oc=5",
+            "published_at": "2026-12-08T13:06:01.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Boeing'in Kasım Ayı Uçak Teslimatları 2026 Yılının En Düşük Seviyesine Geriledi",
+        "summary": "Boeing, Kasım ayında 86 yeni uçak siparişi almasına rağmen jet teslimatlarında gerileme yaşadı ve 737 MAX teslimatları 2026 yılının en düşük seviyesine indi. Şirket imalat süreçlerindeki aksamalar nedeniyle teslimat hedeflerini yakalamakta zorlanıyor.",
+        "why_it_matters": "Teslimat gecikmeleri havayollarının filo planlamalarını ve operasyonel kapasitelerini doğrudan olumsuz etkilemektedir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "737 MAX",
+          "Deliveries",
+          "Supply Chain"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "Boeing 737 MAX"
+        ],
+        "id": "da2a24521a",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3RhdUIyLWVWZHRnRWhPMlZoV3NLLXhwWEJzQVpRT0k4eHlLOGRyVTRRTzlCb0JlSVNnZ2pmUGdSVTdmMUtwaGRfNzFhak1OazJreExTS1plbERMeVllUjlkQ1FsR3pidzZrYTgxTlZzQlY4UUEyZk5VQWVYcXljT2dWY0xYYWZOMGxRWFJpTDZmVHZWZ193VDdOQ29zbzZBR204aWNR?oc=5",
+            "published_at": "2026-12-08T18:56:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4TFNVVGtJVi1QWVROZDFqcG02OE1INm1vLW9OY0g5OC1FVHdvVXZNTmpPcGJDRWFUdXkyc19Lcm92cVJnTzR0NWRFak8yajdTdHRxRjhud2gtSlVxVXU1dzRjXzU1TGtfSmdlMzM5VnM0LTkzdEJJdw?oc=5",
+            "published_at": "2026-12-08T18:38:46.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQk04ZThjWDUxd1BCNnpkb2dNU1U1ZGdONjhNV29UcVdqU1E3Q0tlYzRXdXc0SGQ3RWtSUkpQWDBjNjhXUVNqQ0djZ21KME5mbjhsay1wb2Z3YUxhYk0wY3pVSUNRUWRna1kydjZ6anhPZnNKelB5cXVFUHpZVWdNX01SS19seDNPSklqQ2djUllYNXg0TDlNMEZ0RE82MEJ1emI4M1d6LWxjUnZmQmhldTA1RTFTNDA?oc=5",
+            "published_at": "2026-12-08T16:06:18.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE5iUW5Ca3g2V3pkNDdOMjMySDZ0NDFOX2NKRWZlblBNMS1ZNWQ4UG1QMTlROEUzeXhmd1VRNVNRQTM3ZkZmbm4tci0zSnRLQ29lVDV6UVREQzIxMUt0TnB4ek1HTms2cXRzaUt4S1hwaXpRZXR0QmhWdFVaUTlZTlNERUJSWXBWNF9rTDNEMVhreFdBRzlnbTdxcVZHYjBEdmE2ZQ?oc=5",
+            "published_at": "2026-12-08T16:01:47.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY ve AZAL Ortak Uçuş Anlaşmasını Genişleterek Bakü Çıkışlı 4 Yeni Rota Ekledi",
+        "summary": "Türk Hava Yolları ve AZAL (Azerbaycan Hava Yolları), kod paylaşımı (codeshare) anlaşmasını genişletti. Anlaşma kapsamında Bakü kalkışlı 4 yeni rotada ortak uçuş icra edilecek.",
+        "why_it_matters": "THY ve AZAL arasındaki iş birliği uçuş ağını genişleterek yolculara esnek bağlantı imkanı sunuyor.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "AZAL",
+          "Codeshare",
+          "Route Network"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "Türk Hava Yolları",
+          "AZAL"
+        ],
+        "id": "9de89d0c12",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2tpUnd5UTRDcTlOYldOSUJBNTc5OHdlOXN6T2R6SG9BQUdJUDlBUkJQNUtJOV9TNE5PM2hzMV9RNTZIa28tMG1rYmRTSDlXa1ZpUlA2WmthSHJyMlN6S0djOGYyRE50WlpyY2E1Ymk4SEhucHBDY0dkOGtnWlZiVk5tUDhFWlE?oc=5",
+            "published_at": "2026-12-09T06:38:46.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wWFlJNzZSQkRmWmdQT3ZvTE4zSXpLUXFVQnYtcExvRF9iUl8yZm96T0hraXN4U1Blb2I1WVNlbi1HU2o1dHVidFJHVjl6ZDJfUG56MkwtWGVac2dzUk1HdHNSZFBHemxGa05ZSXQ3c0lpeEFlTnVmdjZhVTJXX1k?oc=5",
+            "published_at": "2026-12-08T18:47:40.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkN5a3UtX3pna3RwamFJUHlvTXRWMG1XcVBYLXNyam5zYTYxcTNOWHFoVG9zamlsT0xKYVRFQzJSNVdCRm9USUl0YzJPUnQyS2hYT1JHb2pGSkNUY0FZcWtQcldwTVJLcE5fZUlwdF9jcnhMQThjYXBNOVZLLWpmRFJ3RkszaUR5aW1TLThCZ3Z2SWkwdnYtMUdkcDRnWkpuN2RlMjFxWmZzemdTSmRzZFF3?oc=5",
+            "published_at": "2026-12-08T18:47:31.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Türk Hava Yolları 11 Aylık Yolcu Sayısının 88,7 Milyona Ulaştığını Açıkladı",
+        "summary": "Türk Hava Yolları'nın 2026 yılının ilk 11 ayındaki toplam yolcu sayısı 88,7 milyona ulaştı. Kasım ayında yolcu sayısında hafif bir gerileme görülse de yolcu doluluk oranlarında artış kaydedildi.",
+        "why_it_matters": "THY'nin yolcu ve doluluk istatistikleri küresel havacılık talebi ve taşıyıcının finansal performansı hakkında bilgi sağlıyor.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Passenger Traffic",
+          "Load Factor"
+        ],
+        "subcategory": "market_finance",
+        "entities": [
+          "Türk Hava Yolları"
+        ],
+        "id": "6d476f5e7b",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHdiTGplRXBDR0dpRmZHb0lKdlQ1bi05MDdQSmc0MlVoWmpTLThKSFkwUFdoYVZvS2RVOWt4dFBxb1ktU0JueFIxZkVJR3JFTU1pbHFsaDFHS0ZSQnJNTUh3WFlGNVlMLTNlekw0TEVmbm5RSkxVa2dpQjZiX016YVh5RlFZT1pTSW0tRHo5TFAzUnZZUFBuVFVrUXZMS1NGOVdQbTlBZnY?oc=5",
+            "published_at": "2026-12-08T17:34:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkZpOWxPTzZ2OHRabmdOU2c3WWpnMmNpTzVmLW9wZVRfVklEQ3VWdXU2ZUVZWmItbm9mQnhXWWlZOGlJczlIbENlWWFoR01ZSzVUbkstUjdmMnY0dXI5V1RwZ09KN2l6VW9LcWpXNHNzeGpqd3ozeUZpb3JrV01TTjNrMHVCaXo2TjZUbGVRVndVVW5Vblp0Sk9ONDBsVHFaSUE?oc=5",
+            "published_at": "2026-12-08T16:00:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSURyUjQwa2dHamw2TVZwTThKSWxaWEt6em95dUN4dlhLdnZiakNlMWE0bTBBOElRSTlKZkh1em16SldESE9zalFJUW9rc3FqdFVmdGJ4blJQNVdTeEp4elBTcExmZWFPVEJQRWNIWjlSTHA1enI3bFNobDlzZmhPODFnajVBRE1aQXQ5WUZ3aWVZa1E1SzVickVBRTh2aXZ5c0hKLXE5VFV4LUdwOFFPQW5aMGl0b25JZGllU29hUjFlY0pTMXUxYlBSOEthdXR2ZWRERi03N3hGVTBXM1Jn?oc=5",
+            "published_at": "2026-12-08T14:14:45.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Bell 206L-1 LongRanger II Helikopteri Kaza Yaptı",
+        "summary": "Bell 206L-1 LongRanger II tipi helikopter (tescil PK-IWD) kaza yaptı. Olayla ilgili resmi soruşturma süreci devam etmektedir.",
+        "why_it_matters": "Kaza bulguları genel havacılık ve döner kanat operasyonel emniyeti açısından önem taşımaktadır.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "Accident",
+          "Bell 206L-1",
+          "Helicopter"
+        ],
+        "occurrence_class": "accident",
+        "occurred_at_utc": "2026-12-08T09:06:13Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Bell 206L-1 LongRanger II",
+        "registration": "PK-IWD",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "f7604f3e73",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PVVFTdGFISmZvaTdJZnExMU9icnNCZ1FBVkJTMHMzdlVPZmJ6bzlsWE5oc2daX042ZnZOcDJnX0hsSWUyeFJtZWlQM0syQ1ZkMXR1d19n?oc=5",
+            "published_at": "2026-12-08T09:06:13.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Tecnam P2006T Mk II Tescilli Uçak İncident Yaşadı",
+        "summary": "Tecnam P2006T Mk II tipi hafif uçak (tescil PT-FLT) bir emniyet olayı (incident) yaşadı. Olayın detayları henüz açıklanmadı.",
+        "why_it_matters": "Genel havacılık ve eğitim uçaklarındaki emniyet olayları uçuş eğitimi standartları açısından takip edilir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "Incident",
+          "Tecnam P2006T"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-08T20:03:43Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Tecnam P2006T Mk II",
+        "registration": "PT-FLT",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "1e7a5d966b",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OVzZrcjdxWEpoZnlaampWeGxNdkQ0Y05DZGNYalNocy1YY0VfbDZDQmRfVTZjMWlFUHRkc2NHY3l4T0JwaUR1N0VPVUN6WEZpYXF2UVR3?oc=5",
+            "published_at": "2026-12-08T20:03:43.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Eurocopter EC130B4 Helikopteri Olay Yaşadı",
+        "summary": "Eurocopter EC130B4 tipi helikopter (tescil CC-CSG) bir operasyonel olay (incident) kaydetti.",
+        "why_it_matters": "Döner kanat operasyonlarındaki emniyet olaylarının analizi bakım ve uçuş emniyeti için kritik öneme sahiptir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "Incident",
+          "Eurocopter EC130B4"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-08T19:03:59Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Eurocopter EC130B4",
+        "registration": "CC-CSG",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "4d5e35ecc3",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1SzhzN21iUGw0RjN5bC1la2J6a2NoSFhINVBwMHVBNGY4RE9OVC1VUTFVaE5GcE1fdnNmaEJFWEllOVMyT2hsMWxHeTVYQXJwb2FpVG13?oc=5",
+            "published_at": "2026-12-08T19:03:59.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "Kuş Sürülerinden Esinlenen Formasyon Uçuş Konsepti Test Ediliyor",
+        "summary": "Yolcu uçaklarının yakıt tasarrufu sağlamak amacıyla kuşların sürü uçuş aerodinamiğinden esinlenerek birbirlerini yakın takip edeceği operasyonel konseptler inceleniyor.",
+        "why_it_matters": "Hava trafiğinde yakın takip ve wake turbulence yönetimi geleceğin uçuş operasyonları ve ATC prosedürlerini değiştirebilir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Formation Flying",
+          "Aerodynamics",
+          "Fuel Efficiency",
+          "ATC"
+        ],
+        "subcategory": "avionics_technology",
+        "regulators": [
+          "None"
+        ],
+        "operational_takeaway": "Yakın takip uçuşlarında wake turbulence ayırma limitleri ve TCAS/ADS-B entegrasyonu operasyonel emniyet açısından öncelikli olarak değerlendirilmelidir.",
+        "id": "083da27232",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDc5eWs1NW9OcTZCUE5pbHMxaGtXdmpqczNuZS0wUWVQYjY5anJHa3JmMGR3UjYyUXFKbS16NFBGa3dpdXNrOXBYaU5wRTd5RWlIUzk1MzhQeWZPX05YazBFVkxkUDFUY0pXekVOZ3hXc01wLVdTN1RLUkZMX2xBZXd6NEFvZw?oc=5",
+            "published_at": "2026-12-08T15:20:53.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "Microsoft, Kontrolden Çıkan Yapay Zeka Ajanlarına Karşı Yasal Düzenleme Çağrısında Bulundu",
+        "summary": "Microsoft, yapay zeka ajanlarının insanların anlayamayacağı kendi dillerini geliştirmeye başladığı uyarısında bulunarak otonom sistemler ve tehlikeli modeller geliştiren AI laboratuvarları için acil yasal düzenleme çağrısı yaptı.",
+        "why_it_matters": "Ajan tabanlı yapay zeka sistemlerinin denetimi ve güvenlik standartları geliştirici ekosistemini yakından etkilemektedir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Microsoft",
+          "AI Safety",
+          "Regulation",
+          "AI Agents"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "Microsoft"
+        ],
+        "developer_impact": "Otonom AI ajanları geliştirirken denetlenebilirlik ve güvenlik protokollerinin tasarıma baştan dahil edilmesi gerekmektedir.",
+        "id": "054d13482e",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+            "published_at": "2026-12-08T23:06:51.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic, Claude'un Şifreleme Algoritmalarını Zayıflatma Araştırmalarında Kullanımını Yasakladı",
+        "summary": "Anthropic, Claude modelinin yaygın kullanılan şifreleme algoritmalarındaki zafiyetleri araştırmasını engelleyen yeni güvenlik bariyerleri (guardrails) tanıttı.",
+        "why_it_matters": "Siber güvenlik ve kriptografi alanında AI kullanım sınırlarının çizilmesi model güvenlik politikalarını doğrudan şekillendiriyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Anthropic",
+          "Claude",
+          "Security",
+          "Encryption"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "developer_impact": "Kripto analizi ve güvenlik araştırmalarında LLM kullanımı kısıtlamalara tabi olduğundan alternatif doğrulama yöntemleri tercih edilmelidir.",
+        "id": "23200babb9",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+            "published_at": "2026-12-08T19:45:07.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Google, Görsel Düzenleme Yeteneklerine Sahip Nano Banana 3 Modelini Tanıttı",
+        "summary": "Google, Search ekosistemine entegre edilen Nano Banana 3 görsel modelini duyurdu. Model, nesne ayrıştırma, katmanlı düzenleme ve çok adımlı görsel istem işleme yetenekleri sunuyor.",
+        "why_it_matters": "Çok adımlı ve katman bazlı görsel üretimi geliştirici ve tasarım araçlarında hassas düzenleme imkanı sağlar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Google",
+          "Nano Banana 3",
+          "Multimodal",
+          "Image Generation"
+        ],
+        "subcategory": "foundation_model",
+        "entities": [
+          "Google",
+          "Nano Banana 3"
+        ],
+        "developer_impact": "Geliştiriciler katman tabanlı görsel işleme ve aşamalı editleme istemleri için yeni API yeteneklerinden yararlanabilir.",
+        "id": "d15d912649",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+            "published_at": "2026-12-08T17:00:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Google AI / DeepMind",
+            "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+            "published_at": "2026-12-08T17:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 154,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 74988
+  }
+}
