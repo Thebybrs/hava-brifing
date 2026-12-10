@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T06:50:16.368Z",
-  "latest": "2026-12-09",
+  "updated_at": "2026-12-10T07:43:25.392Z",
+  "latest": "2026-12-10",
   "briefings": [
+    {
+      "date": "2026-12-10",
+      "path": "2026-12-10.json",
+      "headline": "THY Uçağına Asılsız Bomba İhbarı ve Yeni 17 Saatlik Asya Hattı Duyurusu",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 3,
+        "piloting_and_ops": 1,
+        "ai_developments": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-10T07:43:25.388Z"
+    },
     {
       "date": "2026-12-09",
       "path": "2026-12-09.json",

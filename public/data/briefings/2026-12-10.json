@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T07:43:25.388Z",
+  "window": {
+    "from": "2026-12-09T07:42:33.066Z",
+    "to": "2026-12-10T07:42:33.066Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "THY Uçağına Asılsız Bomba İhbarı ve Yeni 17 Saatlik Asya Hattı Duyurusu",
+  "tldr": [
+    "THY uçağına yapılan asılsız bomba ihbarı sonrası Hırvatistan'da bir kişi tutuklandı.",
+    "Yeni Zellanda otoriteleri, 13 binden fazla Airbus uçağında motor durdurabilecek şalter kusuru olduğunu bildirdi.",
+    "Boeing, Washington'da yüzlerce mühendislik ve teknik çalışanı kapsayan işten çıkarma dalgasına başladı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "THY'den 17 saatlik yeni hat hamlesi",
+        "summary": "Türk Hava Yolları, yüksek getirili Asya yolcu pazarını hedefleyen 17 saatlik yeni bir uçuş hattı kuracağını duyurdu. Bu stratejik adım, uzun menzilli operasyon ağının genişletilmesini amaçlıyor.",
+        "why_it_matters": "Uzun menzilli operasyonlarda filo verimliliği ve rota planlaması açısından pilotlar için kritik bir gelişmedir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "RouteNetwork",
+          "LongHaul"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "Türk Hava Yolları"
+        ],
+        "id": "127a74c171",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWE1NjNZYXNYZTRfemhYRS1lOThvWHBjdTlmNERxa3RrTTVDbmFCLWZmTUUwTFhXVFBkbHFXd2FhLWFJOW9COEZnTWd4NVh1UmtKNy01WDJrMWNWTjY2SWRKN0dnQUk2UG5vS0lDaURvM3BUMncteXg4NlgtVkI2OEgxd0hlbUdNOGlLRnI5RHEyWVNDTEktRmR2WTI?oc=5",
+            "published_at": "2026-12-10T07:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Airbus A350F ilk uçuşunu gerçekleştirdi",
+        "summary": "Airbus A350F kargo uçağı ilk test uçuşunu başarıyla tamamladı. Bu gelişme, küresel hava kargo pazarında geniş gövdeli uçak rekabeti açısından önem taşıyor.",
+        "why_it_matters": "Yeni nesil kargo uçaklarının operasyonel entegrasyonu pazar dinamiklerini doğrudan etkiler.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "A350F",
+          "Cargo"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "A350F"
+        ],
+        "id": "7ef1d0163c",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGFXajZ4NjFUM2NLb0w1QldkZDRvYW0yeWYwN293U2pqX1ZQenRzZjV1N181SEdTT3BiWm93cjMyVjhrOW83TkRiWVI5RTF3MjAwQ2tmYjdSOFEtX3ZFbXRUak1jd2dMSTJVTmN3STRmU0RyaHFQc09tUko3NXpWR0JXLTdrZ3pPRmpoLVlYZnBhWlZ1b0ZkdVJvek40RTRfRU8ySS1neFBiQQ?oc=5",
+            "published_at": "2026-12-09T17:38:15.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Boeing Washington'da işten çıkarmalara başladı",
+        "summary": "Boeing, Washington'daki ticari uçak biriminde yüzlerce mühendislik ve teknik çalışanı kapsayan işten çıkarma dalgasını başlattı. Şirket, bu adımların 737 MAX üretim hızını etkilemeyeceğini belirtti.",
+        "why_it_matters": "Üretim hattındaki işgücü değişimleri, imalat kalitesi ve tedarik zinciri güvenilirliği açısından yakından izlenmelidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "Workforce",
+          "737MAX"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing"
+        ],
+        "id": "39900f685a",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1AtUmVXQ2JKSnc0R0N2dnhVVXJhVTQzZkdwY09BNlk2WXR3THYxenlWWm5tTlZ4MzRRSmpUcmpHZXoyTWdWNGhzenNINnVZMTBqTlgtQ2pRVEltYzkzN0J5N2E2M21CTUJSYjJvY3RZVWtQdnppczNKMFJBWXJmUTN4T1ZHV0x2WGhtT0tvVXR3NmxHVU9ud3hXMTJscjRjV1VwNlQ0WUlycWxta1FZ0gHDAUFVX3lxTE41N0dncW9KaWZVa2g3NmVhOHRfSkFrczNQSkYxWUFLSXRmUjg2UDd0TU81VXZ6SWVWeVljNHZJeDFqU3J5dEdKMlJ5eU91VzZhTHZnSnh5UkVIcGJsdkoxV0RHTFhVaTZzUTU5TEowaTZscVQ4Tnc4NDJORXN6ZGpuVk1TMVdJM0tHS18zMFhFNjFzZnRjd0JiWlp4X2pYR1g0YW5TMzNsb01ucW1FWnBqbHpZVkVDMjZidHRaRTJGX1Fodw?oc=5",
+            "published_at": "2026-12-10T04:57:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTDY0UmRHcF9QWUk1UkJpRS1yMS1DWkxXaGFxaUpiY0tsT3FoZXhLMUR4MERKYmRLdzMzVE1TU0RFRVU3NHRQQWE3Q0x1dGFwa2JxalYzQjNOSWZUZ2VlMFRYZzlzd3Z1Z3ctQlhZaVFQbHplZWczdC1RckdtWUpsQVRvdXlMZTZhTDFEUk5SZFRJM1ZudFFKQ2MxaW1mb3Q5MUpZ?oc=5",
+            "published_at": "2026-12-09T23:21:26.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
+            "published_at": "2026-12-09T21:42:38.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "THY uçağına bomba ihbarı: Hırvatistan'da şüpheli yakalandı",
+        "summary": "Bir Türk Hava Yolları uçağına yönelik gerçekleştirilen bomba ihbarı sonrasında uçak operasyonel prosedürler çerçevesinde yönlendirilirken, olayla ilgili bir kişi Hırvatistan'da tutuklandı ve soruşturma başlatıldı.",
+        "why_it_matters": "Güvenlik tehditleri ve acil durum prosedürlerinin devreye sokulması kokpit ve kabin ekipleri için yüksek kriz yönetimi gerektirir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Security",
+          "BombThreat"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Zagreb, Hırvatistan",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": "Türk Hava Yolları",
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": 0,
+        "technical_findings": [],
+        "operational_findings": [
+          "Bomba ihbarı nedeniyle uçuş operasyonunda kesinti yaşandı",
+          "Hırvatistan'da güvenlik birimleri şüpheliyi yakaladı"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "dea2c0b2cb",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOU1Rc1VjUlI4SzQ5SlZhdG1pdThpUTV6T3QxWnZzZlk2S0k5OS1PN3Z4ZEtGb0hZLUJ2LVpJMHhoMmpTSUdpWVdEM0ttNWtsd0l4MFlZOFpLaUNteGJwYUMzZExBNVc1XzJGYWRpRV9iVmluTTZYUWZKNWlOdXlzcE9NZThVNHNsb3BQYw?oc=5",
+            "published_at": "2026-12-10T07:28:11.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSHhvdTZhT1g1MGtySU1RWjlRQkcyREtDU2FFYWJpc0s5eXFpTDY1emVNdnQ3YTdtZ1ViMmNaMGd2YTlwNXNNcGN6eXU2ZGlUX2VRbHRPSF9ZWTlUVmNQazhzWWphM1N1U2ZfNEJfbUd6U3ZBTFI0TnZJaEtrOHQyczF4QUw1ak9Kdzh0N3JyU3pIa0FtOEplX1J0a3FYODdDNlNGN1h2ajE5RF9YcVkxTHpTd0lPRWtZ?oc=5",
+            "published_at": "2026-12-10T07:11:04.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNHRYUDF2WTZrQkFUMFo3TDFXMXlNUWhjWE1wZGw2NmF5dS03VGhPcUxWV0t4NWpYN21QTDAzMGdWcE9MSm5CTXNBc1BSVVpINDdrMzVFaVJGemdtY1J2c2swNVJjYUpPZ1lrb0ZwZTJ5bnRrTTNPMlAwbTFzWXhHUDFGdDBHTjdFMVVtd2Rn?oc=5",
+            "published_at": "2026-12-10T06:34:26.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFFXNVpJTml0NV9BQ2o0Q0NBdkNsZ1FWbWRSTWlqZEZLNkhVWXlHaGd1ZzZUVTFfandESUJLMkdoNFBWbDFIdkNWSHJqWkZ6U1NIS1FPTlhndk9WTGY2eGdfRHlzOVZfT2UtTWloMFBoMmFubzBLdW55X25SZEtoVDdmYWNrYUlvNnVhS1A4UmI?oc=5",
+            "published_at": "2026-12-09T21:18:20.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Incident Boeing 767-323ER (BDSF) N349CM",
+        "summary": "Boeing 767-323ER (BDSF) tescilli N349CM uçağı bir olay (incident) yaşadı. Olayla ilgili resmi raporlama ve inceleme süreçleri havacılık emniyet birimleri tarafından yürütülmektedir.",
+        "why_it_matters": "Kargo konfigürasyonlu geniş gövdeli uçaklarda meydana gelen teknik olaylar sistem güvenilirliği açısından izlenmelidir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "Boeing",
+          "767",
+          "Incident"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-09T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Boeing 767-323ER (BDSF)",
+        "registration": "N349CM",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "ee74083b94",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBldE9fWm0wWmNHRC1YZHJnMm02eHVYUEpONE1KNmJZNVBrSTBJVjdyYjFKdk1FSVJXYy1FdEd5THlpZkNjYXhkVFhFS3k5dnlCNkhVOXh3?oc=5",
+            "published_at": "2026-12-10T02:03:13.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Accident Cessna 152 SP-REL",
+        "summary": "Cessna 152 tipi SP-REL tescilli hafif uçak bir kaza kırım olayı yaşadı. Emniyet otoriteleri kaza kırım incelemesini sürdürmektedir.",
+        "why_it_matters": "Genel havacılık kazalarının analizi, temel pilotaj ve uçuş emniyeti dersleri çıkarılması açısından önemlidir.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Cessna",
+          "Accident"
+        ],
+        "occurrence_class": "accident",
+        "occurred_at_utc": "2026-12-09T18:12:07Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Cessna 152",
+        "registration": "SP-REL",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "b0b9289772",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SbmRvRHFfSVA1TjNtak5UdXpfUXdyQkM3OFBFQkF6aEdHVkZQaHEwZ0hDNjg4b0l4YS1jOEZPVFpTeFVrLWJCdUNQb0YzZ2dkR1VwcnN3?oc=5",
+            "published_at": "2026-12-09T18:12:07.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "Yeni Zelanda Otoritesinden 13,000+ Airbus Uçağı İçin Motor Yangın Şalteri Uyarısı",
+        "summary": "Yeni Zelanda soruşturma otoriteleri, 13 binden fazla Airbus yolcu jetinde motor yangın şalterlerinde tasarım kusurları bulunduğunu ve bunun uçuş sırasında istenmeyen motor durmalarına (engine shutdown) yol açabileceğini bildirdi.",
+        "why_it_matters": "ECAM arıza yönetimi ve acil durum checklist prosedürleri açısından kritik bir emniyet bültenidir.",
+        "importance": 5,
+        "confidence": "preliminary",
+        "tags": [
+          "Airbus",
+          "SafetyAlert",
+          "EngineShutdown"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "Other"
+        ],
+        "operational_takeaway": "Kritik sistem arızalarında QRH ve ECAM prosedürlerinin eksiksiz uygulanması ve olası motor durması senaryolarına karşı hazırlıklı olunması şarttır.",
+        "id": "d5edd356e0",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDJDRFFCWUJGWTNxQW5WY0xZVDBsS3VjRVNoMk9LZWpWY0U5RjhJT3Jhc3lGLUprWWhGX0E4VE13MEZtX2d5ajZna2U0R0IwbDdWVmNVWGpBejRObXMxUThWaVZpcktRbkhJNUZoQkYxV1RnVy1TQUpORHdKSW9DeVVPUHdIelNWOU04aWxtUWIzWHdsRHJBMm1CMTM3V0hWZmZxQTNTRU1HajhOREVLaA?oc=5",
+            "published_at": "2026-12-09T22:32:06.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVVU4a3UyQ2daSzNHNE5IT0FjQ2JVYU9nTnJ4RWQ5ZzhwamVScjBJTHVJVFJoemI5X1VTRnhueVBFYUpQMS1mWEJPVm0ybUxqZlNvS1N5b3haeXdSTzFQY3ZacTlPclZ0TXJXNDhrcHFWUkpYVmNMcF9wSU4xS3lScV9WQUM1M09GRFd4cjA4TmtyZXdZZkxfSmtQeVVCcjBHYUx5LXpvQktkTHQ2ZTFOY192SUdJaVh0X2xrNXpraVRraG1UcGJHajVpTGtURU43cE56VTJUOXdVNDBvUVF4a2RkNzM?oc=5",
+            "published_at": "2026-12-09T21:21:49.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUTh1WTVZYzFiLU5uejNnWGJrYU9ZdmFXdzljbE83WVFZVlJuRUI5OVRZaVh4XzFneEYzUGgzZWhvNTRNX3JOSVppMjJlZnZ2c0IzaUZWLXFoc1FsZkJQQ3EyYWIxbGpmOU1WWjRRSEpHV2U1N3p5UzFCZ0tOX0JlZ21LakhxQWp6WHVfVlp2N05ySEZ3R19iSUI2WC1YMWNNVlBqU2FwZExlNFVCajctRF9GaENyVWl3azFrR0hYN0VmYk9rM3lfUkp0YXJVTnB3RHlFVnRYWjd2U1k?oc=5",
+            "published_at": "2026-12-09T19:51:43.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFVlNzcxVEFHdkNkVFBlU1R1ajhUaHg5b1Y0ZndZNGE5Mm45bGk5c3NYZnJUc0diYUYtTl9rVFZnbkYzTGtkSUl0T1R4OXA2QjNmX1Vqbl9qdGgtY0QxaXpGOWxTUmYwa3BfWXIzVG5iZ0lxVU10WFducHBWMlZrcF85amQ5YmNuOEg3c3NZWXFwa0tfTUVhVmFlb1k5a0VUTHpEUFdqUld3X1NfRXc?oc=5",
+            "published_at": "2026-12-09T15:45:37.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "NVIDIA'dan İş Dünyası ve İhracat Uyarıları",
+        "summary": "NVIDIA, resmi 10-Q bildiriminde ihracat uyum kuralları, Çin satışları ve neocloud altyapı zorlukları dahil olmak üzere iş süreçlerindeki risklere dair geniş kapsamlı uyarılar yayımladı.",
+        "why_it_matters": "Yapay zeka altyapısı ve donanım tedarik zincirinin geleceği açısından geliştiriciler ve sektör paydaşları için temel bir göstergedir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "NVIDIA",
+          "AI",
+          "Infrastructure"
+        ],
+        "subcategory": "infrastructure_chips",
+        "entities": [
+          "NVIDIA"
+        ],
+        "developer_impact": "Donanım tedarik ve ihracat kısıtlamaları, büyük ölçekli model eğitimi maliyetlerini ve altyapı planlamasını doğrudan etkileyebilir.",
+        "id": "c243c632d3",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+            "published_at": "2026-12-10T00:38:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 143,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 52323
+  }
+}
