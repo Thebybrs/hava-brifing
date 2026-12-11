@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T07:43:25.392Z",
-  "latest": "2026-12-10",
+  "updated_at": "2026-12-11T09:19:48.345Z",
+  "latest": "2026-12-11",
   "briefings": [
+    {
+      "date": "2026-12-11",
+      "path": "2026-12-11.json",
+      "headline": "Runway excursion Serious incident Boeing 737-33A EP-VAT, Thursday 10 December 2026 - Aviation Safety Network",
+      "counts": {
+        "commercial_aviation": 6,
+        "accidents_and_incidents": 5,
+        "piloting_and_ops": 0,
+        "ai_developments": 5
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-11T09:19:48.340Z"
+    },
     {
       "date": "2026-12-10",
       "path": "2026-12-10.json",

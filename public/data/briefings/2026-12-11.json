@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T09:19:48.340Z",
+  "window": {
+    "from": "2026-12-10T09:17:52.500Z",
+    "to": "2026-12-11T09:17:52.500Z"
+  },
+  "model": "rss-fallback",
+  "headline": "Runway excursion Serious incident Boeing 737-33A EP-VAT, Thursday 10 December 2026 - Aviation Safety Network",
+  "tldr": [
+    "Runway excursion Serious incident Boeing 737-33A EP-VAT, Thursday 10 December 2026 - Aviation Safety Network",
+    "Airbus A330 MRTT+: New-Generation Tanker Makes First Flight - MiGFlug",
+    "Boeing 737 MAX 10: First Everett-Built 737 Makes Maiden Flight - MiGFlug",
+    "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "Incident Boeing 737-846 (WL) JA305J, Thursday 10 December 2026 - Aviation Safety Network"
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Airbus A330 MRTT+: New-Generation Tanker Makes First Flight - MiGFlug",
+        "summary": "Airbus A330 MRTT+: New-Generation Tanker Makes First Flight MiGFlug",
+        "why_it_matters": "Airbus News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "aviation",
+          "Airbus",
+          "rss_fallback"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "c37e2ff12c",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnJ4S3dvTUl1S0F0Tk5ad1N1U1lFYUZCb2tQckRXV1ktc3BsMHBqM2NNdWM1emZNeDlkQWhGNGIzY3BweDAyTUNuSUtWQm42N2tiRldCN0JfYXdaRW00QkJjSkxzRmJyMmJtN25feTNndTItcjkzUUNGOEZhZ3J1VGUwY01xZGlSVlhsZnE5NnJJSWpURkNGcQ?oc=5",
+            "published_at": "2026-12-11T09:13:01.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Boeing 737 MAX 10: First Everett-Built 737 Makes Maiden Flight - MiGFlug",
+        "summary": "Boeing 737 MAX 10: First Everett-Built 737 Makes Maiden Flight MiGFlug",
+        "why_it_matters": "Boeing News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "aviation",
+          "Boeing",
+          "rss_fallback"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing"
+        ],
+        "id": "86a299ac0d",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeko2WUJjaFpHTFBJSUxVT3lmMzl6SUdURzVzWkc4bHBXd19YanY0UlJtcDhkTEJHSWJ6Wng0RnI0Y3Y4a3dGSTdCLWpoLVl5RVQ1bnRGTUlwSFloQV9haWR1YVRUVl80Q25WU0V2SWNRUWVLV2VMc0FyOHRFRy0tY0lRb1k1aXNQNXhIMXBNa2JadUlRNC0tb3FHWlR6cmFMeVE?oc=5",
+            "published_at": "2026-12-11T09:11:50.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "New Zealand urges Airbus fire switch replacements - Aerospace Global News",
+        "summary": "New Zealand urges Airbus fire switch replacements Aerospace Global News",
+        "why_it_matters": "Airbus News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "aviation",
+          "Airbus",
+          "rss_fallback"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "205cd0ce47",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmZWdnJSNFJYV1VHR21EaVpLSi0ycE5INVhPRjNkTC1zTGo4Qy1BSV83Z3VYYkhhTFozdERiNjZTVm5hRTk4VkM4ejNqN2MybkQ0Yk1WZ3luM2NrQVJqT0lwWjVGWEZlUnhnVWZxNHJmYmk5T0g4SFNjd1RmQlNhdWh5RFE3TktjMGFpMDN0VQ?oc=5",
+            "published_at": "2026-12-11T09:05:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Boeing Has Delivered Over 1,100 787 Dreamliners Since 2011 - Simple Flying",
+        "summary": "Boeing Has Delivered Over 1,100 787 Dreamliners Since 2011 Simple Flying",
+        "why_it_matters": "Boeing News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "aviation",
+          "Boeing",
+          "rss_fallback"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing"
+        ],
+        "id": "28f0d94afb",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTE8tNkd0R2x2UUdkVE9wWWpjMTc3YTQ2Y2RPZXN1T0c1UmduWGQxdVJyOVVCSDJHSUFGQnd6aDhicy1IZDlQTjJLWExvMzlCNDlKTE5XeVRwcUk3RWhiYW8xcTFxVURYZjNRcUlfV3gyeC1iZTdDWEVDZ0xqaGtQajhXM1Nrdw?oc=5",
+            "published_at": "2026-12-11T09:00:17.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Vietnam's Viettel signs helicopter industry cooperation deal with Airbus unit - Reuters",
+        "summary": "Vietnam's Viettel signs helicopter industry cooperation deal with Airbus unit Reuters",
+        "why_it_matters": "Airbus News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "aviation",
+          "Airbus",
+          "rss_fallback"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "34b366f68d",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRldMTVVnWl95RWJOQlFKNmlIZ1RGQi00aktHanRkYmVZdkgtUEJ3ZzV0ZVpmZHBUc0xkZngzbV8tMDlTWjNWMHRMOGlyOGpiYVJhbFY5ZTZEb0VDM2FRWDBrNWwyRDV6SlpuLVItSTBmdlMzOXN6ZUw2LW1Jd2JNYi1vUzFtbXpXM09VVlo0WW1peG50S09rajBMay1DemYzYjB5Q1ZkMVczVVY2ejBwU1FQNG02ajIyZTA1X0VlMkRQYU1Pc016eA?oc=5",
+            "published_at": "2026-12-11T08:27:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Pegasus, İsveç’te THY’nin uçtuğu noktaya yeni hat açıyor - Haber Aero",
+        "summary": "Pegasus, İsveç’te THY’nin uçtuğu noktaya yeni hat açıyor Haber Aero",
+        "why_it_matters": "Türk Hava Yolları / THY (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "aviation",
+          "THY",
+          "rss_fallback"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "THY"
+        ],
+        "id": "02fcdeed33",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNldsNGNwbUJrQnp2M1JnQlNWU1ExRUhxTzAzQUZPbVN2Y1htQXdLNFZQZTBSQlJGcFcyT1NIWkpHam1UZFRteHBaNmcxSXoxb0VxQXg2NTFjemc2V1I3THhZUndzNmpoZFJDUEtJLXpyUzc5dVR3YjQyUjJJN2ZaaHlQajFlWUdxbXRHUG5R?oc=5",
+            "published_at": "2026-12-11T08:04:47.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Runway excursion Serious incident Boeing 737-33A EP-VAT, Thursday 10 December 2026 - Aviation Safety Network",
+        "summary": "Runway excursion Serious incident Boeing 737-33A EP-VAT, Thursday 10 December 2026 Aviation Safety Network",
+        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "accidents",
+          "safety",
+          "Boeing",
+          "rss_fallback"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-10T13:58:43.000Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "ec2075ec05",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rdXAwanRHZFpEQUpDNk91dXJNb1QwMVBXNWJNUHdyWmdoTjBHYlRTemFQeS1TY0lGeDUxSktQLVdHWnZvdGNXcWxmZ1dDU0RYZW0yb1FB?oc=5",
+            "published_at": "2026-12-10T13:58:43.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Incident Boeing 737-846 (WL) JA305J, Thursday 10 December 2026 - Aviation Safety Network",
+        "summary": "Incident Boeing 737-846 (WL) JA305J, Thursday 10 December 2026 Aviation Safety Network",
+        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "accidents",
+          "safety",
+          "Boeing",
+          "rss_fallback"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-10T11:05:00.000Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "be35b02c28",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HN0xVcEVJcEhaTGxZYnNwNy1PbnA3VjRscFpCSWJMRUlIUXhjTnVPT214SjRXNGNtYzdWcmhhQ0ZVQ1Nick5LcTQ3SmIwbXkzNllNM2xR?oc=5",
+            "published_at": "2026-12-10T11:05:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Accident Meyers 200A , Thursday 10 December 2026 - Aviation Safety Network",
+        "summary": "Accident Meyers 200A , Thursday 10 December 2026 Aviation Safety Network",
+        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "accidents",
+          "safety",
+          "Aviation Safety Network",
+          "rss_fallback"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-10T19:38:13.000Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "8d67072f01",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RaWI3QkFpekc4RUNENktka1FOVzliRjhFOFluSlBUbnJJZGxWbFdheXMzU0tuVUZHdm1yRkVjUjdaTVlUbTFpZWhWVnpJVFZHQWlGWk5R?oc=5",
+            "published_at": "2026-12-10T19:38:13.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "ASN Accident Map - Aviation Safety Network",
+        "summary": "ASN Accident Map Aviation Safety Network",
+        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "accidents",
+          "safety",
+          "Aviation Safety Network",
+          "rss_fallback"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-10T18:28:07.000Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "42f6692630",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHQtYjhYTFhuTUx5VnE1MHdDVFpGaHlpTm00OG5PZ1VLUlo2cTl1RHZtMnQ1elk2cmJqQXRaZ2xLaWludS10VHljOXE0LUFJSHVNdXFvVjNKUENpMnRnc09TamZxMTZJZ0FNdUFicVlKTHZOUU1FX1BDMmZna21OaG5VV3dyZGV1elpMZUEtNGY0dF9rZm9nQWl4RzZuUFI5Wl9nbHJXQnQwN1k?oc=5",
+            "published_at": "2026-12-10T18:28:07.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Incident Cessna 402C N4630N, Thursday 10 December 2026 - Aviation Safety Network",
+        "summary": "Incident Cessna 402C N4630N, Thursday 10 December 2026 Aviation Safety Network",
+        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "accidents",
+          "safety",
+          "Aviation Safety Network",
+          "rss_fallback"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-10T18:22:09.000Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "5b1a1b1762",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4V2pySjQ3ai1BUXJrUHRSbFZEQ3ZUTmxOQVZuR3ZfVHdVU2xyS0IwSV85MTYwWExVRUlaVXVDaG9GWExmVkI3cURaV1NJY2dObGRqbzdn?oc=5",
+            "published_at": "2026-12-10T18:22:09.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [],
+    "ai_developments": [
+      {
+        "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+        "why_it_matters": "TechCrunch AI kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "ai",
+          "rss_fallback"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "TechCrunch AI"
+        ],
+        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
+        "id": "f9ee545ddb",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+            "published_at": "2026-12-11T07:41:20.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "How to Make Real Pixel Art Games with AI",
+        "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 97 # Comments: 42",
+        "why_it_matters": "Hacker News (AI) kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "ai",
+          "rss_fallback"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "Hacker News (AI)"
+        ],
+        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
+        "id": "cd9a39f9ba",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+            "published_at": "2026-12-11T06:19:26.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Is your son an open source AI hacker?",
+        "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 377 # Comments: 71",
+        "why_it_matters": "Hacker News (AI) kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "ai",
+          "rss_fallback"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "Hacker News (AI)"
+        ],
+        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
+        "id": "84e8bf690e",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+            "published_at": "2026-12-11T05:00:21.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Elevated errors with Codex and ChatGPT conversations - OpenAI",
+        "summary": "Elevated errors with Codex and ChatGPT conversations OpenAI",
+        "why_it_matters": "OpenAI News kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "ai",
+          "rss_fallback"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "OpenAI News"
+        ],
+        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
+        "id": "0677063e07",
+        "sources": [
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xQ2FRamNlWENocDF3SkFGLWJFTXBsTkhnNC1QeVNnWTdxZ3ZoM0szdGZDS3NNOHhPQ3JpcjR6eE9neDJhdkVIdXhwZXZnS0xHYXlGMW1CTHhRdVl2ZU9HZVdFbUtmX3ZKMFRjazhkMA?oc=5",
+            "published_at": "2026-12-11T04:49:48.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 560 # Comments: 278",
+        "why_it_matters": "Hacker News (AI) kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "ai",
+          "rss_fallback"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "Hacker News (AI)"
+        ],
+        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
+        "id": "f3c22ef3df",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+            "published_at": "2026-12-11T02:39:54.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Gemini API geçici yoğunluk (503/429) nedeniyle yanıt veremedi; bugünün brifingi doğrudan RSS kaynaklarından derlendi. API normale döndüğünde otomatik güncellenecektir."
+  ],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 161,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 115842
+  }
+}
