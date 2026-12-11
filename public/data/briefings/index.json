@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:19:48.345Z",
+  "updated_at": "2026-12-11T09:49:48.240Z",
   "latest": "2026-12-11",
   "briefings": [
     {
       "date": "2026-12-11",
       "path": "2026-12-11.json",
-      "headline": "Runway excursion Serious incident Boeing 737-33A EP-VAT, Thursday 10 December 2026 - Aviation Safety Network",
+      "headline": "Airbus uçaklarında motor durdurma riski oluşturan şalter endişesi, Boeing'in Everett üretimi 737-10 ilk uçuşu ve işten çıkarmaları gündemde.",
       "counts": {
-        "commercial_aviation": 6,
-        "accidents_and_incidents": 5,
+        "commercial_aviation": 5,
+        "accidents_and_incidents": 4,
         "piloting_and_ops": 0,
-        "ai_developments": 5
+        "ai_developments": 3
       },
       "has_fatal_accident": false,
-      "max_importance": 4,
-      "generated_at": "2026-12-11T09:19:48.340Z"
+      "max_importance": 5,
+      "generated_at": "2026-12-11T09:49:48.235Z"
     },
     {
       "date": "2026-12-10",
