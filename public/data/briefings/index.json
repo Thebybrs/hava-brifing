@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:46:38.825Z",
+  "updated_at": "2026-12-12T10:10:54.403Z",
   "latest": "2026-12-12",
   "briefings": [
     {
       "date": "2026-12-12",
       "path": "2026-12-12.json",
-      "headline": "Incident Pacific Aerospace 750XSTOL PK-SCI, Friday 11 December 2026 - Aviation Safety Network",
+      "headline": "Southwest 737 MAX 8 go-around, Airbus teslimatları ve GPT-6.3 Astra duyurusu öne çıkıyor.",
       "counts": {
-        "commercial_aviation": 6,
-        "accidents_and_incidents": 4,
-        "piloting_and_ops": 0,
-        "ai_developments": 5
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 1,
+        "ai_developments": 1
       },
       "has_fatal_accident": false,
-      "max_importance": 4,
-      "generated_at": "2026-12-12T09:46:38.821Z"
+      "max_importance": 5,
+      "generated_at": "2026-12-12T10:10:54.400Z"
     },
     {
       "date": "2026-12-11",

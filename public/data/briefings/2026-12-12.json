@@ -1,168 +1,106 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T09:46:38.821Z",
+  "generated_at": "2026-12-12T10:10:54.400Z",
   "window": {
-    "from": "2026-12-11T09:44:48.345Z",
-    "to": "2026-12-12T09:44:48.345Z"
+    "from": "2026-12-11T10:09:54.735Z",
+    "to": "2026-12-12T10:09:54.735Z"
   },
-  "model": "rss-fallback",
-  "headline": "Incident Pacific Aerospace 750XSTOL PK-SCI, Friday 11 December 2026 - Aviation Safety Network",
+  "model": "gemini-3.1-flash-lite",
+  "headline": "Southwest 737 MAX 8 go-around, Airbus teslimatları ve GPT-6.3 Astra duyurusu öne çıkıyor.",
   "tldr": [
-    "Incident Pacific Aerospace 750XSTOL PK-SCI, Friday 11 December 2026 - Aviation Safety Network",
-    "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock. - Th…",
-    "Where United Airlines' New Economy Couches Will Sit Between Premium Plus & Economy In 2027",
-    "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "Incident light plane , Friday 11 December 2026 - Aviation Safety Network"
+    "Southwest Boeing 737 MAX 8, Reno'da windshear nedeniyle go-around yaptı.",
+    "Airbus Kasım ayında 88 uçak teslim ederek yıllık toplamı 709'a çıkardı.",
+    "OpenAI, kodlama ve multimodal yetenekleri gelişmiş GPT-6.3 Astra'yı tanıttı.",
+    "THY, İstanbul-Nairobi hattında frekans artışına gidiyor."
   ],
   "categories": {
     "commercial_aviation": [
       {
-        "headline": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock. - Th…",
-        "summary": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock. The Globe and Mail",
-        "why_it_matters": "Boeing News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
+        "headline": "Airbus Kasım ayında 88 uçak teslim etti",
+        "summary": "Airbus, Kasım 2026 döneminde 88 ticari uçak teslimatı gerçekleştirdi. Bu teslimatlarla birlikte şirketin 2026 yılı toplam teslimat sayısı 709 adede ulaştı.",
+        "why_it_matters": "Üretim hızı ve tedarik zinciri kapasitesinin takibi açısından kritik bir veri.",
         "importance": 4,
-        "confidence": "preliminary",
+        "confidence": "confirmed",
         "tags": [
-          "aviation",
-          "Boeing",
-          "rss_fallback"
-        ],
-        "subcategory": "boeing",
-        "entities": [
-          "Boeing"
-        ],
-        "id": "6ec7acb00b",
-        "sources": [
-          {
-            "name": "Boeing News (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUVA4YllsR29lTlFvNkZ1TGRndTFfaVZYWnhKNmljMzVSbDlGSERFVWRuSkxBRjRlNkJscTRUb0o0eHJyZS02Ym9NUkpQVjFtVERzUnQxMkNuYmhoVGt6MS1xcG9zZEhRejREQkdDVVF2RTlEQThtdEZFVTlVZmJGc2RxbW1ZUzNoOWdvNVQwaE9ZX3FRc3duU3ZVSGdUcElXT0p3eV9sLXFXMnM1UHpybGhwcEZQV2xxbWZvelg1SWFqVFdmZklYbTZGeFcxYTQ1eUJZODdYcDd2NGMwWENSeWZ0YVdpNWFUZXRZOEhQVWxsQk9zMjdITTdXRzhnVl9XeXFjQi04UjFKR0pqajgzVjM2T3AybGRIYTV3YTM4SnAwNnpJOTNLYjlid3JIeHJpUzFKSTJtNHVmdw?oc=5",
-            "published_at": "2026-12-12T09:33:14.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Where United Airlines' New Economy Couches Will Sit Between Premium Plus & Economy In 2027",
-        "summary": "By 2030, United Airlines plans to complete the installation of a brand-new convertible economy seat, dubbed Relax Row, on more than 200 of its Boeing 787 and 777 widebodies . These sections, which will debut in 2027, are located at the front edge of the main…",
-        "why_it_matters": "Simple Flying kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "aviation",
-          "Boeing",
-          "rss_fallback"
-        ],
-        "subcategory": "boeing",
-        "entities": [
-          "Boeing"
-        ],
-        "id": "07b74a9428",
-        "sources": [
-          {
-            "name": "Simple Flying",
-            "url": "https://simpleflying.com/where-united-airlines-new-economy-couches-sit-between-premium-plus-economy-2027/",
-            "published_at": "2026-12-12T09:00:17.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Airbus A220-500: Canada Presses Airbus to Build a Bigger A220 - MiGFlug",
-        "summary": "Airbus A220-500: Canada Presses Airbus to Build a Bigger A220 MiGFlug",
-        "why_it_matters": "Airbus News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "aviation",
           "Airbus",
-          "rss_fallback"
+          "teslimat",
+          "üretim"
         ],
         "subcategory": "airbus",
         "entities": [
           "Airbus"
         ],
-        "id": "64775814cb",
+        "id": "880ad5597f",
         "sources": [
           {
             "name": "Airbus News (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXdWZUJ6RHFYTDE2WlRoWmNpLXU3SDdyMUN4OHA4Y3pJT0ltMjZzejc1MC1Nb0w5ZUp6Rk1rZG12OS11bFJLN1BNYVdBSk1LQzc4ZVNFSGNLWS1zbWtFNlJ6WGN5MTdma3hoeTYwT19tWTBsM0dycDk0bHh1c1FIRUViRF9ZSkpCY0RTSGNn?oc=5",
-            "published_at": "2026-12-12T08:54:05.000Z",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkhGakFvWlh0bEZyODdoY3VreXota0x1NF8ycnpLS1piZDJXZjFGRElCcm5PNlNfX1pfTTQ4M1B3NWVlNXRuZnZWaFJwb2dJbVBxU19PZW9wQ3cwWXoySFNPTHFVRmxLbS04bXNHeFVfWGxGaEJKMk5vcmJ1S3ZkLWF6dVk5UGQ4b1MwUm1JREgwWVlFT1h6Y3ktbnhyUGo4M3QxR2tsd0N1Vkp5MjZxZGM2U0k2ZS1LZlE?oc=5",
+            "published_at": "2026-12-12T07:15:40.000Z",
             "origin": "rss"
           }
         ]
       },
       {
-        "headline": "Hava-Sen’den THY ve grup şirketlerinde işten çıkarma açıklaması - AirlineHaber",
-        "summary": "Hava-Sen’den THY ve grup şirketlerinde işten çıkarma açıklaması AirlineHaber",
-        "why_it_matters": "Türk Hava Yolları / THY (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
+        "headline": "THY İstanbul-Nairobi hattında sefer sayısını artırıyor",
+        "summary": "Türk Hava Yolları, İstanbul ile Nairobi arasındaki uçuş frekansını haftalık 14 sefere çıkarma kararı aldı.",
+        "why_it_matters": "Havayolunun Afrika pazarındaki büyüme stratejisini ve ağ genişlemesini yansıtır.",
+        "importance": 3,
+        "confidence": "confirmed",
         "tags": [
-          "aviation",
           "THY",
-          "rss_fallback"
+          "Nairobi",
+          "rota"
         ],
-        "subcategory": "airline_fleet",
+        "subcategory": "route_network",
         "entities": [
-          "THY"
+          "Türk Hava Yolları"
         ],
-        "id": "cee30ca112",
+        "id": "671c482617",
         "sources": [
           {
             "name": "Türk Hava Yolları / THY (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMnZodENaajdPSk5SOGFUUkF2cVZCNk1abTJXcUZkN2doRi1IN2R5MXRtMFRacnVBMWUya0p0dmN0dXVXQXNjR2pIOUVMRy1XUEdZSmdRQVFXc2ZxdE1XaVdsY1ROanZzS0MzbjJGNUlQVU1TdkZPdmxrRVJ1UlRrYThPRmZZSWNnQ3pLSzdMMGFYdm1EcUt3?oc=5",
-            "published_at": "2026-12-12T08:00:05.000Z",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM2VZSjRUNURvekVxM2RhT3c5a3VObWJaQTNIdy1XVHhxTGJUU1paaXl6dm5NWmI1VzdpYVJ4UDBlTWRFeUEwQkhkVzhlZzI5UllRQTQ1QTFNOG9WaV9lWTNGRV80S0kwVFRtaWRvX3dVYllENFFzSnJROVJ4R09Rc2hxYkxwbG1vakRmdWtmZXBNNzZS?oc=5",
+            "published_at": "2026-12-11T21:13:39.000Z",
             "origin": "rss"
           }
         ]
       },
       {
-        "headline": "JPMorgan, THY Hisseleri Için Hedef Fiyatını 585 TL’ye Yükseltti - AirlineHaber",
-        "summary": "JPMorgan, THY Hisseleri Için Hedef Fiyatını 585 TL’ye Yükseltti AirlineHaber",
-        "why_it_matters": "Türk Hava Yolları / THY (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
+        "headline": "American Airlines A350 siparişini değerlendiriyor",
+        "summary": "American Airlines, sekiz yıl aradan sonra ilk kez Airbus A350 siparişi vermeyi değerlendiriyor. Bu hamlenin geniş gövde uçak sipariş stratejisinin bir parçası olduğu belirtiliyor.",
+        "why_it_matters": "Büyük havayollarının filo tercihlerindeki değişim ve Boeing-Airbus rekabeti açısından önemli.",
+        "importance": 3,
         "confidence": "preliminary",
         "tags": [
-          "aviation",
-          "THY",
-          "rss_fallback"
-        ],
-        "subcategory": "airline_fleet",
-        "entities": [
-          "THY"
-        ],
-        "id": "8922e09e4e",
-        "sources": [
-          {
-            "name": "Türk Hava Yolları / THY (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0V5czBsa3B6QUZJenVSSVVGdXZHcFdkQkczb2JJVW80ZTV4Y0V5QTVIMHpkX0RFZ3FZWjROckZ2XzJpOEZTZ2Jad0ZzdnpoUjFkY3NtdmE2T1VwV0k1VWltSkl3eEkweHZqWVNmMFVkaWxqZWI3ZTlIbFR4d3A4bFRJM1lnbno5eUtqMGNWQ3ZiTFRYX1E?oc=5",
-            "published_at": "2026-12-12T07:43:10.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Airbus wary of repeating A400M experience with French maritime patrol aircraft - Air Data News",
-        "summary": "Airbus wary of repeating A400M experience with French maritime patrol aircraft Air Data News",
-        "why_it_matters": "Airbus News (GNews) kaynaklı güncel ticari havacılık gelişmesi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "aviation",
+          "American Airlines",
           "Airbus",
-          "rss_fallback"
+          "A350"
         ],
-        "subcategory": "airbus",
+        "subcategory": "market_finance",
         "entities": [
-          "Airbus"
+          "American Airlines",
+          "Airbus",
+          "A350"
         ],
-        "id": "1c2f4d3942",
+        "id": "93ef265002",
         "sources": [
           {
             "name": "Airbus News (GNews)",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWEJBOVBNUlhFOFdqbnRfSURCTm1WLWpVUlpEdXgzbTJQN0JVdUhqTTNfUU5wRlk1c1VpZnVWYkx1d2tXTmxiMEVneU1xWGlfUmhsQnNjM1BkVEFCNDNZMkFBeDhWZmRwVDdDMS00WXQxcGk1WEdaNVRxNnJrenF6cFZCRGwxNXVESk5KdDNNcG0wSFVoYnpEa2E4VzVZSnZwblJ2Nk9BV1QwQzZx?oc=5",
-            "published_at": "2026-12-12T07:25:25.000Z",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQk96SjB6VmUtRDl1OGhnbUR0MWxSX1ktTERBb085dVNpSWlpSTNTa2M0YXE4aFc1UWxIS2dSN0U5ZFpORElIR1VZalFqckFHZ1U5dVpHclg2X05tM0xsaXFKUUJWOVEzancwSEJJLUVoYzNzb3VoWFAyYUo5bkZYTEdhR3gybHNZUkVPbzhMOE05S3c?oc=5",
+            "published_at": "2026-12-12T05:38:16.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNWY2SGZuXzF1ME5DQWZ4NU5rcVRzc3BnNDZ1clpXMDU1ZXNENVczblB0d3BERHJmUXp3dUZTaC1oM19BeE1EcVZpZmx1VC1SOFJLZVVyZ2lfakVVZ3dCWTF3dTZsUld5V2F2dFFjSm9qMDdkMl9GYnNRWDExOU5JRXk1anRILTZTRkhfU1NrMkM3WWZoNnNkbWtDU1BqXzlVSDM3cWFXVlpfaUpaeFQzX09pY2pSQm1oWGNDaGFyY2N6clVyNDExVWpWSm1lR2FMVkk5STJmbjBPcTd5Um1COW9LWVA1V0U?oc=5",
+            "published_at": "2026-12-11T19:46:04.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjVGaXhlTS1wZHB0bUpEN3VRbkg0QWlYY2czUkRlSXpjRmdUTm5VVGxCSFpOUExpN3VadGJpbnkza2VSN3JpRGthaEdqaFhoM3NWbE1yUV84R1dlVDlONEtaY1M1bUxMNlJZZGtkMUZJM3dmMDJ2X0JlWWtBT2E2OFNNMzNNdWs3Y1RMUElTS0RKWUp3X2VuQkhoSGMwUWN5Z24tVldacGpSZGtuQUdjNHdrX08zZw?oc=5",
+            "published_at": "2026-12-11T19:28:43.000Z",
             "origin": "rss"
           }
         ]
@@ -170,277 +108,110 @@
     ],
     "accidents_and_incidents": [
       {
-        "headline": "Incident Pacific Aerospace 750XSTOL PK-SCI, Friday 11 December 2026 - Aviation Safety Network",
-        "summary": "Incident Pacific Aerospace 750XSTOL PK-SCI, Friday 11 December 2026 Aviation Safety Network",
-        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
+        "headline": "Southwest 737 MAX 8 Reno'da windshear nedeniyle go-around yaptı",
+        "summary": "Southwest Airlines'a ait Boeing 737 MAX 8, Reno-Tahoe Havalimanı'na yaklaşma sırasında 200 ft irtifada 25 kt'lık ani hız artışı (windshear) rapor ederek inişten vazgeçti ve go-around yaptı.",
+        "why_it_matters": "Windshear durumunda stabilised approach kriterlerinin uygulanması ve go-around kararının önemi.",
         "importance": 4,
-        "confidence": "preliminary",
+        "confidence": "confirmed",
         "tags": [
-          "accidents",
-          "safety",
-          "Aviation Safety Network",
-          "rss_fallback"
+          "windshear",
+          "go-around",
+          "737 MAX 8"
         ],
         "occurrence_class": "incident",
-        "occurred_at_utc": "2026-12-11T19:39:14.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
+        "occurred_at_utc": null,
+        "location": "Reno-Tahoe International Airport (RNO), ABD",
+        "aircraft_type": "Boeing 737 MAX 8",
         "registration": null,
-        "operator": null,
-        "flight_number": null,
-        "flight_phase": "unknown",
+        "operator": "Southwest Airlines",
+        "flight_number": "WN4306",
+        "flight_phase": "approach",
         "occupants": null,
         "fatalities": null,
         "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
-        "investigation_status": "ongoing",
-        "investigating_authority": null,
-        "id": "64ff11faaa",
-        "sources": [
-          {
-            "name": "Aviation Safety Network",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wR2xlY25vOFpxQkstWWQwLThSMkkwa1pLaEQ2aldqRmhrYk02VmFmS0lzalpDakhHRm5OMkJESENEUDRXM2dZa050Z1dfOHlXU2xaMk13?oc=5",
-            "published_at": "2026-12-11T19:39:14.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Incident light plane , Friday 11 December 2026 - Aviation Safety Network",
-        "summary": "Incident light plane , Friday 11 December 2026 Aviation Safety Network",
-        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "accidents",
-          "safety",
-          "Aviation Safety Network",
-          "rss_fallback"
+        "technical_findings": [
+          "ani 25 kt hız artışı"
         ],
-        "occurrence_class": "incident",
-        "occurred_at_utc": "2026-12-11T19:22:59.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
-        "registration": null,
-        "operator": null,
-        "flight_number": null,
-        "flight_phase": "unknown",
-        "occupants": null,
-        "fatalities": null,
-        "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
-        "investigation_status": "ongoing",
-        "investigating_authority": null,
-        "id": "09d155069c",
-        "sources": [
-          {
-            "name": "Aviation Safety Network",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zUl9ZRDhZbHJUaXM4V21qUDJvaGM4clZiTzlYWTlUWXA3WjJ2Nnk3NmVyNVJvV0FKOWhjNWpjMHA0eG5rVG0taDdaYnBHbDRJYWNiUE9R?oc=5",
-            "published_at": "2026-12-11T19:22:59.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Accident Agusta-Bell 205A-1 SAF-348, Friday 11 December 2026 - Aviation Safety Network",
-        "summary": "Accident Agusta-Bell 205A-1 SAF-348, Friday 11 December 2026 Aviation Safety Network",
-        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "accidents",
-          "safety",
-          "Aviation Safety Network",
-          "rss_fallback"
+        "operational_findings": [
+          "windshear"
         ],
-        "occurrence_class": "incident",
-        "occurred_at_utc": "2026-12-11T16:21:52.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
-        "registration": null,
-        "operator": null,
-        "flight_number": null,
-        "flight_phase": "unknown",
-        "occupants": null,
-        "fatalities": null,
-        "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
-        "investigation_status": "ongoing",
+        "investigation_status": "not_started",
         "investigating_authority": null,
-        "id": "75ac62becf",
+        "id": "98e13eebd6",
         "sources": [
           {
-            "name": "Aviation Safety Network",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zS08wQW5XLUh5RnNXbmlSRDhrMU5zb1hQRXJBS3dqcy1NLUd6WVBHZ2pJQUxqZVotTkNyeDgtTklYRFRaT2huTnlkOWZQTHhVYnhVSzRR?oc=5",
-            "published_at": "2026-12-11T16:21:52.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "ASN Accident Map - Aviation Safety Network",
-        "summary": "ASN Accident Map Aviation Safety Network",
-        "why_it_matters": "Aviation Safety Network kaynaklı emniyet/olay bildirimi (otomatik RSS derlemesi).",
-        "importance": 4,
-        "confidence": "preliminary",
-        "tags": [
-          "accidents",
-          "safety",
-          "Aviation Safety Network",
-          "rss_fallback"
-        ],
-        "occurrence_class": "incident",
-        "occurred_at_utc": "2026-12-11T11:35:14.000Z",
-        "location": "Bilinmiyor",
-        "aircraft_type": "Bilinmiyor",
-        "registration": null,
-        "operator": null,
-        "flight_number": null,
-        "flight_phase": "unknown",
-        "occupants": null,
-        "fatalities": null,
-        "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
-        "investigation_status": "ongoing",
-        "investigating_authority": null,
-        "id": "acf4109434",
-        "sources": [
-          {
-            "name": "Aviation Safety Network",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORl8yai0yXzFrbXlSNzR2WWZTNElSOV8yVHgyMWtZQWdNQUJRYWJYZEZzbXBsSnhwTi0zaHlrcGNaNWdvR2d0TEl0NC1iNzdlVEdFTXlrYVhPMmQtdkxmQjgyVTQtTlRBcnlra1hERnBUZ2ZONExqMVI2TnhzMmh2SjhldUpnVTcwR3Y5YzFva3J2Z25LS2ZUOFdTa2I4Ukg5aXp1WTdVUG5MQUo5VVFZd0RB?oc=5",
-            "published_at": "2026-12-11T11:35:14.000Z",
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/southwest-airlines-737-max-abandons-reno-landing-25-knot-speed-jump-windshear/",
+            "published_at": "2026-12-12T05:51:49.000Z",
             "origin": "rss"
           }
         ]
       }
     ],
-    "piloting_and_ops": [],
-    "ai_developments": [
+    "piloting_and_ops": [
       {
-        "headline": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-        "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-        "why_it_matters": "TechCrunch AI kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
+        "headline": "FAA Part 121 kapsamında pilot emeklilik verileri",
+        "summary": "FAA verilerine göre, ABD'de her yıl yaklaşık 4.300 pilot 65 yaş zorunlu emeklilik sınırına ulaşmaktadır.",
+        "why_it_matters": "Sektördeki pilot arzı ve eğitim planlaması üzerinde doğrudan etkisi olan bir regülasyon verisi.",
         "importance": 3,
-        "confidence": "preliminary",
+        "confidence": "confirmed",
         "tags": [
-          "ai",
-          "rss_fallback"
+          "FAA",
+          "pilot",
+          "regülasyon"
         ],
-        "subcategory": "product_launch",
-        "entities": [
-          "TechCrunch AI"
+        "subcategory": "regulation",
+        "regulators": [
+          "FAA"
         ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "35b78b8373",
+        "operational_takeaway": "Uzun vadeli kariyer planlamasında yaş sınırları ve regülasyon takibi kritiktir.",
+        "id": "b1ce7f3bba",
         "sources": [
           {
-            "name": "TechCrunch AI",
-            "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-            "published_at": "2026-12-12T00:11:21.000Z",
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/how-many-pilots-age-out-cockpits-us-year/",
+            "published_at": "2026-12-12T00:01:17.000Z",
             "origin": "rss"
           }
         ]
-      },
+      }
+    ],
+    "ai_developments": [
       {
-        "headline": "GPT-6.3 Astra System Card - OpenAI",
-        "summary": "GPT-6.3 Astra System Card OpenAI",
-        "why_it_matters": "OpenAI News kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
-        "importance": 3,
-        "confidence": "preliminary",
+        "headline": "OpenAI, GPT-6.3 Astra modelini duyurdu",
+        "summary": "OpenAI, daha güçlü kodlama yetenekleri, yerel ses ve video anlama kapasitesi ile kalıcı mod özelliklerine sahip GPT-6.3 Astra modelini tanıttı.",
+        "why_it_matters": "Multimodal yeteneklerin ve kodlama performansının artması, geliştirici araçlarında yeni bir standart oluşturabilir.",
+        "importance": 5,
+        "confidence": "confirmed",
         "tags": [
-          "ai",
-          "rss_fallback"
+          "OpenAI",
+          "GPT-6.3",
+          "multimodal"
         ],
-        "subcategory": "product_launch",
+        "subcategory": "foundation_model",
         "entities": [
-          "OpenAI News"
+          "OpenAI",
+          "GPT-6.3 Astra"
         ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "ebfc368345",
+        "developer_impact": "Yeni model, yerel video ve ses işleme yetenekleriyle API entegrasyonlarında daha karmaşık görevlerin otomasyonuna olanak tanır.",
+        "id": "637288946a",
         "sources": [
           {
             "name": "OpenAI News",
             "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5",
             "published_at": "2026-12-11T22:34:45.000Z",
             "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-        "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 410 # Comments: 183",
-        "why_it_matters": "Hacker News (AI) kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
-        "importance": 3,
-        "confidence": "preliminary",
-        "tags": [
-          "ai",
-          "rss_fallback"
-        ],
-        "subcategory": "product_launch",
-        "entities": [
-          "Hacker News (AI)"
-        ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "339b54bdb3",
-        "sources": [
-          {
-            "name": "Hacker News (AI)",
-            "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-            "published_at": "2026-12-11T21:12:51.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-        "why_it_matters": "TechCrunch AI kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
-        "importance": 3,
-        "confidence": "preliminary",
-        "tags": [
-          "ai",
-          "rss_fallback"
-        ],
-        "subcategory": "product_launch",
-        "entities": [
-          "TechCrunch AI"
-        ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "82bdbf6fad",
-        "sources": [
-          {
-            "name": "TechCrunch AI",
-            "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-            "published_at": "2026-12-11T20:57:05.000Z",
-            "origin": "rss"
-          }
-        ]
-      },
-      {
-        "headline": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode - OpenAI Developer Community",
-        "summary": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode OpenAI Developer Community",
-        "why_it_matters": "OpenAI News kaynaklı güncel yapay zeka gelişmesi (otomatik RSS derlemesi).",
-        "importance": 3,
-        "confidence": "preliminary",
-        "tags": [
-          "ai",
-          "rss_fallback"
-        ],
-        "subcategory": "product_launch",
-        "entities": [
-          "OpenAI News"
-        ],
-        "developer_impact": "Güncel yapay zeka ekosistemi ve geliştirici araçları gelişmesi (otomatik RSS derlemesi).",
-        "id": "e671818265",
-        "sources": [
+          },
           {
             "name": "OpenAI News",
             "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORWZTYWFMdERZQXFwRXdCUThtYWhlZmUyOGhya0d4Q29iY0VmQXl1Q1BIWnNHTXhXemNvOXE5cERzQmFjQjdfMWJNcFpEd3IzVXF4SDJuT3FJbDZUTXA2WUdoeG43WEZzckhOdV95empwYnZzVk9EMjVOYS1qdkdUeVJlZ01wbmoxb1BZRWpyUHB0WDhaUWx4Y0wzLVFsNE81YjA2X2ZFczI4Zk1UNEZwNGpYN1NsdzV2NFpaZXl0dHAwM0VzMUNHMHhGUU1kTnQ1aDM0UC1JeXV0QQ?oc=5",
             "published_at": "2026-12-11T20:30:16.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5",
+            "published_at": "2026-12-11T19:02:32.000Z",
             "origin": "rss"
           }
         ]
@@ -448,16 +219,18 @@
     ]
   },
   "warnings": [
-    "Gemini API geçici yoğunluk (503/429) nedeniyle yanıt veremedi; bugünün brifingi doğrudan RSS kaynaklarından derlendi. API normale döndüğünde otomatik güncellenecektir."
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
   ],
   "meta": {
-    "rss_feeds_ok": 13,
-    "rss_feeds_failed": [],
-    "rss_items_fetched": 157,
-    "rss_items_used": 65,
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 143,
+    "rss_items_used": 64,
     "grounding_used": false,
     "grounding_queries": [],
     "dropped_items_no_source": 0,
-    "duration_ms": 110477
+    "duration_ms": 59666
   }
 }
