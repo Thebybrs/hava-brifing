@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:10:54.403Z",
-  "latest": "2026-12-12",
+  "updated_at": "2026-12-13T07:38:28.794Z",
+  "latest": "2026-12-13",
   "briefings": [
+    {
+      "date": "2026-12-13",
+      "path": "2026-12-13.json",
+      "headline": "Türk Hava Yolları filosunu yeni A321neo ile güçlendirirken, Boeing 737 MAX için yer yolu kontrolü uyarısı yaptı",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 1,
+        "ai_developments": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-13T07:38:28.790Z"
+    },
     {
       "date": "2026-12-12",
       "path": "2026-12-12.json",

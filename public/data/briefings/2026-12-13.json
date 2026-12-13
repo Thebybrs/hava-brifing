@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T07:38:28.790Z",
+  "window": {
+    "from": "2026-12-12T07:37:35.326Z",
+    "to": "2026-12-13T07:37:35.326Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "Türk Hava Yolları filosunu yeni A321neo ile güçlendirirken, Boeing 737 MAX için yer yolu kontrolü uyarısı yaptı",
+  "tldr": [
+    "Türk Hava Yolları filosuna TC-LRM tescilli yeni Airbus A321neo katıldı.",
+    "Boeing, 16 adet 737 MAX operatörüne delik açma sonrası primer uygulaması nedeniyle yer yolu kontrolü talimatı verdi.",
+    "flydubai, 150 adet Airbus A321neo için 24 milyar dolarlık kesin sipariş imzaladı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "flydubai 150 Adet Airbus A321neo İçin 24 Milyar Dolarlık Kesin Sipariş İmzaladı",
+        "summary": "flydubai, 150 adet Airbus A321neo jetini kapsayan 24 milyar dolar değerinde dev bir kesin siparişe imza attı. Bu anlaşma havayolunun dar gövde filosunu modernize etme stratejisinde kritik bir adım oluşturuyor.",
+        "why_it_matters": "Dar gövde pazarındaki büyük ölçekli filo planlamaları ve üretici dengeleri açısından önem taşıyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "flydubai",
+          "Airbus",
+          "A321neo",
+          "order"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "flydubai",
+          "Airbus",
+          "Airbus A321neo"
+        ],
+        "id": "12cbb559a2",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFZkMURObGMtWm1Bd0stWXkzSFFNRFg5WUs4NjVWS0pMUllPeDlFRXNpbkVfSkM4VGxZTElkZGRDcmswRUpDcVNKc2lqN3QzV0syMi1DQi1qX01FV1plcXdUbmFEVzRmbTVyZDY4OVZSTjZzVktxUWQ2ejlmd1FrMUNybk9JbFRTZG9aLW9UcU5pS3V6SmlF?oc=5",
+            "published_at": "2026-12-12T23:40:51.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY Filosuna Yeni Airbus A321neo Katıldı: TC-LRM Tescilli Uçak İstanbul'da",
+        "summary": "Türk Hava Yolları filosunu genişletmeye devam ediyor. Yeni nesil Airbus A321neo ailesinden TC-LRM tescilli uçak İstanbul'a ulaştı ve operasyonel hazırlıklara başladı.",
+        "why_it_matters": "THY filosunun büyüme hızı ve operasyonel planlaması açısından pilot adaylarının takip etmesi gereken bir filo gelişmesidir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Airbus",
+          "A321neo",
+          "TC-LRM"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları",
+          "Airbus A321neo"
+        ],
+        "id": "7e281b5511",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX25BNnpKSlVUVjdMUnpVY3dVekhtejNWdzhJTTBlSmxTVlFMZ1VMUkZaX2VEUWVKNElZVVRVNDVVSW12UUNFVlpBQUk4WnNjTy1QWFlzSTZUWTY0QjN6V3g1TE0ydXJHNWNkMGM1MUp1dWFRSnd1U1Bkb1cxVGdWb3BTMzhuNUEwbUlfejJidw?oc=5",
+            "published_at": "2026-12-12T11:32:26.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "American Airlines A350 Siparişini Ciddi Şekilde Değerlendiriyor",
+        "summary": "American Airlines, Boeing cephesine karşı büyük bir darbe niteliğinde olabilecek şekilde Airbus A350 siparişi vermeyi ciddi olarak değerlendiriyor. Bu hamle havayolunun geniş gövde stratejisinde önemli bir değişim sinyali veriyor.",
+        "why_it_matters": "Geniş gövde uçak pazarındaki rekabeti ve üretici dengelerini doğrudan etkiliyor.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "American Airlines",
+          "Airbus",
+          "A350"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "American Airlines",
+          "Airbus A350"
+        ],
+        "id": "097dfb809d",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUjc3UjJjQ0cyaWhUbnJWRlliTGtoM1RvMV80dGVEOHJWN2c5Y0YydktNcVBoTGlLQTlGVmVSLTF4ZjNTZU90VF85VW1hNXFPS1FibmZrQ1lOY3hvWmlwSm1Tb2x1ZXVHZE5Hc1EwbGNKTk05X0NPZExPeG83amdmSExKREVJU2pfZXV1SUJfNm5kbTVFaERsOEpLeXQxeXFjRnVMa0UxbGFRVm1TNWpGaDJ4cmR4eG40a2RBemROTGRpamVteGVIdmF1RVZqZ1FsUVVBQ3Y1Z3daUQ?oc=5",
+            "published_at": "2026-12-12T11:35:23.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Cessna 208B Grand Caravan N40JF Kazası",
+        "summary": "Cessna 208B Grand Caravan tipi N40JF tescilli uçak bir kaza geçirdi. Olay Aviation Safety Network kayıtlarına intikal etti.",
+        "why_it_matters": "Genel havacılık emniyeti ve kaza kırım istatistikleri açısından takip edilmektedir.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Cessna 208B",
+          "accident"
+        ],
+        "occurrence_class": "accident",
+        "occurred_at_utc": "2026-12-12T22:34:10Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Cessna 208B Grand Caravan",
+        "registration": "N40JF",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "28e6dd8d09",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcUIxVG5odElQSUJXREd4TmNNb1l5anU5STlzYTY2MUJOeUV4OWoxU1NHRFpvVzdqak4xb09rZlg2TnlIRDlMOEM1UWw2Ymtlcm1OeFRn?oc=5",
+            "published_at": "2026-12-12T22:34:10.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "Boeing'den 16 Adet 737 MAX Operatörüne Yer Yolu Kontrolü Talimatı",
+        "summary": "Boeing, delik açma işlemi sonrasında primer uygulandığı gerekçesiyle 16 adet 737 MAX operatörüne bir yer yolunun (ground path) kontrol edilmesini bildirdi. Soruşturma ve kontroller ilgili operatörler tarafından yürütülüyor.",
+        "why_it_matters": "737 MAX sistemleri ve imalat kalite kontrol süreçlerinin uçuş emniyeti açısından izlenmesi gereklidir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "737 MAX",
+          "safety alert"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "Other",
+          "FAA"
+        ],
+        "operational_takeaway": "Filodaki 737 MAX uçaklarında imalat kaynaklı bakım/kontrol bültenlerinin titizlikle takip edilmesi önem arz eder.",
+        "id": "e8e6cfb96a",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMDVpaTBRMGtmRDF2UlNUakV2Wmk0SHY0TnItLUZTeGJJaFcybFVJcWZKNnJVUVk5TjNmQmhZMFk5ZUVSeWFjbDMwV1BaNGd3ZExXM0hVcGVScy1jWXROaGRlckxPQThvd281aHMxdlNtNHJKZkQyMmtKcHl5SW83UC1uRmJYdHVacEhPZFZ5ZnJzek5jVGNqZGRUVWFGYUU?oc=5",
+            "published_at": "2026-12-12T18:00:18.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "OpenAI Yardım Merkezinde Yüklenen Videoların Video Understanding ile Analizi Duyuruldu",
+        "summary": "OpenAI, kullanıcıların yüklediği videoların Video Understanding yetenekleriyle analiz edilebileceğini duyurdu. Bu özellik platformun multimodal kapasitesini artırıyor.",
+        "why_it_matters": "Multimodal yapay zeka araçlarının kullanım alanlarını ve geliştirici entegrasyonlarını genişletiyor.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "multimodal",
+          "video understanding"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "OpenAI"
+        ],
+        "developer_impact": "Geliştiriciler uygulamalarına gelişmiş video analiz yetenekleri entegre edebilir.",
+        "id": "4873a59310",
+        "sources": [
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+            "published_at": "2026-12-13T02:01:53.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 147,
+    "rss_items_used": 48,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 53465
+  }
+}
