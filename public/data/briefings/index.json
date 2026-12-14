@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T07:38:28.794Z",
-  "latest": "2026-12-13",
+  "updated_at": "2026-12-14T08:04:12.525Z",
+  "latest": "2026-12-14",
   "briefings": [
+    {
+      "date": "2026-12-14",
+      "path": "2026-12-14.json",
+      "headline": "Boeing 777X motor testlerinde yeni bir aksaklık yaşanırken, Vietnam'dan 777-9 siparişi geldi",
+      "counts": {
+        "commercial_aviation": 4,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 1,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-14T08:04:12.522Z"
+    },
     {
       "date": "2026-12-13",
       "path": "2026-12-13.json",

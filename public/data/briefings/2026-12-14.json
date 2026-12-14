@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:04:12.522Z",
+  "window": {
+    "from": "2026-12-13T08:02:30.557Z",
+    "to": "2026-12-14T08:02:30.557Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "Boeing 777X motor testlerinde yeni bir aksaklık yaşanırken, Vietnam'dan 777-9 siparişi geldi",
+  "tldr": [
+    "GE Aerospace, Boeing 777X motorlarında dayanıklılık testi başarısızlığı sonrası yeni bir mühür (seal) onarım stratejisine geçiyor.",
+    "Vietnam'ın Sun PhuQuoc Airways şirketi, up to 20 adet Boeing 777-9 uçağı için sipariş verdi.",
+    "THY, yolcu taşımacılığında zemzem suyu için ücret talep edilmesine yönelik hatalı uygulama nedeniyle özür diledi.",
+    "American Airlines'a ait bir Boeing 737, Chicago O'Hare Havalimanı'nda pist üzerinde araçlar bulunması nedeniyle kalkışı iptal (RTO) etmek zorunda kaldı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Sun PhuQuoc Airways, Up to 20 Adet Boeing 777-9 Siparişi Verdi",
+        "summary": "Vietnam merkezli startup havayolu şirketi Sun PhuQuoc Airways, uzun menzilli büyüme stratejisi kapsamında up to 20 adet Boeing 777-9 jeti için sipariş anlaşması imzaladı. Anlaşma ABD-Vietnam ticaret anlaşması öncesinde duyuruldu.",
+        "why_it_matters": "Boeing'in widebody pazarındaki genişleme hamleleri ve 777X programı için yeni sipariş zinciri açısından önem taşıyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "777-9",
+          "Widebody",
+          "Order"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "Sun PhuQuoc Airways"
+        ],
+        "id": "73a1f0adff",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jcHp2Z0d3dndtQUcycE5uQVJ6SW5BTWQ4aDF3OHk3Vl9CZ0NBRHhPRnhaSFlCUXh4UkQw?oc=5",
+            "published_at": "2026-12-14T06:39:41.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdGNkSFFKNS1MRUMyU1dUSmFsQnlkd1RaRE9NUW41NEZZRWJmUEU4dDgxUExxRDVYSERvM0xQbHlIeDI1UXBTUWVHUm51dW5DQlVyQzNONHpaSTBiX2hibTlBemRuRlFpZzZGakVSckhRS1E2dGZ5STlVNG9oajZ2enVTdGI0U3FWY0RUY0dQcGFqYjBTdGQ3Ukw2dWI?oc=5",
+            "published_at": "2026-12-14T06:07:19.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yRTNrSDJiYjlmMi1HcUh1S1liSGdYSTFKS3k1aGhHaVNFZ3FBYlVwMEJrdGNGMjl4bWQtaGJac0FXYjJSZzFXWEpKRlRIVHo1VkFkUFB3eVpJXzZOZXhHVXg1cW1HMS1jY0N5V1BMZ25ub042blI3edIBfkFVX3lxTE1TTVRrSW56QWFsSlJTLUhyRGUxRVRnVXNiUmZGZFNwa2VDWk5zaEJ5b1dZbzZmWTUyY1ZTekRPeUU0YnRPUGVwTUJ5NXRaZXpMUnZ0ZVI0bXA1V25kNVZ5dnZKZEZjLWdTWDdia1ZnUXFwRHBmVXVKb1duRnM3Zw?oc=5",
+            "published_at": "2026-12-14T03:12:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMnNUczZQWVJib1JmZjRZMzRmRE1XdUotcW9qb2ZsaEJnd2txSUUwa0JfNTUxbV8wLWlEbHM1d2xmekZDdWtaYWFrdjZUaF9hTnJUcG9ZV3NhUjNFYnZOXzlUR0hEWTBOZ3hGOGVoM0U0c2FvaUZmdG02M2pYbmt1TDVfVGhUenczbnZETU9Mc2FsZF92MW9rWlFTNjFmNUZlbXdPQVRfLTJsbHZXbi1xaUtkSXNkTUZGaTloa05obzF6NjQyRy1Jbg?oc=5",
+            "published_at": "2026-12-14T03:10:06.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "GE Aerospace, Boeing 777X Motor Sorunu İçin Plan B Onarım Statüsüne Geçiyor",
+        "summary": "GE Aerospace, dayanıklılık testi başarısızlığı yaşayan Boeing 777X motorları için yeni bir motor mühür (seal) onarım çözümüne (Plan B) geçiş yapıyor.",
+        "why_it_matters": "777X uçaklarının sertifikasyon ve teslimat takvimini doğrudan etkileyen motor güvenilirliği ve performans süreçleri açısından kritik önem arz ediyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "GE Aerospace",
+          "Boeing 777X",
+          "Engine",
+          "FADEC"
+        ],
+        "subcategory": "other_oem",
+        "entities": [
+          "GE Aerospace",
+          "Boeing"
+        ],
+        "id": "26367fbe13",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWVPaTRtM3Y1SmFUVm41ZkNGZlYySWkzaGlnYVoxd0NQbG1XdllYQmQwV3hPOFp4VFVTQVcwclE3ZVBQYkx2eFZkWDBxQ0lCVDVhMWlBd0ZYZ3I5dmk2UktERzR1dU4xcDdmeXEyU3ZMSlF4blpQTVdyb1M3SXZyNVJfcy12UllfY18xS2wzQ0FwbWwwQnJpY0Z5aTd3amJZeDRmZG1UeUhEbTZOYzNrRkRPajhKXy12cG92VTdQWG5JRzlGd1ZQMUJoNUdVanlsYlY1dQ?oc=5",
+            "published_at": "2026-12-14T06:00:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUgyb2JNak5HYVhPeHNPRXBmaEd2cDNBMmNhWGUzNlo3QUdZMnJ5ZUl0ZU9HQW1vOEhMbDdOV29ObnBBUnNzdUlYZlVBVVNBZ3FHUzk1cUJSOHRHUlpNME54SVEwOG9ZamUtb3lreV9uTTVhanlvRzF5RzNiS2U0ekFwUi1WZW4zcUh5cHR4bURhYlJvNG44dUxYQUhGUXo1NHJHaU5NM09DX2Rsbk04R0FHTk15WG9iRENMbmg4dUdHYVE?oc=5",
+            "published_at": "2026-12-14T03:19:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObkE4ZjBrX1JLVk9uUnZqSmxqUGllM0s4M3dHNlQ5d0RTNjl3X2VYXzhtaGp6NGU1QTlOUVlQWHFldHVmN3Vxd011ckFJQ1lxbGtWOUxLVElWWUFlanR6aUFuTTVDZUh4dmp3R0RRRWF2SkVWbEJuMkQ1NkJvU1ZqVzVPVkdkUXZYMTJiVENiMkpUemVjTGtj?oc=5",
+            "published_at": "2026-12-14T01:50:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Middle East Airlines İlk Airbus A330neo Uçağını Teslim Aldı",
+        "summary": "Middle East Airlines (MEA), filosundaki ilk Airbus A330neo uçağını teslim alarak geniş gövdeli operasyonlarını modernize etmeye başladı.",
+        "why_it_matters": "Airbus'ın widebody pazarındaki teslimat performansı ve A330neo talebinin seyri açısından izleniyor.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "A330neo",
+          "Delivery"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "Middle East Airlines"
+        ],
+        "id": "a70ad6aef7",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY00yVXYzdXJ6ZENfeWw1N3VWMDRpdmhYN1laVzJiRWF0bHlrY1k4STM5UmUzQUt6MFRiOFRlSnZGa3Q4TUtSZzNUdEQ2bF9DTW5HZ09XODhsT2ZZSWFFOUZvT1RsNzBocmFEM1ZUc2hCWUxhbFV5U2JqbnBWSkFuTEswMExQb0xHeEJqTklkbmlrZFk?oc=5",
+            "published_at": "2026-12-13T23:36:08.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEF2OGg0Y3BhUW4yWm4tTXo1ejF4Y2RXTkJBcXVfYzlzeEo3ZTlZNjd3OW9WSlFvTnJrNTZBQXdWY19ybDNoaDZSMUdYc1hGdVB2OUNvWjhiYlAzRmt0RzV4NkRRc21RV1NLZXJKS0RmeDV5aWNVbzVicVdVcGRwNDNHUGJPMnRtNmVSZUJ0dU51ODRNbmc?oc=5",
+            "published_at": "2026-12-13T22:42:27.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Airbus: Motor Kısıtlamaları Teslimat Hedeflerini Tehdit Etmiyor",
+        "summary": "Airbus CEO'su, Pratt & Whitney kaynaklı motor kıtlığının artık yıllık teslimat hedefleri üzerinde bir kısıtlama oluşturmadığını açıkladı.",
+        "why_it_matters": "Tedarik zinciri darboğazlarının hafiflemesi, imalatçının yıl sonu hedefleri açısından olumlu bir sinyal sunuyor.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Pratt & Whitney",
+          "Supply Chain"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "Pratt & Whitney"
+        ],
+        "id": "21f0e3dab4",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZkpybktLektmSE9pSGNhQTBQVW9KdmF3bXFZamIyQ25OLWt2N0t3bE9WMm5CTXNiMU9FMjRYUDQwRmZwRFJzSVgybTd5dmpoRXdPMWV2NE1LaEF2cHhqOFdUczhyMkFuTFZCbzFvYXZqcWNIWU9maW1MR1lJVTFsSzUxbVhGcG9WNVdhQWJ6UXNGLVJ3NzZqSjNPNC1qVDU0a0ZjV0x30gGrAUFVX3lxTFBSZjVNZkFIaVdTZnBVcU5adWNxQWFxMFRpY0xnOFo5dEVBWS1zOWZ5aFp5YXJWX2FSSDV6LWJyVXRjNk9LajdaQkI2NV9vQXYwNGl3SXlvTmMzeURNZW83UFVoNVFLdmUwX2RTUW9Bd1lXek9LTVZlV0FVd1NOb2lPQ3hxX1k2TWZVQllBVXRzWTBYVWpxZ2ZQSHVZRndkWkNaMTBhNnBuM3Vwdw?oc=5",
+            "published_at": "2026-12-13T15:51:51.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1UxTmcwUnNBNHI1MEdhLV9XR0VvekgxZHoxTkM0LU42eVc5N2JlNzh2M0FsTTQ3TUtEMmZTMGtja0lEdWJkR3ozd1VYZW9uYU9CMk45ak94dWRMMTVoWXBSME4zSFMzSzVQNjZmd1ZKZ0U2SzlrNTRCT19RREdiTl9zSVZwNjdrYlMwbFNIdTJQYUN0NGhOaA?oc=5",
+            "published_at": "2026-12-13T10:51:55.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "American Airlines Boeing 737, Pist Üzerindeki Araçlar Nedeniyle Kalkışı İptal Etti",
+        "summary": "American Airlines'a ait bir Boeing 737, Chicago O'Hare Uluslararası Havalimanı'nda kalkış koşusu sırasında pist üzerinde araçlar bulunması nedeniyle kalkışını (RTO - Rejected Takeoff) iptal etmek zorunda kaldı.",
+        "why_it_matters": "Runway incursion (pist ihlali) riskleri ve yüksek hızdaki rejected takeoff prosedürlerinin operasyonel emniyet açısından önemini bir kez daha gösteriyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Runway Incursion",
+          "RTO",
+          "Boeing 737",
+          "Safety"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": null,
+        "location": "Chicago O'Hare International Airport (ORD), USA",
+        "aircraft_type": "Boeing 737",
+        "registration": null,
+        "operator": "American Airlines",
+        "flight_number": null,
+        "flight_phase": "takeoff_roll",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "Pist üzerinde araçlar tespit edilmesi üzerine RTO uygulandı"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "3b7b347202",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFyUm40eHg3MVFnTzB2aUoxY090aGRDQ29UcEYtX0x0bkNfSkxSQlZadi1NTzdRRVNRYzgzQW9XNTlBLV9XeHdlX285eGFkcDR5ejBjNUkyZDdoVkg4ZUxSYnpWZkVRQ3pIS0xKNXJ2bGdYVlRFWlYwMUFMV2U3d1ZyWUNLVUJ2b3dvX0FvRTJZMlNFVWRzNVZ1TDFRZHR2UGc?oc=5",
+            "published_at": "2026-12-13T17:27:41.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "THY'den Zemzem Suyu Taşıma Ücreti Hatası İçin Özür Açıklaması",
+        "summary": "Türk Hava Yolları, yolcuların beraberindeki zemzem suyu taşımacılığı için yanlışlıkla ücret talep edilmesiyle ilgili tartışmaların ardından bir hata yapıldığını kabul ederek özür diledi.",
+        "why_it_matters": "Yer hizmetleri ve bagaj/kabin kuralları uygulama birliğinin müşteri memnuniyeti ve operasyonel standartlar açısından önemini hatırlatır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Ground Operations",
+          "SOP"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "None"
+        ],
+        "operational_takeaway": "Yer hizmetleri personeline yönelik yolcu hakları ve özel taşımacılık kurallarının (zemzem vb.) hatırlatılması operasyonel uyumu artırır.",
+        "id": "68406fd018",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2tHTG1JeHhJS0pNNXk5UlRoNVpLWjlaTEQyYm1HZWxDRjYwTFlqUUU2Tkx5ZXM0Tnc5SU5lbUlFQW52S3dwa2FMcEtFdVE5TlpHU0RVS2Y1NXZaR2tKYnM4emROYk95UnFrVTdDWGNGWWRjcXpzNlgxLWVtSm5QWkdGTTZhWUVuZ3NDMk1wUnhfTDdpQ3d1ZElwVU5QM2w4bE9KbFFQejNmcEJiWVRv?oc=5",
+            "published_at": "2026-12-14T06:51:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVhlcVlWWUNWYjVKTk83clZOVklhaGpmNGRjbVhGXzJxX2N4cVJLM1pyaENhb3BwcGVnOHZya2YwZkJkMnl5UTRfa1NzOFBwOXE1TEhLRjlRSjJjSjlLRHhlWE5Ja0Z0TkxjdlNlTF9wNFJ1dmtuUVloeWZQOTI0S1g2aFU3WTZwbmFlMC1vRWdkcnY2RzlfblJvcm1vWVJWeVZ0ZjlycHZ5ejg3SmFZblBoaEZGZFRSYWc?oc=5",
+            "published_at": "2026-12-13T12:34:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9malhxYl83VVd5VjBaUG5oSVBWS2RQZDAtOVl4XzI1dU5tUW9yelFsZXlRT0FYUDYzd0trYnhzV0ZFdWJxSUt3MnQydjhkUWpEdzJGWmlFcTNaSjVZYS1Dc0RwUHM5QkFlU0VUZ05KcXpIRGs?oc=5",
+            "published_at": "2026-12-13T12:14:45.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ1NGeEU2WU9CRGJDTTIwejRTVVdQTjd6MWc2cmRYek1taE5SYVd6ZUFOeGlqQjIyS0VxT1lLbXZGQVdZWENfcEplRFFIOE1Wc1dPWVFfNmZpay15bTcwOUdJaFpKRzlQa1NESDRucFQ4cU1PTFJUang0eUM1RHBzbm5sMHdQODRUQ3lzWlprMTRZR3FfTFBRbzlCZnRVVnl3V3c?oc=5",
+            "published_at": "2026-12-13T11:01:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "AI Hulud: Yapay Zeka Ajanlarını Hedef Alan Kötü Amaçlı Kampanya Yayıldı",
+        "summary": "Güvenlik araştırmacısı raporlarına göre, yapay zeka ajanlarını (AI agents) hedef alan ve 'AI Hulud' adı verilen canlı bir kötü amaçlı yazılım kampanyası tespit edildi.",
+        "why_it_matters": "Otonom yapay zeka ajanlarının artan entegrasyonuyla birlikte ortaya çıkan yeni siber güvenlik zafiyetleri ve agent güvenliği açısından önemli bir risk teşkil ediyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "AI Security",
+          "Agents",
+          "Malware"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "AI Security"
+        ],
+        "developer_impact": "Agent tabanlı sistemler geliştirirken tool-use ve dış bağımlılıkların güvenlik denetimlerinin sıkılaştırılması gerekiyor.",
+        "id": "a82f78e51f",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://www.air.security/blog-posts/ai-hulud",
+            "published_at": "2026-12-13T18:47:49.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Araştırmacılar Tetris Gibi Oyunların Yapay Zeka Siber Saldırılarını Engellemeye Yardımcı Olabileceğini Buldu",
+        "summary": "Yapılan yeni bir araştırmada, Tetris benzeri video oyunlarının yapay zeka destekli siber saldırıların gelişimini veya etkisini engellemek için olağandışı bir araç olabileceği tespit edildi.",
+        "why_it_matters": "Yapay zeka güvenlik araştırmaları ve LLM tabanlı tehdit mitigasyon yöntemlerinde alternatif yaklaşımlara ışık tutuyor.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "Research",
+          "Cybersecurity",
+          "AI"
+        ],
+        "subcategory": "research",
+        "entities": [],
+        "developer_impact": "Model güvenlik testlerinde ve adversarial robust training süreçlerinde deneysel yaklaşımlar için farklı veri setleri sunabilir.",
+        "id": "1e98d7561c",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+            "published_at": "2026-12-13T15:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 154,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 101966
+  }
+}
