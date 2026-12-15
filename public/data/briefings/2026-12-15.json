@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T14:09:41.884Z",
+  "window": {
+    "from": "2026-12-14T14:08:30.916Z",
+    "to": "2026-12-15T14:08:30.916Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "New York JFK Havalimanı'nda Boeing 787 ve Delta Regional Jet Çarpıştı",
+  "tldr": [
+    "JFK Havalimanı'nda El Al Boeing 787 ile Delta Regional Jet çarpıştı, 3 kişi yaralandı.",
+    "Airbus, 2026 yılı için iyileştirilen motor tedarikinin teslimat hedeflerini destekleyeceğini açıkladı.",
+    "Boeing 777X programı, GE Aerospace kaynaklı yeni dayanıklılık sorunlarıyla karşılaştı.",
+    "OpenAI, bilgisayar kullanımını sesle kontrol etmeyi sağlayan Skydive aracını duyurdu."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Airbus İyileştirilen Motor Tedarikiyle 2026 Teslimat Hedeflerini Destekliyor",
+        "summary": "Airbus, 2026 yılında motor tedarikindeki iyileşmelerin uçak üretim ve teslimat hedeflerini destekleyeceğini doğruladı. CEO, rekor kırma potansiyeline sahip 2026 teslimat hedeflerine ulaşma konusunda güven duyduklarını belirtti.",
+        "why_it_matters": "Üretim zincirindeki istikrar, havayollarının filo planlaması ve teslimat zamanlamaları açısından kritik önem taşır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Engine Supply",
+          "Deliveries",
+          "2026"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "90a7676a21",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1JzSFJJQzBHZE5QVDZMRm9pblZqaWxyVEt3dEUza1p4cGNHaGRaS2ZkaHNiMUhsNy1IMGVPMVQ2MmZJVE1qZF9JNC05UFRhWmx1dm9SeGpQOTdUNmpmVnBTQmZSTVVHdzVaWWpxb2pFZXNiZzZaVVVJbi1JWjNsTzdCUjJYNjl5bkFrNlJlancwRXY3VUVIZXpEVDlEU0tuR0hFUHdXeWVPMDVUUXd6X3RPLXpvZw?oc=5",
+            "published_at": "2026-12-15T13:33:34.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObmt3SGNaTWM2MFlabjllU1pBU0pVSHdvSHFhM2Flb21ERTN2U09MRGliUWZGemVVQXNCTjh2MS1JdEVfYWtTb3NyT1E1QUdBYy16a0FMcE1TVWxJd0kwaVBkU1U4MkNRTUxTRkpQV0VPV2RxMVEtV2NBT3EtTzFGaWltQU8tVUxkRDlzUzlfbzk4R2dsZzVjekZKc2ExaG1HWjdvSEFnV3dTT19SZmdhVUhEaVZ1QQ?oc=5",
+            "published_at": "2026-12-15T09:29:01.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "AviLease, Riyadh Air İçin Dört Adet Airbus A321neo Kiralayacak",
+        "summary": "AviLease, yeni nesil genişleme stratejisi kapsamında Riyadh Air'e dört adet Airbus A321neo uçağı kiralayacağını duyurdu. Bu anlaşma, havayolunun operasyonel filosunu güçlendirmeyi amaçlıyor.",
+        "why_it_matters": "Yeni nesil tek koridorlu uçakların bölgesel taşıyıcılarca filoya katılması, pazar dinamiklerini ve teslimat trendlerini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "AviLease",
+          "Riyadh Air",
+          "Airbus A321neo",
+          "Leasing"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "AviLease",
+          "Riyadh Air",
+          "Airbus A321neo"
+        ],
+        "id": "0ec97015f6",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHhYVGFORXZ5Si1IT09UN2J2ZWJuRm4wZmJBZUcyVlNkTGNDM09tWXJfQzhXbjlvTDRRLXl6SWRGaWxqZURnQ19CR1Z3anc5OGNYZUJZOV9YLVp1LTJ5S2Z3OEpEdjlEeTlqOXZ5elJ6Uy1sWEk2TjBhWExmZV9LQXJFSnJlMHFWdUdUWHJBWHBSVl8wX2RqRkJyVmdRcWZ6LUVNWA?oc=5",
+            "published_at": "2026-12-15T11:56:03.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Airbus'ın İkinci A350F Kargo Uçağı Prototipi İlk Test Uçuşunu Tamamladı",
+        "summary": "Airbus'ın geliştirme aşamasındaki ikinci A350F kargo uçağı prototipi, başarılı geçen maiden test flight ile 3 saat havada kaldı. Test programı planlandığı şekilde ilerliyor.",
+        "why_it_matters": "Kargo pazarındaki yeni nesil geniş gövde alternatiflerinin sertifikasyon sürecindeki ilerlemesini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "A350F",
+          "Freighter",
+          "Test Flight"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "A350F"
+        ],
+        "id": "8ab8fa88b4",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EeXlBUk1SUHNBMUFxMFdYQnRudGo4VTZuRFdlVHNuZWR1R1ZwUWRTdUlFTWJSOXZFeDVFRG1wak5mem9hZ3NiWHBFclp6d09SV1dVY1hheUZIRFk2UnlETHV1STFPOHJhenp3?oc=5",
+            "published_at": "2026-12-15T13:15:09.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "New York JFK Havalimanı'nda Boeing 787 ve Delta Regional Jet Çarpıştı",
+        "summary": "New York JFK Havalimanı'nda meydana gelen olayda, El Al şirketine ait bir Boeing 787 ile Delta Regional Jet çarpıştı. Olay sonucunda 3 kişi hafif yaralanırken, havaalanı operasyonları ve güvenlik birimleri duruma müdahale etti.",
+        "why_it_matters": "Yer emniyeti ve pist sahası trafiğinde ground ops esnasında situational awareness eksikliğinin doğurabileceği riskleri gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Ground Collision",
+          "JFK",
+          "Boeing 787",
+          "Delta"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-12-14T00:00:00Z",
+        "location": "New York JFK, USA",
+        "aircraft_type": "Boeing 787-9 Dreamliner",
+        "registration": "4X-EDA",
+        "operator": "El Al",
+        "flight_number": null,
+        "flight_phase": "pushback_taxi",
+        "occupants": null,
+        "fatalities": 0,
+        "injuries": 3,
+        "technical_findings": [],
+        "operational_findings": [
+          "Yer manevrası sırasında iki uçak temas etti."
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": "NTSB",
+        "id": "d1a09bb1aa",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRVY2YkpORzdXN3VCR3JEa1B4bENTd1o2clduSTNwaElBWTBtYU5EOVhGS3hUR1ctdTEtOF9lWWgzOWdfYlRfaGRsV3J6Q2U1UV9RejQ3MjBtX0FMbFVZUGlJU0lYQXhTOUdqZWZmZ0RoSnk5ZmhZdTAyOUhlQWVUbw?oc=5",
+            "published_at": "2026-12-15T09:13:25.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "Uçakların Sefer Dönüşünde Hat Bakım Ekiplerinin Kritik Rolü",
+        "summary": "Yayınlanan raporlar ve teknik değerlendirmelerde, arızalı uçakların güvenli bir şekilde sefere döndürülmesinde hat bakım ekiplerinin operasyonel hızı ve etkinliğinin önemi vurgulandı.",
+        "why_it_matters": "Hat bakım süreçlerinin uçuş güvenliği ve dispatch reliability üzerindeki doğrudan etkisini ortaya koyar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Line Maintenance",
+          "Dispatch Reliability",
+          "Safety"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "None"
+        ],
+        "operational_takeaway": "Arıza giderme süreçlerinde MEL limitlerine ve hat bakım prosedürlerine tam uyum, operasyonel aksamaları önler.",
+        "id": "b6e27ad4a5",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEZZd1hzMl85R2RDaDRTY0M1MWVBZ3ZDazRwZjlXQ05PUDVEVWplbkJ6VHAxR05oQm9fX2FZU3h0OFFtWGpBdjllczNCOTlONVhLTmRqTlhncVBtSHB4RGtwMDVLNERHeWdPTktQSGtZS05qSTc2ZHpCNTRhYWpabUM3V0JFSkdudU9tTlpReG9ycG8?oc=5",
+            "published_at": "2026-12-15T09:54:52.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckpfWDhRcXZfS3o4c1pqek5XZEsxZGQwQjJkUjJXSmRtQjY4S3AzQnNwUXh3eEZhZktZNmg0ZjlMOFM4U21YbVM2TXB4MWY3d1pDQ3g0cmVrR2E4elNEd2dFSlRTVktpMmFWOXJaLXpaZUNiUjJRMHUxUU5mZkM2VkdfRWxxRzVtbUx5M3dYd3o?oc=5",
+            "published_at": "2026-12-15T09:14:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "OpenAI, Bilgisayar Kullanımını Sesle Kontrol Eden Skydive'ı Duyurdu",
+        "summary": "OpenAI, kullanıcıların bilgisayarlarını doğrudan sesli komutlarla yüksek hızda kontrol etmelerine olanak tanıyan yeni aracı Skydive'ı tanıttı. Araç, yapay zeka tabanlı otomasyon seviyesini artırmayı hedefliyor.",
+        "why_it_matters": "Gelişmiş AI modellerinin masaüstü ortamlarında agent tabanlı görevleri yerine getirmesinde yeni bir evreyi temsil eder.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "Skydive",
+          "Voice Control",
+          "AI Agents"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "OpenAI",
+          "Skydive"
+        ],
+        "developer_impact": "Ses tabanlı agent entegrasyonları için yeni API ve uygulama arayüzleri sunabilir.",
+        "id": "8ed35777ee",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+            "published_at": "2026-12-14T19:38:11.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2dzYmN5TnNXajRTVlR0MFZiZl95QkxmQ0tQVF9PVDl6ZnlhVFlWU2xkOFdadDVkNTdjYjlXNWpxbERrdjM3QzN2VEgwZ0R0dGJ5aVpJZF9sMjN2TjhtUnNVSnZkS3prTEd6eHg4a0tVV1Jsb0hCNHdReU9PZnZzWVpyVmZOdEpTRnFFVjdIb1d4d1poUGFiTw?oc=5",
+            "published_at": "2026-12-14T19:35:44.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "İngiltere CMA, Meta'ya WhatsApp Üzerinde Rakip AI Ajanlarına İzin Verme Zorunluluğu Getirdi",
+        "summary": "İngiltere Rekabet ve Piyasalar Kurumu (CMA), Meta'nın WhatsApp üzerinde rakip AI ajanlarını engellemesi üzerine şirkete diğer yapay zeka ajanlarına izin vermesi talimatını verdi.",
+        "why_it_matters": "Yapay zeka ekosisteminde monopolcü engellemelerin düzenleyiciler tarafından denetlenmesi açısından emsal teşkil eder.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "CMA",
+          "Meta",
+          "WhatsApp",
+          "AI Policy"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "CMA",
+          "Meta",
+          "WhatsApp"
+        ],
+        "developer_impact": "Mesajlaşma platformlarında açık API ve üçüncü taraf ajan entegrasyon politikalarını etkileyebilir.",
+        "id": "dc0b2a65a4",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+            "published_at": "2026-12-15T12:41:58.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 158,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 70970
+  }
+}

@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T08:04:12.525Z",
-  "latest": "2026-12-14",
+  "updated_at": "2026-12-15T14:09:41.888Z",
+  "latest": "2026-12-15",
   "briefings": [
+    {
+      "date": "2026-12-15",
+      "path": "2026-12-15.json",
+      "headline": "New York JFK Havalimanı'nda Boeing 787 ve Delta Regional Jet Çarpıştı",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 1,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-15T14:09:41.884Z"
+    },
     {
       "date": "2026-12-14",
       "path": "2026-12-14.json",
