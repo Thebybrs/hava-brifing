@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T14:09:41.888Z",
-  "latest": "2026-12-15",
+  "updated_at": "2026-12-16T08:43:18.993Z",
+  "latest": "2026-12-16",
   "briefings": [
+    {
+      "date": "2026-12-16",
+      "path": "2026-12-16.json",
+      "headline": "Boeing, Southwest Havayolları'na İlk 737 MAX 7 Uçağını Teslim Etti",
+      "counts": {
+        "commercial_aviation": 5,
+        "accidents_and_incidents": 5,
+        "piloting_and_ops": 0,
+        "ai_developments": 4
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-16T08:43:18.989Z"
+    },
     {
       "date": "2026-12-15",
       "path": "2026-12-15.json",

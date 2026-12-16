@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:43:18.989Z",
+  "window": {
+    "from": "2026-12-15T08:41:40.788Z",
+    "to": "2026-12-16T08:41:40.788Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "Boeing, Southwest Havayolları'na İlk 737 MAX 7 Uçağını Teslim Etti",
+  "tldr": [
+    "Boeing, uzun gecikmelerin ardından ilk 737 MAX 7 uçağını baş müşteri Southwest Airlines'a teslim etti.",
+    "THY, en fazla noktaya uçan havayolları sıralamasında 4'üncü sıraya yerleşti.",
+    "Boeing, Puget Sound bölgesinde 835 çalışanı işten çıkaracağını duyurdu.",
+    "Nvidia, Çin'e bazı yapay zeka çipi sevkiyatlarını askıya aldı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Boeing, İlk 737 MAX 7 Uçağını Southwest Airlines'a Teslim Etti",
+        "summary": "Boeing, uzun süredir beklenen ve yıllar süren gecikmelerin ardından ilk Boeing 737 MAX 7 uçağını lansman müşterisi olan Southwest Airlines'a başarıyla teslim etti. Teslimat, havayolunun dar gövde filo operasyonları için kritik bir dönüm noktası oluşturuyor.",
+        "why_it_matters": "737 MAX serisinin en küçük üyesinin hizmete girmesi, operasyonel filo planlamaları açısından kritik.",
+        "importance": 5,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "737MAX7",
+          "SouthwestAirlines",
+          "Delivery"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "Southwest Airlines",
+          "Boeing 737 MAX 7"
+        ],
+        "id": "de523766b6",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMm5VQzBkVENOWThwQTF5LU92VDh6YWhxWWpsNE9ZQTBUWWN3alJxdndUVnZnUkpMd19QWDhNVHZWb1hteHRoWFBKeXc0aFhwdzNJeEZyYzFjWmhtcHVkSjNWUjRhZW9yTFdfZ3BRMEZmbkRNVm0xdjVzcnBxdm4xbHpaUjBFSU42aklwUHpLSFpMM1psV2UwcWh0OWo3S2hDcWkzOFhpTmlhRVN6eHpHQTN1ZDVLTk9W?oc=5",
+            "published_at": "2026-12-16T02:45:25.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMXJFQ0tFbjYyR1ZMVFZYQm01SmhDZEhHX3BibThza3d0RTJoTEh2UDVRc0NvVklhTFMxb1lxNkRBSUVVZFQ0MzQxRy1McFUzOUtaQ1p3UWxjRzBjMUk2aFRhYUk4UUVDODdLNmxHbjIwN1d1aE0wRkdQNGpaVGNDOHU2MA?oc=5",
+            "published_at": "2026-12-16T00:16:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT3V2N0V5WW5qSW1PS3R5U1NpOWhWREpFbnJCRGxlblBkWjJPdm1teDZoM1JVRmhVU2xXc2U2TzBiX2MxMHFhVlBLRGtEWnN0WFluLTRmMHRCbTRqYmV5S19NZVNNakhRSjN4bWNSVzF5R3BIMHgwM1ZDTUZlbmhPWlJaaF9Dc21fZk5uZFJtRjg4Y0hILWxLRmFmT1Q0U2dDallpN04yVmU2TDV3N3ZEc3k0OA?oc=5",
+            "published_at": "2026-12-15T23:13:34.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTHJnOW9MSmJhVlFDejVQT3M5aTlTazZUUV9zTEtxVmc1VW5wMy1iUEtZc0RoWnhfUG5WVGY2a01DTDFkUk1xdWNYRVNKTnFKMTAyaXRKUGtNc01tRG9rT1RQdUkyMU16aUpzMEc4dVpoa2tCTzlKNDk3UWZaQjBfbU1QMXNiSWpVU0FPTTV0eXhydXc?oc=5",
+            "published_at": "2026-12-15T19:54:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY, En Fazla Noktaya Uçan Havayolları Sıralamasında 4'üncü Oldu",
+        "summary": "Türk Hava Yolları, küresel ağ genişletme stratejileri kapsamında gerçekleştirilen değerlendirmede en fazla destinasyona uçan havayolları sıralamasında dünya genelinde 4'üncü sıraya yükseldi.",
+        "why_it_matters": "Küresel ağ operasyonları ve hub stratejilerinin etkinliğini gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "Network",
+          "Global"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları"
+        ],
+        "id": "0e93262d22",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oWTZIZXFTYUdjeHpza0J3ZElOdDFqbUdoRDlTWjhrRmdhQlc3c1pyaWF6OUxSeExYQkFtN1hhSUh5bEd3eDl6N0R3eHoyRDIwa0dvQ3NOa3JsbXRkNkxKMFJseFpmRVRTa1Z3aTJ2MTkwQQ?oc=5",
+            "published_at": "2026-12-16T08:19:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Üç Çinli Havayolu Airbus HBCplus IFC Sistemini Seçti",
+        "summary": "Üç Çinli havayolu şirketi, uçak içi bağlantı (IFC) çözümleri için Airbus HBCplus sistemini tercih etti. Bu adım, geniş gövde ve dar gövde uçaklarda bağlantı altyapısının standardize edilmesini destekliyor.",
+        "why_it_matters": "Kokpit ve kabin içi dijitalleşme ve bağlantı teknolojileri trendini yansıtır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "IFC",
+          "Connectivity"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "HBCplus"
+        ],
+        "id": "d8d96eb488",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVk1zcVVRN2U0bFZSa0gtTkVodXNRV3pKREJmSTRUTkhMX0hDWUFSMjJFNXRINFlOWHppS01QcTk1YjdPR1BIRF9mVTdfRk9qQlpfNGlPT1JqeEFYSEFMWXRxdUpscXFvcGpIdmpVOVhjOS0zcno1Z3RKendVd2JNazd3UWQyTnZ5cGg4VXpoUG5WWFRSSGU0M0FvNzFxZkdWSDZhWHZzbXUta2hoZnhTQkxNb1FBSUhZcWp4cllUbWMzeW9aenc?oc=5",
+            "published_at": "2026-12-16T08:14:48.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Airbus, Kuzey Carolina Tesisini 203 Milyon Dolarla Genişletiyor",
+        "summary": "Airbus, Kuzey Carolina'daki Kinston tesisinde A350 programını desteklemek amacıyla gövde üretim kapasitesini artırmak için 203 milyon dolarlık yatırım ve 300 yeni istihdam yaratacak genişleme hamlesini duyurdu.",
+        "why_it_matters": "A350 programının üretim oranlarının artırılmasına yönelik endüstriyel hazırlıktır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "A350",
+          "Manufacturing"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "Airbus A350"
+        ],
+        "id": "58432854c6",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYlROSmVHcXBXUTlhVlVqZkxLMTBRdzJFcmxvTkhRcHlUVjBKWVBRcEw3QkpDVU8wcGhGeXBXOFFVUGVKVjNNbFlueDFwY3ExSzF6V3FlUmg1QjJubWRCZlhSb1FSVmFxcDViS3ppbHo0SEhhanpOaGVMcEhYVlJCelFfZm1QQWJfUy1hTXRpTVJnUWxubVZmaWhFZW9HcHRqQlpDUEh4X2dOSHVsYW9wQ0pteEtGSGs?oc=5",
+            "published_at": "2026-12-16T03:45:21.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUVCbEFfRVhkcmtydk5Rek9BTjF2MXFhTk5nYXEzZURwQ1BwanVOTkF1alJwUnJkS0JTaUxBa2pHUTkyazBjN2JJSTF4TmhQS0NPVEpLc0VTNTlmTnpKRlBDbEpEYWZPT1N4SjczZ3lkTE9QUXVsVE9kLWpuY2RSbGVfLU0zWVA2eHNaZW9ZOFgxN191S01WZ2UxME8xWUU1Q3hN?oc=5",
+            "published_at": "2026-12-16T02:40:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFg1RlRzYzNrWUMwVlVNUG01WVJBbVBJQ2FmVVlrbWxtQllBX1BncG9FME9zSG9jZkdKbzN2MHVGRHJpOW8zUGtrRnRyNWdhVE5WV3VJb0xhZUxHbDZoV0x2OGFjLWVCbjNFYk53T09WSGhucDd5WkVZWldfdll3U2ZNazN5Yml6M1lhWnFjNzNTdjBqUEtybVZiTU1EMHNfZ1E?oc=5",
+            "published_at": "2026-12-15T21:25:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTE4REVlc3pjeUtGOTVuQ05DTWtkOUpSbURQWTZ5a0REMXRIWG84OTJFUG5yLUZPQzhWNHlyUXRDNU43TWpWZHd0Sml1RVd2QTJxVnpvQV9seEYyLVZHZHZTNlRzeUpzeURLU3ZvTDRxNDZjU1p6aDNBa3d1bmtvUXpYSE9CQm5ySkxWY3Nwd2tZVW9LUHlqT3dGZ0d4T0dYRkxUMmVNSUZ1Y2FLQVZWT08wbmtya3luSUxRNGxmYw?oc=5",
+            "published_at": "2026-12-15T18:06:13.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Boeing, Puget Sound Bölgesinde 835 Çalışanı İşten Çıkarıyor",
+        "summary": "Boeing, üretim yavaşlamaları ve maliyet optimizasyon süreçleri kapsamında Puget Sound bölgesindeki tesislerinde 835 çalışanın işine son vereceğini duyuran resmi bildirimde bulundu.",
+        "why_it_matters": "Üretim hızı ve tedarik zinciri darboğazlarının istihdam üzerindeki etkisini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "Layoffs",
+          "Production"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing"
+        ],
+        "id": "b28ed7f0ed",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0FwSGs2UTRfT1FrLTdnNDRuc1V4STFDTkJlMTVjS21xaU4ySlJpT25xSDl0ZXpVRFQybEI2eWNDaVFtVWhabGxDODBjai1ZUkNxNE4zQkRwRFpuUnIxdzJmWE5MeF9QMlpGUHo1emFZb1E1SFBHWks4SnQwSGtORVA5VFZkdXdoek1oSU9lV3hGaTZ1S0ZKUUVqY3FDUXNJbFNyQ2VQaW5wT25MUkY3NmxsYTR4aTNValNXVnhR?oc=5",
+            "published_at": "2026-12-16T07:34:16.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1g5b1ZhdVpZbDhUNWYxUDNJeDJRMmlOWnNQdHlPejVYU3Jld1VTZ2lfZ0JaZkJBcE1Ec3VlTWo0bHRwVXRqU2xCY3VaQzhULS1nXzNyNEVTSVdnTC03WFpfbXVUdjZFTEl1MUVRT3Fxb2thczl6cXhqbl9uY0Z6aGxMMHJXU25OQ3J6OG9QYk56Wk9KUDRpQnBDOTNXMXN6?oc=5",
+            "published_at": "2026-12-15T20:17:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Lancair IV-P Tipi Uçak Kaza Kırıma Uğradı",
+        "summary": "Lancair IV-P tipi uçak (tescil N2HN), 15 Aralık 2026 tarihinde henüz belirlenemeyen bir nedenle kaza kırıma uğradı. Olayla ilgili resmi otoriteler tarafından soruşturma süreci başlatıldı.",
+        "why_it_matters": "Genel havacılık emniyeti ve yapısal/motor güvenliği analizleri açısından takip edilmelidir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "Accident",
+          "GeneralAviation"
+        ],
+        "occurrence_class": "accident",
+        "occurred_at_utc": "2026-12-15T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Lancair IV-P",
+        "registration": "N2HN",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "1101cb495f",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MT0JFU0l2amNONGZxLWlFRHJlODFtdHExbzhTN1ZwclM5dDk3N0xsVnZDWWI3U1Ffd0pPTjhjb3NhTU1YYVMxNF92RXVZNmV2UnU1MjJB?oc=5",
+            "published_at": "2026-12-16T02:07:29.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Vulcanair P-68C Uçağında Pistten Çıkma Olayı Yaşandı",
+        "summary": "Vulcanair P-68C tipi uçak (tescil S7-EVE) ile 15 Aralık 2026 tarihinde ciddi bir pistten çıkma (runway excursion) olayı gerçekleşti. Olay sonrasında havalimanı operasyonları ve emniyet birimleri inceleme başlattı.",
+        "why_it_matters": "Pist tutunma katsayısı ve frenleme/yön kontrolü disiplini açısından dikkat çekicidir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "RunwayExcursion",
+          "SeriousIncident"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-12-15T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Vulcanair P-68C",
+        "registration": "S7-EVE",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "landing",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "Pistten çıkma (runway excursion)"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "27a9bdf37a",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vWW43WXFSSUUySWRIamlhMUV5WkttZWpNd2VQS1RFRTN2VVdjMXZHZEc5ZXZDemoyZ0dUQWs0RkpSZ3gzalZRcGxHbGhZQ3htQWhyaWp3?oc=5",
+            "published_at": "2026-12-15T17:06:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Antonov An-24RV Uçağında Olay (Incident) Meydana Geldi",
+        "summary": "Antonov An-24RV tipi uçak (tescil RA-47692) ile ilgili olarak 15 Aralık 2026 tarihinde bir emniyet olayı (incident) kaydedildi. Olayın detayları ve seyir safhası hakkındaki incelemeler sürüyor.",
+        "why_it_matters": "Yaşlı uçak filolarının operasyonel emniyet takibi için önem arz eder.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Incident",
+          "Antonov"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-15T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Antonov An-24RV",
+        "registration": "RA-47692",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "f8cdbed554",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WTldUU1N3UFRMSkVGWFFBeTdwNUdaaHlZX2FCRm1WbVBqNmpPWHcwNWxyLWdmcWlxZTVNc2tibE0wODhEelNHTFYzenU5WVhfaUhqR0NR?oc=5",
+            "published_at": "2026-12-15T19:55:09.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Piper PA-34 Seneca V Tipi Uçak Kaza Kırıma Uğradı",
+        "summary": "Piper PA-34-220T Seneca V tipi uçak (tescil SP-GMF), 15 Aralık 2026 tarihinde kaza kırıma uğradı. Olay mahallinde ilk incelemeler gerçekleştirilirken soruşturma mercileri tahkikatı sürdürüyor.",
+        "why_it_matters": "Çift motorlu hafif uçaklarda karşılaşılan operasyonel riskler açısından incelenmelidir.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Accident",
+          "Piper"
+        ],
+        "occurrence_class": "accident",
+        "occurred_at_utc": "2026-12-15T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Piper PA-34-220T Seneca V",
+        "registration": "SP-GMF",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "829da42def",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMSmZmSXJBd2xCQXRHNDJES1JxY2x0ekNDTmdQR1JrZ09CQ1F6aXQ4ZlRRMERDYzNic25idFp6LTBoWncxTWtGangxTFlzNkJfZE1Pd1ZR?oc=5",
+            "published_at": "2026-12-15T17:32:40.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Beechcraft 58 Baron Uçağında Emniyet Olayı Meydana Geldi",
+        "summary": "Beechcraft 58 Baron tipi uçakla ilgili olarak 15 Aralık 2026 tarihinde bir havacılık emniyet olayı rapor edildi. Yetkililer olayla ilgili veri toplama ve inceleme çalışmalarını sürdürüyor.",
+        "why_it_matters": "Genel havacılıkta sistem arızaları ve acil durum prosedürlerinin uygulanması açısından önemlidir.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Incident",
+          "Beechcraft"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-15T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Beechcraft 58 Baron",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "03e4c00295",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CeVQxb29qZURteDRKbmQtc0wzeURUaWFlY2NjN1ZvXy1Ja1lBZktmWi1BejVkaUFYR013OUVsS3VHNFc4dTdUUmhNUkt6ZW5vUGR1ZGxn?oc=5",
+            "published_at": "2026-12-15T14:31:26.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [],
+    "ai_developments": [
+      {
+        "headline": "Nvidia, İlk Açık Ağırlıklı Karar Modelini Duyurdu",
+        "summary": "Nvidia, yapay zeka ekosistemindeki portföyünü genişleterek ilk açık ağırlıklı (open-weight) karar modelini piyasaya sürdü. Model, karmaşık mantıksal çıkarım ve karar mekanizmalarında geliştiricilere yeni altyapı olanakları sunuyor.",
+        "why_it_matters": "Yapay zeka çıkarım modellerinde donanım ve yazılım entegrasyonu açısından kritik.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Nvidia",
+          "AI",
+          "OpenWeights"
+        ],
+        "subcategory": "open_source",
+        "entities": [
+          "Nvidia"
+        ],
+        "developer_impact": "Geliştiriciler, Nvidia'nın yeni karar modelini yerel veya bulut ortamlarında çıkarım süreçleri için entegre edebilecek.",
+        "id": "4ad5018173",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+            "published_at": "2026-12-15T21:34:10.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Nvidia, Çin'e Yönelik Bazı Yapay Zeka Çipi Sevkiyatlarını Askıya Aldı",
+        "summary": "Nvidia, mevcut ABD ihracat kontrol yasalarına teknik olarak izin verilmesine rağmen Çin'e yönelik bazı yapay zeka çipi sevkiyatlarını geçici olarak durdurma kararı aldı.",
+        "why_it_matters": "Küresel yarı iletken tedarik zinciri ve çip piyasası dengelerini doğrudan etkiler.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Nvidia",
+          "China",
+          "Chips",
+          "ExportControl"
+        ],
+        "subcategory": "infrastructure_chips",
+        "entities": [
+          "Nvidia"
+        ],
+        "developer_impact": "Çin pazarındaki donanım tedarik zinciri dinamiklerini ve altyapı maliyetlerini etkileyebilir.",
+        "id": "50d5500940",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+            "published_at": "2026-12-15T15:11:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Kodlama Ajanlarını Hedef Alan Yeni Bir Siber Saldırı Türü Keşfedildi",
+        "summary": "Yazılım geliştirme süreçlerinde kullanılan AI ajanlarını hedefleyen yeni bir zararlı yazılım türünün, ajanların her oturum başında okuduğu konfigürasyon dosyalarını değiştirerek sızdığı tespit edildi.",
+        "why_it_matters": "Yazılım geliştirme iş akışlarında kullanılan AI araçlarının güvenlik açıklarını gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Cybersecurity",
+          "AIAgents",
+          "DevSecOps"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "AI Agents"
+        ],
+        "developer_impact": "Geliştiricilerin AI ajan konfigürasyon dosyalarını ve ortam güvenliğini sıkılaştırılması gerekmektedir.",
+        "id": "9d7d6b6115",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+            "published_at": "2026-12-15T20:49:47.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI Güvenlik Denetçisi Goodfire 200 Milyon Dolar Yatırım Aldı",
+        "summary": "OpenAI'ın yapay zeka modellerini denetlemek ve daha iyi anlaşılmasını sağlamakla görevli güvenlik denetçisi girişim Goodfire, 2.1 milyar dolar değerleme üzerinden 200 milyon dolar yatırım elde etti.",
+        "why_it_matters": "Yapay zeka model güvenliği ve denetlenebilirlik araştırmaları için finansal ölçek sağlar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "Goodfire",
+          "Funding"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "Goodfire",
+          "OpenAI"
+        ],
+        "developer_impact": "Model yorumlanabilirliği ve güvenlik denetimi araçlarının gelişimini hızlandıracak.",
+        "id": "10ce180538",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+            "published_at": "2026-12-15T23:35:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 149,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 98202
+  }
+}
