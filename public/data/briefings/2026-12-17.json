@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T05:48:49.283Z",
+  "window": {
+    "from": "2026-12-16T05:47:53.390Z",
+    "to": "2026-12-17T05:47:53.390Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "Boeing ilk 737 MAX 7'yi Southwest Airlines'a teslim ederken, Qatar Airways ilk A321neo'sunu teslim aldı.",
+  "tldr": [
+    "Boeing, 737 MAX 7 modelinin ilk teslimatını 4,232 gün gecikmeyle Southwest Airlines'a gerçekleştirdi.",
+    "Qatar Airways, uzun gecikmelerin ardından ilk Airbus A321neo ve A321LR uçaklarını filosuna kattı.",
+    "THY, Hong Kong Uluslararası Havalimanı'nda yurt dışındaki 9. özel yolcu salonunu (lounge) hizmete açtı.",
+    "Google, siber savunma odaklı yeni yapay zeka modeli Gemini Titanium'u tanıttı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Boeing, ilk 737 MAX 7 uçağını Southwest Airlines'a teslim etti",
+        "summary": "Boeing, ortak lansmandan 4,232 gün sonra ilk Boeing 737-7 (737 MAX 7) uçağını Southwest Airlines'a teslim etti. Teslimat, havayolunun dar gövde operasyon stratejisinde önemli bir kilometre taşını oluşturuyor.",
+        "why_it_matters": "737 MAX 7 sertifikasyon ve teslimat sürecindeki uzun gecikmelerin ardından porsiyonel filo planlaması için kritik bir adım.",
+        "importance": 5,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "Southwest",
+          "737MAX",
+          "delivery"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Boeing",
+          "Southwest Airlines",
+          "Boeing 737-7"
+        ],
+        "id": "7fc6646f65",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXJNVEYyVGJKUHU0dF91b1luelZXQi1xbjlZZlRpQlEwdk5KUkt4Y01QTk0wTXNvaEZkS1lodTFiQXpkRG9zZk51VkpvNXlSTk03dGNTeXhFSFJvZnlja0lHWVI4UFI0SGZZdVpMYTI1LTBIOU91Uy1HTHNKcmlRV3dqbThkRDJtZXlkb0d0RGJrclozWV9abzhxR3phbGowX2xSUWdWMWxrOTAzM01z?oc=5",
+            "published_at": "2026-12-17T01:17:45.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbndscXEyekNBMTF2bTJ5Q2pYUUJHTG91bXE3VEpSa1l1a0UxUTV1WlNCdU5WZm9ZV1UxcnVtUHIxazRHcXQ0Q09vSDJxVVp5WjRWUHBJVkQxVUh4TVhCLXVBSVl0eURLLUd0M2ZUTTBmQ1ROZzB1M3g2VlhQYmc2S1NPbXM2cFBUOEx0Um44WE5idW54R1HSAZsBQVVfeXFMTkQ0TkkxelBwc1lvdXZMVmY5ZE45Z2pBNXJoU29SZ2R3Y0RVQllYZlphZy1lano2ZTRTcG9ldGtKb210bWlyWUVCVkhmZ0wtU1F2VDZGa3lndm5KUlZCMmNzc3ktRDhuWDVESU5qeU1zYmVZbUkxVEVLdU8wNjFHcS0zY3d2OEhwQXpHMnpxUE91bkd2U1lBYkd1Xzg?oc=5",
+            "published_at": "2026-12-16T11:04:53.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Qatar Airways yıllar süren gecikmenin ardından ilk A321neo'sunu teslim aldı",
+        "summary": "Qatar Airways, yıllar süren gecikmeler ve anlaşmazlıklar sonucunda 50 uçaklık siparişinin ilk Airbus A321neo modelini teslim aldı. Uçak, lie-flat Business Class konfigürasyonuyla dikkat çekiyor.",
+        "why_it_matters": "Dar gövde filosunda uzun menzil konforu sunan A321neo/A321LR entegrasyonu operasyonel kabiliyetleri artırıyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "QatarAirways",
+          "A321neo",
+          "delivery"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "Qatar Airways",
+          "Airbus A321neo"
+        ],
+        "id": "a6e17a355f",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVzM4bVg3YzM3UlJCSjBRUzRxeUNjbzY5WTVPakN5eXlFay1lR3BIbV80OXFiU0ctQ0tVLVhIVHhyZzVwZU9DbXFXUFdGbXlVS2ZLeWNhTXFQQkloWFZmWk9aYlpSWFVaZGFLN0h1aW1pZ1Q4VURQV1JYcW5ubHBuUHVHanZNOXZBeFRpRkJIcG5rTTNCR29mVzdJQVVxOUdWblJMWGZ3?oc=5",
+            "published_at": "2026-12-16T22:07:52.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWs1ODFKeDVpWF9lSXA3WjlzajFRZGlQdjBxbU9ueGZ3emxCZkcwMkJTN1FzbkNrZzU0bXpqY2Z3czN4Qk12U3h0aXR0U052TFVQR1BOMl9NN1RjNmVxOHVhQi1hcnY2SHpWUnJ4RmVCZl9RMU5aVjBRNFBYbzcxag?oc=5",
+            "published_at": "2026-12-16T20:25:45.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2FDby1ZY0hwYUhsQW4wSWZDSmJZQTZrM09FU205RFFueXlLaURIVGF0SDNLUjN3MTlsVW5GUEd2RUdjWHdLb2ljNUthUWRsYk9uVUs3a2tnTkpsQnZzMW9uVXdrUjFqV3dtamVEZDFJTFVIa1Nvams4dWVvbnNkbDBJOHRaZmZ3Zm9FOHpfR3hyRmVacS1fY3REZXJ6cV9QZlV0T1o0RDhXV0k?oc=5",
+            "published_at": "2026-12-16T16:59:48.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Aviation Week: Boeing 777X motor dayanıklılık çözümü detaylanıyor",
+        "summary": "Boeing 777X programı için geliştirilen alternatif motor dayanıklılık çözümüne ilişkin yeni teknik detaylar ortaya çıktı. Sanayi, sertifikasyon takvimini yakından takip ediyor.",
+        "why_it_matters": "GE9X motor performansı ve 777X sertifikasyon timeline'ı geniş akaryakıt/geniş gövde pazarı için kritik.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "Boeing",
+          "777X",
+          "engine",
+          "certification"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "Boeing 777X"
+        ],
+        "id": "9843c0c6e6",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMFRsb1ZUWlhMOS1SQTgzeFl3RDdSTWNBRGppcTBtUUVrYU5mNVowenRCRTRzalRTeXFERWh2ekN6dFhaUnBNNGdRaTJ0V0ZyQUliTVRremp6WlkzVE5FOEp4akJsWVhtT3pLVS15ZmlyeXVHdk54cjRiV1NRQ3I4LWlvWUkxZHhvM2tQZ0V6ekV2NjNmQlNESWxsc28tcW1GRkhGRTBtdnRPZm1FejZ4TFZoTVNIR3J0d2ZGSU5xNHNKZw?oc=5",
+            "published_at": "2026-12-16T23:07:58.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3NBOV9pRVJ2dGJ3M3RmeEZZRnJDbTU2aDM5TUFCekxNV0FPSUJNejdBUnVGTEM1empON3ZZM3E1UTBMUHhpcVI5YVZwUVRmeTFIbGEtSEdUMTd2Wmc4b190S29nMFEwM0pSeEtHTnlseC1MMnhDTVQybEtmdUJiblJnM1pienBGcWtwR1Z6WE9hNnBOR3lJSGl4Yw?oc=5",
+            "published_at": "2026-12-16T20:47:25.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY, Hong Kong Havalimanı'nda yeni özel yolcu salonunu açtı",
+        "summary": "Türk Hava Yolları, dış hatlardaki büyüme stratejisi kapsamında Hong Kong Uluslararası Havalimanı'nda 9. özel yolcu salonunu (lounge) hizmete açtı. Salon, yolculara seyahat öncesi premium hizmet sunuyor.",
+        "why_it_matters": "Global hub ağındaki yolcu deneyimi ve yer hizmetleri kalitesini doğrudan etkileyen bir yatırım.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "HongKong",
+          "lounge",
+          "passenger_experience"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları",
+          "Hong Kong Uluslararası Havalimanı"
+        ],
+        "id": "d6902df064",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa1c2SXV2bGZOcFFvdU5MamVrVU1Ea0RaV0NxeV9EcFdOTEcwaFhYZ2liNHEweXJRQVU1Rzdna3NPUE5KZjVueERiWHA0LUhRU2lhTnpnYU8wM0JHY2NCTGtwemlhWjB0ZGdMN0Jqa3pwZjFtOFB5NG5yMjRKM3UtLU5wbXB0UXJLbXdQUHE5QkdsS2VzdDRz?oc=5",
+            "published_at": "2026-12-16T17:12:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPazNsM2Q2dG1nV3BseGVrUXR1a3ZVVDNBT2ZmeWw1MVR1SkpQdHN2blBKbjNZTFlBS3FiR2M1LXlycnJ6OW9xSVNjZVJhMVl4VEVMRmt2UGVvcEIyd1ltMjUxQU9tajJjdjF6REs3VjdIRmcxMGdwenlZejBjYVA2RnV5V05xN2Y1OE01My1VRHlFQlZnaU5MUUFUR3BHdXFfSEE?oc=5",
+            "published_at": "2026-12-16T11:30:30.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDZTRXpWWURkdFJ0ZzJfZWxyc2lnUTFjRHlXWno3el95aGkxY19wR3V1dzU2YmZ6WlFXbDVlNmNsMkFNVlgySTZ1MFNlN18xODNTVDNrYjFqaEYyYS1jM1FVdl9GdGZMci1sUGVxZl9MU2hxa2ZrcTdFdVliX0lzTW1NQ0RGSk9kRS13WDdLb1NNLS1nN1VjZFZidFdZaEtNeDNBUEI0RjIxZmlfbGRfdGR3?oc=5",
+            "published_at": "2026-12-16T11:10:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nNWhPZ0hCZmhrSnB5YXM1TXMyTGxQbmZSRl9TTzFyQl9HMDN5YXVhbE1FcFFfbjZtLXBNUjdmNnBHNVVJaXN3d2xQYXB4OFlEdWxreTNabGZMR3B4Mnp4R3BpLWltdVVnRkk0WXpHOGhIZENl?oc=5",
+            "published_at": "2026-12-16T10:38:29.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "THY uçağı hastalanan yolcu nedeniyle kalkış yaptığı piste geri döndü",
+        "summary": "Türk Hava Yolları'na ait bir uçuşta, bir yolcunun ani rahatsızlığı sonrasında uçak güvenli şekilde kalkış yaptığı piste geri döndü (return to ramp/gate).",
+        "why_it_matters": "Tıbbi acil durumlarda SOP ve pilot-ATC koordinasyonunun etkin işletilmesini gösteren operasyonel bir olay.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "medical_emergency",
+          "return"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Bilinmiyor",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": "Türk Hava Yolları",
+        "flight_number": null,
+        "flight_phase": "initial_climb",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "Yolcunun rahatsızlanması üzerine kalkış yapılan piste geri dönüldü"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "e0bdd044b0",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWszaWU5Q2lpRm1wNzBaUzFTZkFjLUZCMk9oLWU3VVVoOTVpaHhzeXFlbFQ4YzFxdUJVYUtrOTlaOERlTjVLaDk4bFpMZ3FWM0VoclB4MG43VjNrLXVwcnZxdDJFaUkxaWlNU081VzA2cGlQVERzeksyTkYxNUNjWTQtOFhqZTZpMWlNQUI0ZkZ1Rk96UFA0?oc=5",
+            "published_at": "2026-12-16T23:47:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Cessna 172L Skyhawk tescilli uçakta olay meydana geldi",
+        "summary": "N4303Q tescilli Cessna 172L Skyhawk tipi uçakla ilgili olarak Aviation Safety Network veritabanına bir olay kaydı eklendi. Olayın detayları araştırılıyor.",
+        "why_it_matters": "Genel havacılık emniyet raporlamaları ve kaza kırım istatistikleri açısından takip ediliyor.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Cessna",
+          "incident",
+          "ASN"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-16T00:00:00Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Cessna 172L Skyhawk",
+        "registration": "N4303Q",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "72a4128f63",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96c0M3a2pKZWdVOEg5b3lGZ1ZVYlFRVnVqNUJKV25uT2tzell1S0ZTVGNhZFYwSUJwcFZrd0FRMGNjR2NTZy1EcXpEMmVqWDRXYWthNGlR?oc=5",
+            "published_at": "2026-12-16T23:15:33.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [],
+    "ai_developments": [
+      {
+        "headline": "Google, siber savunma odaklı yeni modeli Gemini Titanium'u duyurdu",
+        "summary": "Google, kritik sistemlerdeki zero-day açıklarını tespit etmeye yardımcı olmak üzere tasarlanan ilk özel sınır siber modeli Gemini Titanium'u tanıttı. Model, gelişmiş siber savunma yetenekleri sunuyor.",
+        "why_it_matters": "Kritik altyapı güvenliği ve siber savunmada yapay zeka ajanlarının kullanımı açısından önemli bir gelişme.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Google",
+          "Gemini",
+          "cybersecurity",
+          "frontier_model"
+        ],
+        "subcategory": "foundation_model",
+        "entities": [
+          "Google",
+          "Gemini Titanium"
+        ],
+        "developer_impact": "Geliştiriciler ve güvenlik analistleri için zero-day tespiti ve otomatik siber savunma testlerinde gelişmiş yetenekler sağlar.",
+        "id": "bc63e386e5",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+            "published_at": "2026-12-16T22:01:11.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Google AI / DeepMind",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+            "published_at": "2026-12-16T16:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 169,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 55895
+  }
+}

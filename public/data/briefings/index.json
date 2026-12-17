@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T08:43:18.993Z",
-  "latest": "2026-12-16",
+  "updated_at": "2026-12-17T05:48:49.287Z",
+  "latest": "2026-12-17",
   "briefings": [
+    {
+      "date": "2026-12-17",
+      "path": "2026-12-17.json",
+      "headline": "Boeing ilk 737 MAX 7'yi Southwest Airlines'a teslim ederken, Qatar Airways ilk A321neo'sunu teslim aldı.",
+      "counts": {
+        "commercial_aviation": 4,
+        "accidents_and_incidents": 2,
+        "piloting_and_ops": 0,
+        "ai_developments": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-17T05:48:49.283Z"
+    },
     {
       "date": "2026-12-16",
       "path": "2026-12-16.json",
