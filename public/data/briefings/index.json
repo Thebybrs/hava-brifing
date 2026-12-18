@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T05:48:49.287Z",
-  "latest": "2026-12-17",
+  "updated_at": "2026-12-18T05:16:25.073Z",
+  "latest": "2026-12-18",
   "briefings": [
+    {
+      "date": "2026-12-18",
+      "path": "2026-12-18.json",
+      "headline": "UPS, Boeing'den 20 adet kargo uçağı sipariş ederken; Mistral iki yeni açık ağırlıklı model duyurdu.",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 0,
+        "ai_developments": 3
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-18T05:16:25.069Z"
+    },
     {
       "date": "2026-12-17",
       "path": "2026-12-17.json",

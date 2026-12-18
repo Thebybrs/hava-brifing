@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:16:25.069Z",
+  "window": {
+    "from": "2026-12-17T05:16:06.956Z",
+    "to": "2026-12-18T05:16:06.956Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "UPS, Boeing'den 20 adet kargo uçağı sipariş ederken; Mistral iki yeni açık ağırlıklı model duyurdu.",
+  "tldr": [
+    "UPS, gelecekteki 777-8F modelini de içeren 20 adet Boeing kargo uçağı siparişi verdi.",
+    "Air India, ilk Airbus A350-1000 teslimatını aldı.",
+    "Mistral, Çin'in açık yapay zeka liderliğine karşı performans odaklı iki yeni açık ağırlıklı model çıkardı.",
+    "Diamond DA42 Twin Star (9M-TSA) uçağı ile ilgili Havacılık Emniyet Ağı (ASN) kayıtlarına bir olay yansıdı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "UPS, 777-8F Modelini de İçeren 20 Boeing Kargo Uçağı Siparişi Verdi",
+        "summary": "UPS, artan hava kargo talebini desteklemek amacıyla aralarında gelecekteki 777-8F modelinin de bulunduğu 20 adet Boeing kargo uçağı siparişi verdiğini duyurdu. Bu adım, Boeing'in Washington eyaletindeki işten çıkarma süreçleri ve üretim planlamaları ile eş zamanlı olarak gerçekleşti.",
+        "why_it_matters": "Geniş gövde kargo uçakları pazarındaki talep dinamikleri ve Boeing'in uzun vadeli imalat programları açısından kritik bir sipariştir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "UPS",
+          "777-8F",
+          "cargo",
+          "order"
+        ],
+        "subcategory": "market_finance",
+        "entities": [
+          "Boeing",
+          "UPS"
+        ],
+        "id": "9d76f0e193",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tblNjUS1nQVhEeUFZYU9iVTUwRk5tbW9lQVZsMmFiejJ6cVl6dzhiOUF2XzNlNDdIYkZIZHc0N2VzcDhSQXZYV2ZKVjNUSTlmYkpNN0VBMVJKSzlSbDdrb18zVUo2TUg4a21wZy03a0bSAXZBVV95cUxPOC0yb21laXRqdDk0dHZ0MTlPVmUxNnpuVWZDMHVEVjF6dU1HdXRjUGg2QURDeFlKNmN4SnY4SFI5dk41eW9ocEVWYzZMM0RzT3RWMDBQa1JHcmh1UVFIdTZZei1mdzRnMkU2RWI2YWtuNVVORW1R?oc=5",
+            "published_at": "2026-12-17T21:40:36.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN08wdFJWM1Z5RWNVeTJ2RmlZYUc0ZXBsU2EycDVIeVl5aE9qbEFRM3pjVlV3TFdGaDlUbkFwd0tyZ2tUTDZzRjQ3MHpUdFVMdy1FcHA0WnFRQ0p4ZFQxYzRXMmhTT1lOMGVYVUxtY2hOeV9ybktPbkE1TmxLSnZ5OUV3YlZvSXZlWndnUXpvMFRjV2hnazFBWU4zZFRxR25WS2VqdVNSR1VDNmFSX3J5NVZTWEFXX2pwSWZvdEl0bjYyaVNXM0llcXJmME9IUQ?oc=5",
+            "published_at": "2026-12-17T17:32:30.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2FmQkNlMzY3VUdHVk1YTFN6LVZzMUFadG1PVmxhM2kwQUk2Umh0bE1acUVzaUs0OFZFNjNTVld2VmRLclhsYTB2SGpkVTM2TWJ2UkxfWno2cVlNR2JCa3J1SEdEYXBBTFBDdjJmQWNycWNaTEVvVVUzeVpkUGJkdFppb1VodFV6Tm9iMzZySk1wQ2M?oc=5",
+            "published_at": "2026-12-17T15:49:46.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Air India, İlk Airbus A350-1000 Teslimatını Aldı",
+        "summary": "Air India, filosunu genişletme stratejisi kapsamında ilk Airbus A350-1000 uçağını teslim aldı. Teslimat, havayolunun uzun menzilli operasyonlarında geniş gövde kapasitesini artırma hamlesinin bir parçası olarak gerçekleşti.",
+        "why_it_matters": "A350-1000 filosunun küresel taşıyıcılar arasındaki dağılımı ve uzun menzil pazarındaki rekabeti gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "A350-1000",
+          "Air India",
+          "delivery"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "Air India",
+          "Airbus A350-1000"
+        ],
+        "id": "bbef41b1e2",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNURvMmRpaHN1eS1UdlpuMl9kWktMQng1TDREQlVmdU93dFE0R1JXT2I5TXVOWHg5Z1hOaU1fMzVnQWVSb0hPTnpGeDBHNnYtaG55R3QtdzJXQ0RtWTdPMjFIQmFhakpQYldVLWI0aUlJQl90TGFtOEU0WFQzalFRRE1UZDNySmF1dWlJY1NGYmhpTlN2eDdvdldnRWZzQQ?oc=5",
+            "published_at": "2026-12-17T20:27:12.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Cerberus, Eski Airbus ABD Uydu İmalat İş Kolunu Republic Space Olarak Yeniden Markalaştırdı",
+        "summary": "Cerberus firması, daha önce Airbus'a ait olan ABD merkezli uydu imalat iş kolunun satın alımını tamamlayarak yapıyı Republic Space adıyla yeniden markalaştırdı. Şirket faaliyetlerine bu isimle devam edecek.",
+        "why_it_matters": "Havacılık ve uzay endüstrisindeki mülkiyet değişimleri ve savunma/uzay tedarik zinciri dinamiklerini etkiler.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Cerberus",
+          "Republic Space",
+          "space"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "Republic Space",
+          "Cerberus"
+        ],
+        "id": "da765f9c9b",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZnFzZXp2LVhvS2tnVkhnSEZhVVZKa0xaZGZZcnhoX1JwVUFuelluNmxCVmVjSjdjSlFjSlE5TTZfSGNtUWpCRGFPMEdxNVFUa3I1ekxNYTVzaTBUREZ1X2xrOUJ4M3pKMm1pWWFvVzZZZ2tSV3VTbnpBeTBWa3lYTEJuTTlBaml1cURfdDJTYlgwY05TVmZZZHp4ZmIwbHpGSGt0bXlwYk15S3pGVlpaeDdxSHMxWURQLUZ0YjhtY19OVEJEWVpIMW1tQmF3aXBv?oc=5",
+            "published_at": "2026-12-17T22:34:26.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGRhRUlVR1FGUTRzMHZ4azNWcnA2czRlTGxjOGptQ2N2VXJZQ0JLQk9fMXVXMkhaVmxfZXRjWjB0MnJWcVRXb3lvUmVkX2tVOGY3Mnh6ei1mNmYyTXFPUmZzQVNnMDU4VUVRaEROOGxiYlltdk5qVldWWnRIQlM5RjZUYm5UemdmSEZ3dHdxemE?oc=5",
+            "published_at": "2026-12-17T19:42:03.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWFibkxmRGM3N1dUMGtxV2NrRWlab2Y0ZFdIbzExU3psdW56ZjNNNUlzMGJhZXBMU2R2ZTdkdHpJSUI2QU4yOXhESWVkelV4QzVqMG1wQmlBTEZlRGJudFYwdERlSV9ZSmNVRXZXUUktMWt6WTZ3SUU4aHpTOGh6MGpZZWlTZk9pdjdFaA?oc=5",
+            "published_at": "2026-12-17T15:05:13.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Diamond DA42 Twin Star Uçağında Olay Kaydedildi",
+        "summary": "Diamond DA42 Twin Star (tescil: 9M-TSA) uçağı ile ilgili Havacılık Emniyet Ağı (ASN) veritabanına bir olay kaydı eklendi. Olayın detayları ve gelişme safhası raporlama sistemlerinde yer aldı.",
+        "why_it_matters": "Genel havacılık emniyeti takibi ve filo güvenliği istatistikleri açısından izlenmesi gereken bir olaydır.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "Diamond DA42",
+          "incident",
+          "9M-TSA"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-17T08:19:25Z",
+        "location": "Bilinmiyor",
+        "aircraft_type": "Diamond DA42 Twin Star",
+        "registration": "9M-TSA",
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "d59752a6b1",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zTEwwS3JRaGxrSzNCUTdFeVB1X2JRVU9KLTlrckxMZFlqVnZBOFpaV1NTVEtteUFybHNhUDgxc01qd2thdl9DdmVRS3I4MXFMSnFMbTZB?oc=5",
+            "published_at": "2026-12-17T08:19:25.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [],
+    "ai_developments": [
+      {
+        "headline": "Mistral, Çin'in Açık Yapay Zeka Hakimiyetine Karşı İki Yeni Model Duyurdu",
+        "summary": "Fransız yapay zeka girişimi Mistral, performans ve verimlilik açısından Çinli rakipleriyle rekabet eden iki yeni küçük ve yüksek kapasiteli açık ağırlıklı (open-weights) modelini piyasaya sürdü. Şirket bu hamleyle yapay zeka sınırında liderliği hedefliyor.",
+        "why_it_matters": "Açık ağırlıklı modellerin verimlilik ve performans dengesinde geliştiricilere alternatif sunması açısından önemlidir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Mistral",
+          "open-weights",
+          "AI models",
+          "frontier AI"
+        ],
+        "subcategory": "open_source",
+        "entities": [
+          "Mistral"
+        ],
+        "developer_impact": "Geliştiriciler, Çinli alternatiflerle yarışabilecek yüksek verimli yeni açık ağırlıklı modellere erişim kazanıyor.",
+        "id": "da49bc94c5",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "published_at": "2026-12-17T18:29:37.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Thinking Machines, Gerçek Zamanlı Yapay Zeka Modelini Sınırlı Önizlemeye Açtı",
+        "summary": "Mira Murati liderliğindeki Thinking Machines, ilk duyurusundan yaklaşık yedi ay sonra gerçek zamanlı yapay zeka modelini sınırlı önizleme sürümü olarak kullanıma sundu.",
+        "why_it_matters": "Gerçek zamanlı yapay zeka çıkarımı ve yeni nesil model yeteneklerinin test edilmesi açısından sektörde ilgi çekmektedir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Thinking Machines",
+          "real-time AI",
+          "Mira Murati"
+        ],
+        "subcategory": "foundation_model",
+        "entities": [
+          "Thinking Machines",
+          "Mira Murati"
+        ],
+        "developer_impact": "Gerçek zamanlı model yetenekleri sınırlı önizleme ortamında test edilebilir hale geliyor.",
+        "id": "59e88571af",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+            "published_at": "2026-12-18T01:32:25.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Claude, Sesli Görev Tetikleme ve E-Posta Yazma Özelliklerine Kavuştu",
+        "summary": "Anthropic, Claude modeline sesli komutlarla görev tetikleme, e-posta yazma ve karşılıklı konuşmaları canlı çevirme yetenekleri eklediğini duyurdu.",
+        "why_it_matters": "Multimodal asistanların günlük iş akışlarında ve sesli etkileşim senaryolarında kullanım alanını genişletmektedir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Claude",
+          "Anthropic",
+          "voice assistant",
+          "multimodal"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "Claude",
+          "Anthropic"
+        ],
+        "developer_impact": "Ses tabanlı iş akışı otomasyonu ve canlı çeviri entegrasyonları uygulama geliştirme süreçlerine dahil edilebilir.",
+        "id": "9d826fb39d",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+            "published_at": "2026-12-17T18:00:08.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 147,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 18114
+  }
+}
