@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:16:25.073Z",
-  "latest": "2026-12-18",
+  "updated_at": "2026-12-19T05:05:31.855Z",
+  "latest": "2026-12-19",
   "briefings": [
+    {
+      "date": "2026-12-19",
+      "path": "2026-12-19.json",
+      "headline": "Air France Boeing 777 Yangın Şüphesiyle İzlanda'ya Acil İndi; Boeing İlk 737 MAX 7 Modelini Teslim Etti",
+      "counts": {
+        "commercial_aviation": 4,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 0,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-19T05:05:31.850Z"
+    },
     {
       "date": "2026-12-18",
       "path": "2026-12-18.json",

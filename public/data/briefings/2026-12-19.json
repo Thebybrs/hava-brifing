@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:05:31.850Z",
+  "window": {
+    "from": "2026-12-18T05:05:11.971Z",
+    "to": "2026-12-19T05:05:11.971Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "Air France Boeing 777 Yangın Şüphesiyle İzlanda'ya Acil İndi; Boeing İlk 737 MAX 7 Modelini Teslim Etti",
+  "tldr": [
+    "Air France'a ait bir Boeing 777-300ER, olası yangın alarmı nedeniyle Keflavik Havalimanı'na acil iniş yaptı.",
+    "Boeing, program başlangıcından yaklaşık 4.962 gün sonra ilk 737 MAX 7 teslimatını gerçekleştirdi.",
+    "Emirates, uzun süredir geciken Boeing 777X uçaklarının 2027 planlamasından çıkarıldığını doğruladı.",
+    "THY'nin yeni Crystal Business Class süitleri ve konfor artırıcı yenilikleri 2027'de geliyor."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Boeing, İlk 737 MAX 7 Uçağını Programın Başlangıcından Yıllar Sonra Teslim Etti",
+        "summary": "Boeing, uzun süredir beklenen ilk 737 MAX 7 modelinin teslimatını gerçekleştirdi. Bu teslimat, programın resmi olarak duyurulmasından yaklaşık 4.962 gün sonra tamamlanmış oldu.",
+        "why_it_matters": "Dar gövde pazarındaki rekabet ve sertifikasyon süreçleri açısından önemli bir eşik aşıldı.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "737MAX7",
+          "delivery",
+          "narrowbody"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "737 MAX 7"
+        ],
+        "id": "7cd6185d2f",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQmw5U3JYc3F2ZEhDU3dFX1haSzBXTlVGMTZBZThyLWNnNURXSG9FdkJmRDBLQy11cUpHTDRtYjhwU09SankzQVBRcklYbk5WbHBnRk9Zb2lVdVVkbzlRalNVdWxpRjZIRXJyOHFFejlyUWlzX0hLUDh5N3NSNmp1QzAtaGNKNGJ6bXVRNFBLaE1sRGM1Sk9yZXFvdw?oc=5",
+            "published_at": "2026-12-19T01:44:32.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Emirates, Boeing 777-9 Teslimatlarındaki Belirsizlik Nedeniyle Uçağı 2027 Planından Çıkardı",
+        "summary": "Emirates, uzun süredir geciken Boeing 777X serisinin amiral gemisi 777-9'u 2027 yılı filo planlamasından çıkardı. Uçağın hizmete giriş tarihi üzerindeki belirsizlik devam ederken, GE9X motor mühür sorunları da süreci etkiliyor.",
+        "why_it_matters": "Geniş gövde filo planlaması yapan havayollarının kapasite projeksiyonlarını doğrudan etkiliyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Emirates",
+          "Boeing",
+          "777X",
+          "widebody"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Emirates",
+          "Boeing",
+          "777-9",
+          "GE9X"
+        ],
+        "id": "746495be5d",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONTduRkUzMjlPODRsLUF4YWxmZnJnSkJ1M1Rkd3NaQ3RDRU5KLXNHSmNxZk9XRVdUTDZ2ZkxUNllva2llZDVBdVpTekRjWXVvNnN4dEtXT2xLd24xRWt3X0M4bmNQTEU1TFZpRk1WRGRXYXVKYnNvbEhsR1VNVjFYZFFMQ1RVVk5IaUsyLWFVZ3VCZFR6SmxSMWFIYjZhcmc0MFdGT3o0cDk0VDU3Q3AwSl9PTF8tWWZFeXBDeTRkRlhsOTY1V1E?oc=5",
+            "published_at": "2026-12-18T23:18:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlRSU19fd2hfVl9IV0hBOEJBaFdQU1VXVUJCNVdVcUtleTJXSktfYXFUZUw4TUo2bVRsQ1U4MzgxeE5kRERtZVRxZnRIdm1teENwemxLanAxa1RJd2VuTFF5UzJFdUc5c1J6NVJqM0wxcG1vdlI1MFlDOXM0VmQ1WEpjQWFKOE9nckdjX1o5Q2JEOEdzSW52S1NoN1E?oc=5",
+            "published_at": "2026-12-18T19:53:33.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjbUhvYnV1bWFCWmZ5dHQxb2xBRWFiOFJfcHdRUHZUQ1FPZ0c2NVFmWXZtRF9YY1lNY09ldGpfSG12OUpReHFLRWRRT25pVEpaNXZJcXpTcDBEWGNLbWNzdFFHbEh0T0Y5VmR6dw?oc=5",
+            "published_at": "2026-12-18T16:20:38.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Aircalin, İlk Airbus A350-900 Uçağını Filosuna Kattı",
+        "summary": "Aircalin havayolu şirketi, filosundaki ilk geniş gövde Airbus A350-900 uçağının teslimatını resmen aldı. Teslimat, şirketin uzun menzil operasyon kapasitesini artırmayı hedefliyor.",
+        "why_it_matters": "Okyanus aşırı rotalarda operasyonel verimlilik ve filo modernizasyonu açısından kritik bir adım.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "A350",
+          "Aircalin",
+          "delivery"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "A350-900",
+          "Aircalin"
+        ],
+        "id": "a77dae9f8a",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSVZ2WU94VVhKdXRySW14aWxXc0g1ZUxVaUNOVjNsV2N1eW9yNUtQWEYtbTBlQnRYSEpJLVFkTS1MamsybHVkaHBvT1VzYm5RVlZGR3puSS05UktvT2pKbHdfbnJMdVZlSlpPcFVtUXZBeWNJcnhZUkpGdWMzdWxUMHF2QWZhSTlnRmd4a2NrMnMzWExmSDhMZmZ6Rk9Rb0hrWDlHVWJ0a0lySnZOdTNhWg?oc=5",
+            "published_at": "2026-12-19T02:22:23.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0sxOGxqSjRSME9ueG9VVl9uRWNSWU1IU1hkWkZlRmVoMUs0aGR2VHp6YmhocXNZOGtXUVlpYm9MaGd6Sk9sZTFCTUp0eng2ejBKeVA1WGEyNnNQckE4bHBSTk9kejhTaHJ0TV9ZbkxLT0NZUllYSWw5dGxhMEJ1a2MxdTZnclRwd0xlai1qcjlUUTA4Z19Oc1FmbllXMm8xOG1FeWU0X09OaURGUkRv?oc=5",
+            "published_at": "2026-12-18T15:06:24.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY'nin Crystal Business Class Süitleri 2027 Yılında Filoya Geliyor",
+        "summary": "Türk Hava Yolları, yolcu konforunu artırmak amacıyla geliştirdiği yeni Crystal Business Class süitlerini 2027 yılında hizmete alacağını açıkladı. Uçak içinde özel oda konsepti sunan bu koltuklar geniş gövde uçaklarda kullanılacak.",
+        "why_it_matters": "Premium yolcu segmentindeki rekabet gücünü artıracak önemli bir kabin içi ürün güncellemesidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "BusinessClass",
+          "Crystal",
+          "passenger_experience"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları"
+        ],
+        "id": "158d0c8b82",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObnBGb2RDaF9PcVdpX1hhWFF3ZGFBUUROZFlNbkpYZ3ZsVnFqR3ppenNBREFrcUJoNGFFaEc5bmZSbDk2T3NGTXBuMFJCUWNuUkxJWVVEQUdyVW1jU3lmU3ZUSEVLd3U3SVBEMFR0TVFxYnlBeTAwNDlSS2Q5TmtJb0lzNld1UXE3TExZ?oc=5",
+            "published_at": "2026-12-19T01:00:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWZxU3NGeEdkV0pjY0dkNmJPWlNoMDA1alozZmJrYWRPbzRlb0RPTkoyNmtSQmowR2VkRXZPc0RSUkd2LWZiZk9EUUJRaGdoNXc0TWNnMEE1elNQOHZIaVlqbS00RWozajZMbjRYN3pQNm5QMVVqU0s2MTFTZVZiS3VER1p1VlpKTGJHNU1aVU4?oc=5",
+            "published_at": "2026-12-18T07:54:46.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWhXZXRMbWxiR0VqZXVsajY3R2V4NUplQWxYVkdlSWFaeGJycFVxM1hUeVdGZ25uU2k5bHRrd1Ztc0lFUGRUNm96ZjJEZmY1YzZtekpXVndJRTdHSTJTUW95c0Fock9XZWk2ZWloOHA0bHNqSW5lR1pUWGZRa3EybnB5eWlEbFZIdDNzUDZCanRja2l4ZXV1T0tRbkljb3AxNWZRQg?oc=5",
+            "published_at": "2026-12-18T06:57:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Paris-Miami Seferini Yapan Air France Boeing 777 Yangın Şüphesiyle İzlanda'ya Acil İndi",
+        "summary": "Paris'ten Miami'ye gitmekte olan Air France uçağı, olası bir yangın ikazı ve uyarısı almasının ardından rotasını değiştirerek Keflavik Havalimanı'na (KEF) acil iniş gerçekleştirdi. Geniş gövde uçak pist başında acil durum ekipleri tarafından karşılandı.",
+        "why_it_matters": "Olası yangın senaryolarında divert ve acil durum iniş prosedürlerinin etkin uygulanmasını gösteren kritik bir vakadır.",
+        "importance": 5,
+        "confidence": "confirmed",
+        "tags": [
+          "AirFrance",
+          "Boeing777",
+          "emergency",
+          "divert",
+          "fire_warning"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-12-19T05:03:32Z",
+        "location": "Keflavik International Airport (BIKF), Iceland",
+        "aircraft_type": "Boeing 777-300ER",
+        "registration": null,
+        "operator": "Air France",
+        "flight_number": null,
+        "flight_phase": "cruise",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": 0,
+        "technical_findings": [
+          "potential fire alert"
+        ],
+        "operational_findings": [
+          "divert to Keflavik International Airport (KEF)",
+          "met by emergency services"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "e5f5670fbc",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/air-france-777-miami-declares-emergency-fire-diverts-iceland/",
+            "published_at": "2026-12-19T05:03:32.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [],
+    "ai_developments": [
+      {
+        "headline": "OpenAI, Çift Yönlü Canlı Video Sohbet Özelliğine Sahip GPT-Live-1.2'yi Duyurdu",
+        "summary": "OpenAI, kullanıcıların telefon kameraları aracılığıyla çevrelerini anlık olarak modelle paylaşmalarına olanak tanıyan tam çift yönlü video desteğine sahip GPT-Live-1.2 modelini duyurdu. Geliştirilen Intelligent UI mimarisi ile ChatGPT deneyimi zenginleştirildi.",
+        "why_it_matters": "Multimodal yapay zeka ajanlarının gerçek zamanlı görsel veri işleme kapasitesinde yeni bir eşik sunuyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "GPT",
+          "multimodal",
+          "video_chat"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "OpenAI",
+          "ChatGPT",
+          "GPT-Live-1.2"
+        ],
+        "developer_impact": "Uygulamalara entegre edilen gerçek zamanlı video akışı ve düşük gecikmeli multimodal etkileşimler için yeni API yetenekleri sunar.",
+        "id": "53064d48f4",
+        "sources": [
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+            "published_at": "2026-12-18T20:10:59.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5",
+            "published_at": "2026-12-18T17:09:14.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+            "published_at": "2026-12-18T16:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic, Yapay Zeka Araştırmalarında Güvenlik Önlemlerini ve Denetimi Genişletiyor",
+        "summary": "Anthropic, hızla gelişen yapay zeka modellerinin güvenli bir şekilde ilerlemesi için araştırma süreçlerindeki güvenlik önlemlerini ve insan denetimi mekanizmalarını artırdığını duyurdu. Wall Street pazar talepleriyle regülasyonlar arasında denge aranıyor.",
+        "why_it_matters": "Güvenlik araştırmacılarının yapay zeka gelişim hızını dengelemek adına benimsediği etik ve teknik sınırlar açısından önem taşır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Anthropic",
+          "safety",
+          "policy",
+          "AI_research"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "Anthropic"
+        ],
+        "developer_impact": "Geliştiricilerin model kullanımında uyması gereken güvenlik protokolleri ve denetim standartlarında sıkılaşmaya işaret eder.",
+        "id": "d45c01cc00",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+            "published_at": "2026-12-18T20:48:26.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+            "published_at": "2026-12-19T01:45:19.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 159,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 19880
+  }
+}
