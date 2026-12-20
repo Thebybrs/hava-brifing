@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T05:05:31.855Z",
-  "latest": "2026-12-19",
+  "updated_at": "2026-12-20T08:04:01.789Z",
+  "latest": "2026-12-20",
   "briefings": [
+    {
+      "date": "2026-12-20",
+      "path": "2026-12-20.json",
+      "headline": "FAA'in dondurucu sis nedeniyle Airbus A220 kalkışlarını yasaklama kararı ve Qantas pilotlarının grev kararı sektörü sarstı.",
+      "counts": {
+        "commercial_aviation": 2,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 1,
+        "ai_developments": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-20T08:04:01.785Z"
+    },
     {
       "date": "2026-12-19",
       "path": "2026-12-19.json",

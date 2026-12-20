@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:04:01.785Z",
+  "window": {
+    "from": "2026-12-19T08:03:43.115Z",
+    "to": "2026-12-20T08:03:43.115Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "FAA'in dondurucu sis nedeniyle Airbus A220 kalkışlarını yasaklama kararı ve Qantas pilotlarının grev kararı sektörü sarstı.",
+  "tldr": [
+    "FAA bulguları doğrultusunda dondurucu sis koşullarında Airbus A220 kalkışları yasaklandı; Qantas uçuş iptalleri ve grevlerle karşı karşıya.",
+    "Delta Air Lines'a ait bir Airbus A330, her iki motorda da bleed air arızası yaşanması üzerine Dallas'a acil divert etti.",
+    "FAA'in ATC operasyonlarına entegre ettiği SMART adlı yapay zekâ aracı hava trafik kontrolörleri arasında karışıklık yarattı.",
+    "Ryanair CEO'su, ilk Boeing 737 MAX 10 teslimatının Ocak ayında gerçekleşmesini beklediklerini açıkladı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Ryanair CEO'su Ocak Ayında İlk Boeing 737 MAX 10 Teslimatını Bekliyor",
+        "summary": "Ryanair, uzun süredir beklenen ilk Boeing 737 MAX 10 teslimatını önümüzdeki yılın Ocak ayında almayı öngörüyor. Havayolu şirketi yeni nesil dar gövde uçağı operasyonel filosuna katmak için hazırlıklarını sürdürüyor.",
+        "why_it_matters": "Filo planlaması ve 737 MAX 10 sertifikasyon takvimi açısından kritik bir kilometre taşı.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "Ryanair",
+          "737 MAX 10",
+          "fleet"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Boeing",
+          "Ryanair",
+          "Boeing 737 MAX 10"
+        ],
+        "id": "ee5daf8820",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXJJWXZGNHZBLUF5aEhfNG9GbHZ4MlRTdUdIenhvUE9ub09hYmd5cTNYTFRMbnJaaHdIM3NtcEFfZGNtUTdicTdMcGlDMGY0NTRSdG9LT2MzbmpRaVBDakZKWWZFY1BDNVE4YW9NTzJqMTh1YWM2R2J1clFreWs5T1hZQ3JoSExWRERxOTNTVQ?oc=5",
+            "published_at": "2026-12-19T20:43:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY ve Türk Devletleri Teşkilatından Havacılıkta Stratejik İş Birliği",
+        "summary": "Türk Hava Yolları ve Türk Devletleri Teşkilatı (TDT) arasında havacılık alanında stratejik iş birliği adımı atıldı. Taraflar ortak operasyonel gelişim ve bölgesel bağlantısallığı artırmayı hedefliyor.",
+        "why_it_matters": "Bölgesel havayolu operasyonları ve stratejik ortaklıklar açısından önem taşıyor.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "TDT",
+          "stratejik iş birliği"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları"
+        ],
+        "id": "b4179794f9",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2UwNUVjMWRiMU5MWHo1Nm9HV1NpSjJ4Y25zNTNabHJZM2ZxZVptNExWMjZPM1M5RU1CYlVoSDgxVk9DYlkwdk5YOVRhelAzZGdqYW9PdTVyYzJwUEVUdTBNc3pwNmRDVjVjNGx5NVo1NmJfNW5ab3pGWXRtZHNQZ0xEVHpZQ1lGSkFSTWdFYjJmYnRrWlVwcmZ3QTNvV2FqTUFKUktBbjhuYXFhM2V3?oc=5",
+            "published_at": "2026-12-20T05:21:55.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Delta Air Lines Airbus A330 Bleed Air Arızası Nedeniyle Dallas'a Divert Etti",
+        "summary": "New York seferini icra eden bir Delta Air Lines Airbus A330, her iki motorda birden eş zamanlı bleed air arızalarının (bleed air faults) meydana gelmesi üzerine Dallas'a yöneldi ve güvenli bir iniş gerçekleştirdi. Uçuş ekibi sistem arızasını prosedürlere uygun şekilde yönetti.",
+        "why_it_matters": "Çift motorlu geniş gövde uçaklarda kritik pnömatik sistem arızalarının operasyonel etkilerini göstermesi açısından önemlidir.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "Airbus A330",
+          "Delta",
+          "bleed air",
+          "divert"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-20T03:29:00Z",
+        "location": "Dallas, ABD",
+        "aircraft_type": "Airbus A330",
+        "registration": null,
+        "operator": "Delta Air Lines",
+        "flight_number": null,
+        "flight_phase": "cruise",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "Bleed air faults hit both engines"
+        ],
+        "operational_findings": [
+          "Diverted to Dallas"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "816627d295",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVp3dVFOc2lROUZfY1FXa0VVb0ZzaUFPc2hRZTZ1N2FoMDJLNVBlTjFmTjNITy1QbkxkUWNmQWYzSmlxU0JZNDdhSlJsZ3lzUHVvTnVZYy1TR0pabDZ4ZGs2ZVZ5TmVFbDVkQ0kxRU5GSkVyams0TmhHVUJsUmlJWF9TZy1SSXdZcnJ2bV94YktWdUxK?oc=5",
+            "published_at": "2026-12-20T03:29:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA'in Dondurucu Sis Kararı Ardından Qantas Airbus A220 Seferlerini İptal Ediyor",
+        "summary": "FAA'in dondurucu sis koşullarında Airbus A220 kalkışlarını yasaklayan bulgularının ardından Qantas, Airbus A220 uçuşlarında iptallere başladı. Ayrıca sendika görüşmelerinin sonuçsuz kalmasıyla Qantas Airbus A220 pilotları grev kararı aldı.",
+        "why_it_matters": "Hava koşullarına bağlı operasyonel kısıtlamalar ve pilot grevlerinin rotalar üzerindeki etkisini gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus A220",
+          "FAA",
+          "Qantas",
+          "grev"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Dondurucu sis gibi çevresel faktörlerin tip özelindeki operasyonel kısıtlamaları (AD/bulletin) uçuş öncesi briefinglerde mutlaka kontrol edilmelidir.",
+        "id": "265edbbd62",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORnZ0RUhJTXpVUXhPdlliWlpwOVoxa2NjcFdqX3FpcXBubTV5ZThUaWJDT2t1X3d2S2lza284c0FSa1dfYWJxSTlQTjVxNGNLLWFjUG5XUzdlRGFOM2lhY2hCRnd6blVNcThnRjExdHM3Sngyd0I0aEViR0VPSkQ0RUtFWWROekFoZ1hpWTJyWjFFbkpB?oc=5",
+            "published_at": "2026-12-20T07:21:55.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTl9LX0IzUGFmNHVmSzRVU0JGVWxhQmJ1MVFlY0RzalpMNkFmQm1CNWotUmxuelA4UlBEY2pFbWJIUVVVSHl0alY4b2stZmY4QWY0X1hxZVk1X193LW9PNWNyTmpPb2RBdFhvc2RNb1YwTlA5eDRDaWpQdUoyN25jenVJbTgyMVBT?oc=5",
+            "published_at": "2026-12-20T05:00:17.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WVmd4NlJSSkI1RUtwSXl2VkNmU1JUcWJzd19WOEdJcmhzemU3Nkh6aEJ1OXNPVEpEbFdtM0VnSkswQW5IeUhFT2ROTDB0NU53VUZIbUVCSk5iVlYwM1piLUFaS3NSdGF3cElfMXZHTmN1OE9xMUpVRQ?oc=5",
+            "published_at": "2026-12-20T03:36:09.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZTVpNlB2cVdKMTA4OF9tR211UldPYUZSeFdLLWtma1VkaDBSeUczemkwU240ekRYWF9vNmxnTVd0b1liZnozSWx1V0xiVERCOFRTSVBKckppREFaNXJhTDdwNjh4OC1rZnNZSVo1Tk91NUhidVN2SVFnVExrTHlCUUp3azZTN1l2bUJ5SFg2N3ZfQUd6WS01ZTVYeVJBU0dRY1k3andxVUQxRVF0dHR0YUNNY0NsUXZ3SmVmUTRFeDNKUFJhNXBTbzM0TjFkRkpPWFBTYQ?oc=5",
+            "published_at": "2026-12-19T23:47:59.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "FAA Whistleblower: SMART Yapay Zekâ Sistemi ATC'lerde Karışıklık Yarattı",
+        "summary": "Bir FAA hava trafik kontrolörü, SMART adı verilen yapay zekâ aracının acemi ve hızlı entegrasyonunun kontrolörler arasında kafa karışıklığına ve hayal kırıklığına yol açtığını bildirdi.",
+        "why_it_matters": "Kritik havacılık altyapılarında yapay zekâ entegrasyonunun insan faktörleri (human factors) üzerindeki risklerini ortaya koyar.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "FAA",
+          "ATC",
+          "SMART",
+          "human factors"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "FAA",
+          "SMART"
+        ],
+        "developer_impact": "Havacılık gibi yüksek riskli güvenlik alanlarında AI araçlarının UI/UX tasarımı ve insan-makine etkileşimi kritik önem taşımaktadır.",
+        "id": "a55d3e30f2",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+            "published_at": "2026-12-19T20:43:28.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 13,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 162,
+    "rss_items_used": 63,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 18672
+  }
+}
