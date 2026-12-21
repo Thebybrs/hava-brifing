@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:04:01.789Z",
-  "latest": "2026-12-20",
+  "updated_at": "2026-12-21T05:34:35.428Z",
+  "latest": "2026-12-21",
   "briefings": [
+    {
+      "date": "2026-12-21",
+      "path": "2026-12-21.json",
+      "headline": "Kanada TSB, Airbus A220 uçaklarında çift motor durmasına yol açan bir yazılım hatası tespit edildiğini açıkladı.",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 2,
+        "piloting_and_ops": 0,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-21T05:34:35.424Z"
+    },
     {
       "date": "2026-12-20",
       "path": "2026-12-20.json",
