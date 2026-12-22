@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:41:12.298Z",
+  "window": {
+    "from": "2026-12-21T06:40:46.716Z",
+    "to": "2026-12-22T06:40:46.716Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "Boeing 777X Testleri GE9X Motor Sorununa Rağmen Sürüyor, PAL A321 Kabin Basıncı Kaybetti",
+  "tldr": [
+    "Boeing, GE9X motor midseal sorununun çözümünü beklerken 777-9 test uçuşlarına devam ediyor.",
+    "PAL uçağı Filipinler Denizi üzerinde kabin basıncı kaybı yaşadı.",
+    "Delta Air Lines Boeing 737 uçağı Reno'da de-icing aracı çarpması sonucu hasar aldı.",
+    "Anthropic ve OpenAI yapay zeka ajanları ve güvenlik modellerinde yeni güncellemeler duyurdu."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Boeing 777-9 Uçuş Testleri GE9X Motor Sorununa Rağmen Devam Ediyor",
+        "summary": "Boeing, 777-9 sertifikasyon testlerinde %90 eşiğini aşarken, GE9X motor midseal (orta sızdırmazlık) revizyonu için motor üreticisinden gelecek düzeltmeleri bekliyor. Şirket, motor sorununa rağmen test uçuşlarını sürdürmekte kararlı.",
+        "why_it_matters": "777X programının zamanlaması ve sertifikasyon süreci geniş gövdeli uçak pazarı için kritik önem taşır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "777X",
+          "GE9X",
+          "sertifikasyon"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "GE9X",
+          "Boeing 777-9"
+        ],
+        "id": "1ba49a3827",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZ0tUMkdWeXozSVFKXzZaVHdQbS0wamo2MjV3bEx2SHZJNkhUN202bjd2WXVqV1BJYUQwa3JtY3NhSF9fd3JtYUljVkZpU0FWY1Y2MS16NHlHUWtEX1VHTFMwUUxDcUpZMWlUQkc5dEEwR0VOYU9zMw?oc=5",
+            "published_at": "2026-12-22T04:35:06.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONVVmMi1xTHU5MFNsM2dnMVFSTmtxNkR0T2plZlBINHBTR1A0VTRXbkVBN0NTYktvSUV6amxfWVBoUEZvbk0xMm5VRmVSdTlveU9reDlPam0ySGFVbXZUcWlIQTJLYmxoQU5fYm9EQ1ZDWk9lWEgydFB1SHV5SVVxc0FKUGtIS1VQdkFpWUxwVjNYbmVGdHk4Y1FKaWNqQUlyaWJyZHBfMTN6Y1NPdmlXV1V6bkZuWC1Hd3dYcmEtOXlvVEZTYkE?oc=5",
+            "published_at": "2026-12-21T23:25:08.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTS1lMkZBbmd1U3JXcmhBOUZlU2V2bGFzd0FrcjRfN3ZiWHRxRlJwRnNmcVZ0bXplTHZWQ19MX3ZuMjlIcVBTQU82dHlRUTZFdUNlQjFlYkcyc0UycWNVbENYU0VMVUdpSzhWUUw5d01CLXdoSTNxMFhqR2hFOGpnXzBFV195cUNLNzd3Q2lXSEHSAZYBQVVfeXFMTUZaa1FaVHk5My1ZdDRxX2ZFNnQ3SnhCbm82dTZHRURhb21iMXNqSGIxUGM0bWJPTlA0RlpGMHUzR09uRUVOd3Y0VHhJVnVFMVBrN2h2U25fSDZEZWU1Zm1LcmxGamc3VDIyazBkMXlNUTI1eTJNcHJsNTExUkhkVFotSjIzYjBqMmdnV1RMR2tyVV91M29R?oc=5",
+            "published_at": "2026-12-21T21:55:17.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGt1eTFQNk5sSmFxOFhiZm5QYTJ5M19ZTmkwa1M1N1FzeEFtUzFubE5oNnRVdm4xZGlEa3UxUmtOZGlHZFpYWUlxRFpJQXRrSnpVc2QtRWx6WUhONDlpbGxDS0NvY004dzlRek85NF9tTVVwLTdYbWRXbnRZN3pTMzJNQ0h2eVY5ZjE0d1hXU3FmTnNybXJFNDZfQU04aGg0OHR3N2U3QlBQRTdyMUE?oc=5",
+            "published_at": "2026-12-21T17:00:45.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY, İstanbul–Erivan Hattındaki Sefer Sayısını Artırıyor",
+        "summary": "Türk Hava Yolları (THY), İstanbul ile Erivan arasındaki uçuş frekansını artırma kararı aldı. Şirket, bölgedeki operasyonlarını genişletmeye devam ediyor.",
+        "why_it_matters": "THY'nin bölgesel rota planlaması ve pazar stratejisi açısından takip edilmesi gereken bir frekans artışıdır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "rota",
+          "Erivan"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "Türk Hava Yolları",
+          "İstanbul",
+          "Erivan"
+        ],
+        "id": "3efea8050a",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1NNZVlzWk9qbl9VN01LaEdpRGpQTHZkWm83RXJTbWMtX1hfMFp6NnBoYzFqOHZ4bU5KZXRXcGFIM1FOUC1OcFJsdVFZaHlNVTF2X1Y2bUV6OG9WRmNVbTJzb3htb1hwTFpZT2ljR0dvdl96bER0S0JDSGFDMzQzWmZzUkNfMGpMeEUwUA?oc=5",
+            "published_at": "2026-12-22T06:34:32.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Etihad Cargo, Airbus A330-200P2F Kargo Uçağını Filosuna Ekledi",
+        "summary": "Etihad Cargo, kargo operasyonlarını güçlendirmek amacıyla filosuna bir Airbus A330-200P2F (Passenger-to-Freighter) dönüştürülmüş kargo uçağı eklediğini duyurdu.",
+        "why_it_matters": "Geniş gövdeli kargo dönüşüm pazarındaki filolaşma eğilimlerini göstermesi açısından önemlidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Etihad Cargo",
+          "Airbus",
+          "A330",
+          "kargo"
+        ],
+        "subcategory": "cargo_mro",
+        "entities": [
+          "Etihad Cargo",
+          "Airbus A330-200P2F"
+        ],
+        "id": "e4e2820b69",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVBWa3NLc3Z0ZEpzODM5dXk2UkV0azh4TVd4WlFYT1NxcWI5bm5xcVV3cDFHRTEzTDJ5SklRWHQ0bUw0c0xIay1MOGU5eFNYcXM4My14MEZnRFFPWTcyTTVFWDRNQUhseGZQU1FWNjh6dnZjNm1fdzlINjU0VkxRQ3d3bEpxTmpPQ3JQRFFlRE1CdXB6azZOc3poaEI2eXBUNUFyV2tkYnVZZkE4?oc=5",
+            "published_at": "2026-12-21T17:14:23.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2F3OWlPU0JWczdXTnZNd2lWTHBwUDhkV3NkU2w5ZmRGYmxqSEpxRldNQVJ2ODBseG9heDdYbFZ6aFgxbU1hQ1BRbTh3TDg3TXI0NFpwc3VLT1R2by1KTVRQQmJtR2pCR0VFdkRyd2ZJWFF1bWZ3bFN2NzhJd3NEdjlqcDROYWtfT2g0?oc=5",
+            "published_at": "2026-12-21T13:47:58.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "United Airlines, Boeing 757 Uçaklarının Yerini Airbus A321neo'lara Bırakıyor",
+        "summary": "United Airlines, ABD kıtalararası rotalarında uzun süredir hizmet veren Boeing 757 filosunu emekliye ayırmaya başlayarak yerlerini Airbus A321neo uçaklarıyla değiştirmeye başladı.",
+        "why_it_matters": "Dar gövdeli uzun menzil operasyonlarında filo modernizasyonu ve hat geçişleri açısından pilotlar için stratejik bir değişimi temsil eder.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "United Airlines",
+          "Boeing 757",
+          "Airbus A321neo",
+          "filo"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "United Airlines",
+          "Boeing 757",
+          "Airbus A321neo"
+        ],
+        "id": "87c753a3fd",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaHVPS1hjNFo2ZmtzSUFqNEtILTgyU0l4M2llLVJpLXBhZHlHYmZxRTcxUjhKVHVNQjBHMUJKWWdaX3ZWNE1HOG9iekd4Mm5wQTFuYXM2Z3ZzVnRGd25yUWNiQUZLNUg0WXE4MnVUdGtwajdIOWdJRDczVTZpcnVCZlJLN1JBYlVxQ0hteWY5QVJ4MnpPVUtwb3U4bF9scEJXeXo1MWJMQUdxTFZBRzFNMFpRNGNxUQ?oc=5",
+            "published_at": "2026-12-21T14:44:41.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "PAL A321 Uçağı Filipinler Denizi Üzerinde Kabin Basıncı Kaybetti",
+        "summary": "Philippine Airlines şirketine ait bir Airbus A321, 21 Aralık 2026 tarihinde Filipinler Denizi üzerinde seyir halindeyken loss of cabin pressure (kabin basıncı kaybı) olayı yaşadı. Olay sonrasında uçuş güvenli şekilde yönetildi.",
+        "why_it_matters": "Kabin basıncı kaybı acil durum prosedürlerinin (emergency descent ve oxygen mask deployment) uygulanmasını gerektiren kritik bir emniyet olayıdır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "PAL",
+          "Airbus A321",
+          "kabin basıncı",
+          "incident"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-21T00:00:00Z",
+        "location": "Filipinler Denizi",
+        "aircraft_type": "Airbus A321",
+        "registration": null,
+        "operator": "Philippine Airlines",
+        "flight_number": null,
+        "flight_phase": "cruise",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "loss of cabin pressure"
+        ],
+        "operational_findings": [
+          "Filipinler Denizi üzerinde seyir aşamasında gerçekleşti"
+        ],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "fc1b837257",
+        "sources": [
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44N0UzaUt0SEtnbFFJWHpFQmM5eFBCTDltcE5JQVZwQXo3dTN1U09oVjJGN1VoZG5ZRUNISVgzdzRRQWdnMGtSWHJRY0ZIX0lVWnV5Y2tUcHA?oc=5",
+            "published_at": "2026-12-21T20:02:33.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Delta Air Lines Boeing 737 Uçağına Reno'da De-Icing Aracı Çarptı",
+        "summary": "Delta Air Lines'a ait bir Boeing 737 uçağı, Reno Havalimanı'nda buz çözme işlemi sırasında bir de-icing aracının çarpması sonucu winglet bölgesinden hasar aldı.",
+        "why_it_matters": "Kış operasyonlarında yer hizmetleri güvenliği ve uçak yer üstü hasarlarının (ground damage) önlenmesi açısından operasyonel farkındalığı artırır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Delta Air Lines",
+          "Boeing 737",
+          "de-icing",
+          "ground_event"
+        ],
+        "occurrence_class": "ground_event",
+        "occurred_at_utc": "2026-12-22T04:21:00Z",
+        "location": "Reno, ABD",
+        "aircraft_type": "Boeing 737",
+        "registration": null,
+        "operator": "Delta Air Lines",
+        "flight_number": null,
+        "flight_phase": "standing",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "winglet hasarı"
+        ],
+        "operational_findings": [
+          "de-icing aracı çarpması"
+        ],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "9df363abdd",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzlVRkd2UHRtandGSXV5OFEwcjdxTnE0X0lZbEVhLWRpdVpoeUp3Tm9wQXNzZUxIWExlNm1Hb0p6QzZvZDgxLXJmeVJSTGZ5VE1obng1c2dtZ1RqbW5rajFPUURVNG1kNlM0bUpJVmxfZldkSXFHUFk0NGVDX3IxRmNiSi1vSFAwUWxGekJ2Wlc?oc=5",
+            "published_at": "2026-12-22T04:21:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "SimViz Labs, Airbus A220 FMS Eğitim Cihazını Tanıttı",
+        "summary": "SimViz Labs, pilot eğitimi ve aviyonik aşinalığı artırmak amacıyla yeni bir Airbus A220 Flight Management System (FMS) trainer sistemini piyasaya sürdü.",
+        "why_it_matters": "FMS kullanım yetkinliği, modern fly-by-wire uçaklarda kokpit iş yükünün yönetimi ve pilot eğitimi açısından hayati önem taşır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus A220",
+          "FMS",
+          "eğitim",
+          "aviyonik"
+        ],
+        "subcategory": "training_crm",
+        "regulators": [
+          "None"
+        ],
+        "operational_takeaway": "FMS pilotaj otomasyon yönetiminin derinlemesine çalışılması, FMC hatalarının uçuş esnasında erken tespiti için simülatör tabanlı eğitimlerin önemini gösterir.",
+        "id": "4fa610f173",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzc3YnZrdzdoNFpXalNGbkNWa28zZlNiRzB2ckkwc2RUTTBXb3EwcHFwUmg3RHZXWm9ua3NDVDA3Z1BXUWYxUEllVl9VRDQ2cmZNdDF2bTFIZUZCMUZFUHN2a2YzUlpnT1BFdWRtSVFmSXVJUzdiWVhlZVB4aDJ3ZzFycmt2YnNyUVFHUw?oc=5",
+            "published_at": "2026-12-22T03:29:55.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "OpenAI ve Anthropic Güvenlik Modelleri ve Ajan Sistemleri Duyurdu",
+        "summary": "OpenAI, siber güvenlik odaklı GPT-6.2 Cyber modellerini ve özerk ajan deneylerini duyururken; Anthropic, gelişmiş 3D becerilere sahip yeni Sonnet ve Opus modellerini piyasaya sürdü.",
+        "why_it_matters": "Yapay zeka modellerinin havacılık ve yazılım geliştirme altyapılarındaki entegrasyonu ile güvenlik sınırları sürekli evrilmektedir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "Anthropic",
+          "GPT-6.2",
+          "AI agents"
+        ],
+        "subcategory": "foundation_model",
+        "entities": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "developer_impact": "Yeni siber güvenlik modelleri ve ajan sistemleri, geliştiricilere daha sıkı güvenlik denetimleri ve gelişmiş otomasyon yetenekleri sunuyor.",
+        "id": "a28fe1afed",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+            "published_at": "2026-12-21T21:35:40.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
+            "published_at": "2026-12-21T20:37:25.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+            "published_at": "2026-12-21T19:30:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+            "published_at": "2026-12-21T16:42:11.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 151,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 25584
+  }
+}
