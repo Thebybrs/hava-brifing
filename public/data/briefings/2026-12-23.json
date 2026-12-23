@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:57:23.639Z",
+  "window": {
+    "from": "2026-12-22T05:56:28.953Z",
+    "to": "2026-12-23T05:56:28.953Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "Airbus ve Boeing Yıl Sonu Teslimat ve Sertifikasyon Hedeflerine Odaklandı",
+  "tldr": [
+    "Airbus, 2026 hedefi olan uçak teslimat sayısını yakalamak için son günlerde yoğun bir teslimat temposuna girdi.",
+    "Boeing, GE9X motor sorunlarına rağmen 777X sertifikasyon sürecinde ilerleme kaydedildiğini bildirdi.",
+    "American Airlines'a ait bir Airbus A320, navigasyon sistemi arızası nedeniyle acil durum ilan etti.",
+    "Delta Air Lines'a ait bir Boeing 737, Reno Havalimanı'nda de-icing aracıyla temas yaşadı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Airbus 2026 Teslimat Hedefi İçin Son Dönemeçte",
+        "summary": "Airbus, 2026 yılı teslimat hedef tutturma çabaları kapsamında yıl sonuna kadar yaklaşık 90 uçak teslimatı gerçekleştirmek için yoğun bir çalışma yürütüyor. Üretici, küresel pazardaki talebi karşılamak için operasyonlarını hızlandırmış durumda.",
+        "why_it_matters": "Üretim oranları ve tedarik zinciri istikrarı, havayolu filo planlamaları için doğrudan etkilidir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "deliveries",
+          "fleet"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "75920b4c4f",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5USG9ycnJranYweUI3UzhjZ3hlWnNJaTc4Q0RRU1lzcWg2V0FWckI5RWN4ZWg2VTFPQ1dR?oc=5",
+            "published_at": "2026-12-23T03:23:18.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sUkQ4RTFFUkpvUzhYWkc4ZS1zeXJGcTU0bHlCWjFXLXNiUWFKdWhGa1RXanBhUWpGQjZYenhld1VsVXRZaW51MWVMQnZmSlVuYlppR1lndVdmTm1PVGctTkd4anAtS2xwRk5jazRRMUw3aDZnbHc?oc=5",
+            "published_at": "2026-12-22T15:22:43.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWDF0NERSc195bVo2Mm9OSHVaN1Y0WnJDbU5nbTE4QjVJd1pidEhfWUR2WXZfUnpjMmY1YzFoUERZcWFvZHdOTUpOX0JoTjhrWXJFQVlkUVRSRjZKUDluNWpqejJFWkVsVnNOTlA0Q294S1BxcVNsUlo3MEVVT0lzNktKMFdmYUpIeGQyZno5NkJsb1JfY0YzMWlMMm12VkhHeVB5SUVFOEpsVURtRFNHTQ?oc=5",
+            "published_at": "2026-12-22T14:17:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Boeing, 777X Sertifikasyon Sürecinde Motor Sorunlarına Rağmen İlerliyor",
+        "summary": "Boeing, GE9X motor problemleriyle karşı karşıya olduğu 777X programında sertifikasyon süreçlerinde ilerlemeler kaydedildiğini duyurdu. Şirket, programın kritik eşikleri aşması için mühendislik çalışmalarını sürdürüyor.",
+        "why_it_matters": "Geniş gövde pazarındaki uzun vadeli rekabet ve filo yenileme stratejileri açısından kritik önemdedir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "777X",
+          "certification"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "777X"
+        ],
+        "id": "0936e8bbba",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVC0zbzl1a2NaYnVZOV8xZDJrelVPWlZYUTNqbXZlZjJFVlo0bHg2RG5MbnJPOGFzWlJMZWlObkYwQnk0TUFwZWg1YkgtVjhJam9kRnhreDZLcUNvaldQVkNxamF5WG5SUnBtd2g2THFUcDRIRk1ZUXNERkpiNG1JQjJFcXg5WGVtZ19HU3ozOWx0bHBDTkFaU1l4UUZhTG91R21VWkNuR2Z0Zw?oc=5",
+            "published_at": "2026-12-22T20:57:53.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHMHZUdXBlOHdmZ2hFUHpnUEQ5V08yOG40TW0yVHlaQm5VeVgxdi1kaE00T3lxNzNRcndFUmgzRnYyN1V3QnQ3UmFpdEUyVXZ3SHZoZExnUElyZ01lWEdVTmN0cFZGV0pGYURiN0dzYWNQRDhmZWFhZFpMazZPdw?oc=5",
+            "published_at": "2026-12-22T19:30:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeF9HLV9lXzJjbzF3aG1sa0RHenByQWhGSWY5dTJhbTVrRjFWUVhJUmJ6X1A2dzhNbE12OVhWR2pObVNfUVdFUVlINmpGMUtXNWVZN2JodHNNZkZFeVByc2U2NWFzaU4tNWVEdXN4NWU4TU5aOXR4dks5S29haDc2M0xRa1laNnZrMVZXT3FmUzlCRVh1TnBLUDVKVmRnc1Jyb25iMjFwdFU5cVBsSHJwem1DOTMyd3RmSm1FbXdwd0hKeUZ2OWJFZUJZdmxQZXJveTVrclZxMWw?oc=5",
+            "published_at": "2026-12-22T18:23:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Türk Hava Yolları 2027 Hedefleri ve Yeni Rotalar Açıkladı",
+        "summary": "Türk Hava Yolları, gerçekleştirilen Yönetim Zirvesi'nde 2027 yılı stratejilerini ve yeni uçuş noktalarını paylaştı. Şirketin uçuş ağına Peru'nun Lima şehrini eklemeyi planladığı ve toplam uçuş noktasının artacağı belirtildi.",
+        "why_it_matters": "THY'nin küresel transfer merkezi stratejisi ve uzun menzil operasyon genişlemesi açısından takip edilmelidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "network",
+          "expansion"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Turkish Airlines",
+          "Lima"
+        ],
+        "id": "8db9b0ae8d",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhxZU52MThnaUh3cFY4YWRGdENtR3Z1ZzNQbWI1WFNodk1DZ0dzczFobm9mVnk4SHZKLXlOODVjQ0V6bUVJZ25MQ3NkTGZSZXFiNmowTDFOWWpTYlgza0h2ZGR2QkI3dG96aWZ6WGVzR0VBRGtJTHdUck52NjUwbVFQMkx1MFd1azhLLQ?oc=5",
+            "published_at": "2026-12-22T13:30:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiNE1xQlN0aHl2SVVXMnoyWk1oTWotdGVhaEo1NF9MRnlHTVNJSWZNdGJGNmt1bkhnckdPRUR5d3FPUkg5d0NEM01qSExrc0JRY2RZZ3VnOTUwRUpHMTVSZlF3MTQxbDYzYllXOGc0Tnc?oc=5",
+            "published_at": "2026-12-22T13:29:21.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdEtxRF81UFFFUmdLbmR0WXpVdlNGR1BqLU9VQ1RaelM2N1c5YUFhUWRvRllERVRlaHhKLTBpMjl5TzBXT1hUTEJKeURnWE5hZHJBVGtUVXpfT2ZGb3JMQjY1RzdzcFU?oc=5",
+            "published_at": "2026-12-22T13:11:05.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Etihad Cargo, Airbus A330P2F Kargo Uçağını Filosuna Dahil Etti",
+        "summary": "Etihad Cargo, orta menzilli kargo operasyonlarını güçlendirmek amacıyla dönüştürülmüş ilk Airbus A330P2F kargo uçağını teslim aldı. Bu hamle ile havayolu, A330 kargo uçaklarını yaklaşık dokuz yıl sonra yeniden operasyona kazandırmış oldu.",
+        "why_it_matters": "Kargo ve MRO sektöründeki filo dönüşüm projelerinin etkinliğini göstermesi açısından önemlidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Etihad",
+          "Airbus",
+          "cargo"
+        ],
+        "subcategory": "cargo_mro",
+        "entities": [
+          "Etihad Cargo",
+          "Airbus A330"
+        ],
+        "id": "463af7aed1",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQampQaHBOQmp3emJKUkpVdWRDRU5Sc2swRWtubTZjWUg1S1dIVUhGWTNLRXl1OFNrU0U1Z2EtUERFTlkyRDBQUFZ0LUFLLVpZTEJRSXhla0p2SHUtUno5OGI3ODd6RTMzajl5czNfRi11bGxGcmN6TlJKUGJTdWlTRzFnN1RkZjNaSHJWdmNRdzRiS19ON21jTUpuSGx4MGF6QjBQdU9UWHpBNFJ3RWFXbFRrd3BiTi1vVEJfcUd3djlRVWNKRThZWHVYcmxVejFoVGJ6b05NOUE?oc=5",
+            "published_at": "2026-12-22T12:13:26.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUdDNzVCZFhpa1RZXzl4dnRyWUJrb2I1SzFtdFFjckIwZEJ5MC1UOU5vN2hfNVQxWGt0M1NsdHBrYnhCRjZOT3JxRnJSb2V3UVE0OUhtMTlTM09aZkFoUDhlVlZtNkdGTTRWQVRUeUN4QzlOZGpJSmVzNDlvVHVoTUJhaW0zQTAzR0J0RmdlT0xDZnlyTlRudF9tcVplRWZ0UFE?oc=5",
+            "published_at": "2026-12-22T10:05:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "FAA, San Diego Havalimanı İçin Uçuş Kısıtlaması Planlıyor",
+        "summary": "FAA, Summer 2027 dönemi öncesinde San Diego International Airport (SAN) operasyonlarında havayollarının planlanan seferlerinde kısıtlamaya gitmeye hazırlanıyor. Kurum, mevcut tarifelerin kapasite sınırlarını aşarak sıkışıklığı artırdığını belirtti.",
+        "why_it_matters": "ABD iç hat kapasite planlamaları ve slot yönetimi operasyonları üzerinde doğrudan etkileri vardır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "airports",
+          "capacity"
+        ],
+        "subcategory": "airports_atc",
+        "entities": [
+          "FAA",
+          "San Diego International Airport"
+        ],
+        "id": "15652c5283",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/faa-flight-cuts-san-diego-airport-summer-2027/",
+            "published_at": "2026-12-22T23:09:29.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "American Airlines A320 Uçağı Navigasyon Arızası Nedeniyle Acil Durum İlan Etti",
+        "summary": "American Airlines'a ait bir Airbus A320, Dallas/Fort Worth International Airport (DFW) yaklaşmasında pilotların çoklu navigasyon sistemi kaybı bildirmesi ve rotadan sapmaları üzerine acil durum ilan etti. Uçak, navigasyon sistemlerinin etkilenmesiyle yaklaşmada zorluk yaşadı.",
+        "why_it_matters": "Çoklu navigasyon sistemi arızalarının uçuş güvenliğine etkisini ve acil durum CRM/SOP yönetimini gösterir.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "emergency",
+          "navigation",
+          "A320"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-21T00:00:00Z",
+        "location": "Dallas/Fort Worth, KDFW, United States",
+        "aircraft_type": "Airbus A320",
+        "registration": null,
+        "operator": "American Airlines",
+        "flight_number": null,
+        "flight_phase": "approach",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "multiple navigation systems failure"
+        ],
+        "operational_findings": [
+          "left pilots off course during approach"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "3a2a21d4cf",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/american-airlines-a320-emergency-navigation-failure-pilots-off-course-airport/",
+            "published_at": "2026-12-22T20:19:57.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Delta Boeing 737 Uçağına Reno Havalimanı'nda De-Icing Aracı Temas Etti",
+        "summary": "Reno-Tahoe International Airport'ta park veya yer operasyonu sırasında Delta Air Lines'a ait bir Boeing 737 uçağının kanat ucuna bir de-icing aracı çarptı. Olay sonucunda uçakta hasar meydana geldi.",
+        "why_it_matters": "Kış operasyonlarında yer hizmetleri ve de-icing süreçlerindeki emniyet risklerini vurgular.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "ground_incident",
+          "de-icing",
+          "Boeing 737"
+        ],
+        "occurrence_class": "ground_event",
+        "occurred_at_utc": "2026-12-23T05:04:23Z",
+        "location": "Reno-Tahoe International Airport, United States",
+        "aircraft_type": "Boeing 737",
+        "registration": null,
+        "operator": "Delta Air Lines",
+        "flight_number": null,
+        "flight_phase": "standing",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "de-icing truck wing strike during ground operations"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "905ba82166",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdm1mU1kzUm9FT1prYTJ2MGprZG9ZaURWWS1iM3dVWUo0Y3Z6N210dmtnWnJQcEhvb25hQlRaVWszeVc5bHdmZ2hibjZ6Q0pGaW1qSGtfRlhkb0FkeHh1V3VSN0l2U0lNSldZcmk0azFZR19WUk5UMkE5S2tWTlVhMDZKOFNHc2Q0UWJoS2Jfek1xbl9aQXNyR1lhaURSZ2FfRHZ1Tm5kRQ?oc=5",
+            "published_at": "2026-12-23T05:04:23.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "Alaska ve Hawaiian Pilotları Ortak Sözleşmeyi Reddetti",
+        "summary": "Alaska Airlines ve Hawaiian Airlines bünyesindeki pilotlar, sunulan ortak toplu iş sözleşmesini onaylamayarak reddetti. Bu gelişme, birleşme sonrası entegrasyon süreçlerinde pilot sendikaları ile yürütülen müzakerelerde yeni bir aşamaya işaret ediyor.",
+        "why_it_matters": "Havayolu birleşmelerinde insan faktörleri ve pilot çalışma koşullarının operasyonel sürekliliğe etkisini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "pilots",
+          "contract",
+          "integration"
+        ],
+        "subcategory": "human_factors",
+        "regulators": [
+          "None"
+        ],
+        "operational_takeaway": "Havayolu birleşme süreçlerinde kokpit ekibi entegrasyonu ve sözleşme uyumunun operasyonel risk yönetimi açısından hassasiyetle ele alınması gerekir.",
+        "id": "fe97035ae7",
+        "sources": [
+          {
+            "name": "FlightGlobal",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGFxT1pFbGtMdjE5Q3FXeHpTMEVkOVBJOXNXeVlnZjYzbzFCdFFrUVpkSE1Jd1M0ZTJWVGMxNlhGZlU1YWhLMC1DVFA3M09PVzRub2NZZVRHdEZpNlBaaDVCY2VFZjNNQ3BLeWhfSms2ajZjbFVTTTV6a2ZpS0IzVG1Pa21PMXFLTGNJYWZMSHg4R2NQU3RBRlRjYw?oc=5",
+            "published_at": "2026-12-22T20:46:11.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "OpenAI, Finansal Hizmetler İçin GPT-6.3 Astra Destekli ChatGPT Sürümünü Duyurdu",
+        "summary": "OpenAI, finansal hizmetler sektörüne yönelik olarak GPT-6.3 Astra entegrasyonu içeren yeni ChatGPT sürümünü tanıttı. Güncelleme, finansal veri işleme ve analitik yeteneklerini artırıyor.",
+        "why_it_matters": "Gelişmiş model güncellemelerinin sektörel dikey entegrasyonlar için sunduğu kapasiteyi gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "GPT-6.3",
+          "finance"
+        ],
+        "subcategory": "product_launch",
+        "entities": [
+          "OpenAI",
+          "ChatGPT"
+        ],
+        "developer_impact": "Finansal analitik projelerinde gelişmiş model bağlamı ve API entegrasyon olanakları genişlemektedir.",
+        "id": "ca22ae61b2",
+        "sources": [
+          {
+            "name": "OpenAI News",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
+            "published_at": "2026-12-22T19:03:18.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Cognition, AI Kodlama Ajanı Devin'i iPhone ve iPad'e Getirdi",
+        "summary": "Cognition, yapay zeka kodlama ajanı Devin'i iOS cihazları için kullanıma sundu. Geliştiriciler artık mobil cihazlar üzerinden kodlama görevlerini yönetebilecek, pull request inceleyebilecek ve kod birleştirebilecek.",
+        "why_it_matters": "Yapay zeka ajanlarının iş akışlarında mobil entegrasyon ve geliştirici verimliliği açısından yeni bir adım.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "AI agents",
+          "Devin",
+          "dev_tools"
+        ],
+        "subcategory": "dev_tools",
+        "entities": [
+          "Cognition",
+          "Devin"
+        ],
+        "developer_impact": "Mobil cihazlar üzerinden asenkron kodlama görev delegasyonu ve PR inceleme imkanı sağlar.",
+        "id": "b6ff639ef7",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+            "published_at": "2026-12-22T16:41:50.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 144,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 54688
+  }
+}

@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T06:41:12.303Z",
-  "latest": "2026-12-22",
+  "updated_at": "2026-12-23T05:57:23.645Z",
+  "latest": "2026-12-23",
   "briefings": [
+    {
+      "date": "2026-12-23",
+      "path": "2026-12-23.json",
+      "headline": "Airbus ve Boeing Yıl Sonu Teslimat ve Sertifikasyon Hedeflerine Odaklandı",
+      "counts": {
+        "commercial_aviation": 5,
+        "accidents_and_incidents": 2,
+        "piloting_and_ops": 1,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-23T05:57:23.639Z"
+    },
     {
       "date": "2026-12-22",
       "path": "2026-12-22.json",
