@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T05:57:23.645Z",
-  "latest": "2026-12-23",
+  "updated_at": "2026-12-24T06:00:58.215Z",
+  "latest": "2026-12-24",
   "briefings": [
+    {
+      "date": "2026-12-24",
+      "path": "2026-12-24.json",
+      "headline": "Boeing, EVA Air'den 6.8 Milyar Dolarlık 787-9 Siparişi Aldı; THY 2027 Hedeflerini Açıkladı",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 2,
+        "piloting_and_ops": 1,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-24T06:00:58.211Z"
+    },
     {
       "date": "2026-12-23",
       "path": "2026-12-23.json",

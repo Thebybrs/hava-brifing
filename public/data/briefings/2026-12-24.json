@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:00:58.211Z",
+  "window": {
+    "from": "2026-12-23T05:59:12.914Z",
+    "to": "2026-12-24T05:59:12.914Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "Boeing, EVA Air'den 6.8 Milyar Dolarlık 787-9 Siparişi Aldı; THY 2027 Hedeflerini Açıkladı",
+  "tldr": [
+    "EVA Air, 16 adet Boeing 787-9 Dreamliner için 6.8 milyar dolarlık siparişi onayladı.",
+    "THY Yönetim Zirvesi'nde 2027 yılı için değer odaklı büyüme vizyonu ve 'frene basma' dönemi mesajı verildi.",
+    "United Airlines B787-9 uçağı Londra'da çoklu sistem arızası yaşadı.",
+    "Swiss International Air Lines A330-300 uçağında pilot inaktif kalması olayı yaşandı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "EVA Air, 16 Adet Boeing 787-9 Dreamliner Siparişi Verdi",
+        "summary": "Tayvan merkezli EVA Air, uzun vadeli filo yenileme programı kapsamında 16 adet Boeing 787-9 Dreamliner uçağının alımını onayladı. Anlaşmanın toplam değerinin 6.76 milyar dolara kadar çıkabileceği belirtildi.",
+        "why_it_matters": "Geniş gövde pazarındaki teslimat trendleri ve havayolu filo stratejileri açısından önem taşıyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "EVA Air",
+          "widebody",
+          "aircraft_order"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Boeing",
+          "EVA Air",
+          "Boeing 787-9"
+        ],
+        "id": "f3c2cb7a0f",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHpqeDVsR3RIdkJjdVVnQXFQSkZNM1JLMEtHbDdLWktmMU84bTZpTTVrVVVZUUt2YS1DbXdaTnRmX1MxRlhnS19hRnR3QUlSTk91OTFJbi1rSGhzalRZQ3RmWkpGdVpPVGRGRDVQMmhIS2p0VkswWUNlYzJIeFpxUUVKU0xjZG8wMkFtaXoySVJ2bV9wa0ZV?oc=5",
+            "published_at": "2026-12-24T05:01:27.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR200SDFvcjVuZU9ENFFWd0ljYjB3cVRsNVpraVJTTlFTbzR6TnMtd0o2QV9VOTNTRTVlbjFDUUwwcEpDbkY1Z1dGU3hqZW13VzJsSy1udGc4MFhJblpheF96Y2xyX3JaNC03RWVxVmpQTWxkbXFTYWRXNUNVUTY1aWNocGVxZVpPTGJueNIBkgFBVV95cUxPNl8zZUY5TGNUTXBoTERLaFRYZFpydUpWOVZFa2h6SDFXUmpTYks3UHVUSnB5eS05Y3BZR3JJZHNRSGNOS1FOS3ltX3BIS0FqdHZSRldFY21tblIwVEE2NDJGdmw2a3FQM3FRVW5kdWVaOW1vcDRLdjZHRjRmNlZ0VkMwRWZVSkxmUHlOZlNKUmxuUQ?oc=5",
+            "published_at": "2026-12-23T19:51:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/boeing-lands-6-billion-eva-air-order-16-additional-787-9-dreamliners/",
+            "published_at": "2026-12-23T18:33:49.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY Yönetim Zirvesi'nde 2027 Vizyonu ve Büyüme Hedefleri",
+        "summary": "Türk Hava Yolları Yönetim Zirvesi'nde 2027 havacılık hedefleri ve değer odaklı büyüme vizyonu açıklandı. Yönetim kanadından yapılan değerlendirmelerde operasyonel disiplin ve maliyet yönetimine vurgu yapıldı.",
+        "why_it_matters": "Bayrak taşıyıcı havayolunun gelecek dönem stratejik rotasını ve kapasite planlamasını doğrudan etkiliyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "strategy",
+          "2027_targets"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları"
+        ],
+        "id": "5629daeaf2",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVBxY01wb2pJOC1kMXdmUDdJMm4xY2w3NG5MaHZINGcwOVBTOWtYc1NkSm1MZGtjRW5GYkxKZ3MxTmM2WXVWM2xFMWtpN0tSM3RGbW9GaWZqZnEwTXF2WFF0cWxZYmUxamk1a2JURmFULVhvdC1BOExzVjE0VmxSWDY0UC1WV3RvOXFDRHZFdGlReUlLUjlyRg?oc=5",
+            "published_at": "2026-12-24T04:30:24.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzJaSXJJVmdLeUVvV21HNVo3cEU3eFNUb1RuMS1BX0I4QTVNMDNaS1h1OUNxWERSMFNjVG5zOTVSMzFnOTN0T2pTeU0yS3pIUGxCR1dGR1pGQ1ZvWVNzdk1NeVg4LVE5TFkybXlWUUlGMnlLVENUNkpBcHlQNGVSN2RLUXJ6VzEtTGtuRDFCQVg?oc=5",
+            "published_at": "2026-12-23T10:09:52.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmh3SDYweEsyblZqXzhKMWhNV2l1bkxhemIyNDJFTUIyQUo0UXIxTU9mNGZIRFlONzAtV1VqekpqQVdyRDd5VTY4TGM0dU1MWTI4ejRyaEVmVWZOZXVhSEszajJPWDdiYmlWeW9Zc0VmQTRwQVdHdnl2d0VQOW4xVl9ZTlh5R3NOY3ByMGdNWHV2dXlzNnBpcXkzV1ZEeUVjQlpiVTZNbTA3N2tTR0w5WjBR?oc=5",
+            "published_at": "2026-12-23T07:05:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Vietjet Air, İlk Airbus A330neo Uçağını Teslim Aldı",
+        "summary": "Vietjet Air, filosunu genişletme hamlesi kapsamında ilk Airbus A330neo uçağını teslim aldı. Havayolu toplamda 40 adetlik geniş gövde teslimat programının ilk aşamasını gerçekleştirdi.",
+        "why_it_matters": "Asya-Pasifik bölgesindeki geniş gövde kapasite artışı ve operasyonel verimlilik trendlerini gösteriyor.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Vietjet Air",
+          "A330neo",
+          "fleet_delivery"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Airbus",
+          "Vietjet Air",
+          "Airbus A330neo"
+        ],
+        "id": "e175635377",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTjJDY1pZaGRZTWFsWTY5M2x6ZTVWeGpDZE85TkxENmpiLUVIcmczX251QlRZTWFUeXhIdGtuakFLTnBrRk5DVFBHcE5yMFFBb0haYkRtWFFjUm9GMjNBY0IzTEtvUVFNbE1ILXF1QWdZWGNhQVlUR25SYXBscE9Lb0ZIbjFlZXc?oc=5",
+            "published_at": "2026-12-24T01:31:31.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2FmemFpSEdiQUYyVlUtRjVkdlp6T0dyLXV3ZmhaSkQxUWlFczZweW8wenNOZW1UR1F4Ml9Iakhoa2hBU3NLVmlIMVk5em9nR20tZnVXWVM3TVViOGVoM1pQbDZDRnZiTHd5Rk5pR2NjeU5ta1dJMXhtRnB6Qmxka19jTTBVLVV0d3BlZVpOejZBaDhDTFRreURiNA?oc=5",
+            "published_at": "2026-12-23T12:32:29.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Swiss A330 Yakınında Pilot Inaktif Kalması Olayı Yaşandı",
+        "summary": "Baku yakınlarında sefer yapan bir Swiss International Air Lines Airbus A330-300 uçağında pilotun inaktif kalması (pilot incapacitated) durumu raporlandı. Olay güvenli şekilde yönetildi.",
+        "why_it_matters": "İki pilotlu operasyonlarda incapacitated crew prosedürlerinin ve CRM/TEM uygulamalarının kritik önemini gösteriyor.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "Swiss",
+          "A330",
+          "incapacitation",
+          "safety"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-12-23T19:28:30Z",
+        "location": "Baku yakınları, Azerbaycan",
+        "aircraft_type": "Airbus A330-300",
+        "registration": null,
+        "operator": "Swiss International Air Lines",
+        "flight_number": null,
+        "flight_phase": "cruise",
+        "occupants": null,
+        "fatalities": 0,
+        "injuries": 0,
+        "technical_findings": [],
+        "operational_findings": [
+          "Pilot incapacitation during cruise"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "af39fa3766",
+        "sources": [
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LRFA2NEgtenVfRGVtTzFJWU8yZmw2SmlkREstWXMwZ2dDNWNfcWhqb3QzZ005UWhVcmFQci1rXzdBeHBDd2VKRVF3S0tjZFAtY3BCZzZ4OEQ?oc=5",
+            "published_at": "2026-12-23T19:28:30.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "United B787-9 Uçağında Londra Seferinde Çoklu Sistem Arızası",
+        "summary": "Londra'da bulunan bir United Airlines Boeing 787-9 uçağında çoklu sistem arızası (multiple system failures) meydana geldiği rapor edildi. Uçuş operasyonları ve sistem yedekliliği açısından inceleniyor.",
+        "why_it_matters": "Modern widebody uçakların karmaşık aviyonik ve elektrik mimarilerindeki arıza senaryoları hakkında veri sunuyor.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "United Airlines",
+          "B789",
+          "system_failure",
+          "London"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-23T20:14:46Z",
+        "location": "London, Birleşik Krallık",
+        "aircraft_type": "Boeing 787-9",
+        "registration": null,
+        "operator": "United Airlines",
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": 0,
+        "injuries": 0,
+        "technical_findings": [
+          "Multiple system failures"
+        ],
+        "operational_findings": [],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "baeb702348",
+        "sources": [
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TeGlyaUpVd2wzQkpuT2hwbDJaVFFEQUJzTVcwZXdZb0ZZek9nMGE0Y2ZXeWV4eC1udUJDSEVwUy1PZEg5NV9DSlN6amdQVU1oN195UXdWNG0?oc=5",
+            "published_at": "2026-12-23T20:14:46.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA, Boeing 737 MAX Load-Reduction Device Yazılımı İçin Onaya Yaklaşıyor",
+        "summary": "Federal Aviation Administration (FAA), Boeing 737 MAX uçakları için geliştirilen yük azaltma cihazı (Load-Reduction Device) yazılım onay sürecinde son aşamaya geldi.",
+        "why_it_matters": "737 MAX serisi uçakların yapısal yük yönetimi ve uçuş kontrol sistemleri güncellemeleri açısından önem taşıyor.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "FAA",
+          "Boeing",
+          "737_MAX",
+          "software"
+        ],
+        "subcategory": "regulation",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Uçuş ekiplerinin sistem güncellemeleri ve yapısal limit değişiklikleri konusunda bültenleri takip etmesi gereklidir.",
+        "id": "3e12175533",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYmE4MktZXy1NaU1LTTBraWo4TmVMTl81Nnl6b200YWVOeTFDdndiVHBGSmNJOC1JTmNCR0J4cHdUdy1EUGVyVTNtSEMxUDlCcUcxV3NFS3cyRXdqdmR4WVRXUFJ6N1NscG9KU2dfNDRjYTFJbnZFcHdPOVBtOENMV2pUTlo5cnA3Zm5aWXJYczRHalRuQ3o0MDhURGVQdjhjTXVFeWhGRUo4bUlheEN5VHBCYkNsUmFlbXF2QVRyVXk?oc=5",
+            "published_at": "2026-12-23T17:51:40.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "Sam Altman'dan Yapay Zeka Güvenliği İçin Yeni Federal Ajans Önerisi",
+        "summary": "OpenAI CEO'su Sam Altman, yapay zeka modellerinin insanlardan bazı alanlarda daha akıllı hale geldiğini belirterek AI güvenliğinin federal hükümetin dikkatini gerektirdiğini ve yeni bir federal ajans kurulmasını önerdi.",
+        "why_it_matters": "Yapay zeka regülasyonları, ulusal güvenlik politikaları ve yapay zeka güvenlik denetimleri açısından kritik bir dönüm noktası oluşturabilir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "Sam Altman",
+          "policy_safety",
+          "regulation"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "OpenAI",
+          "Sam Altman"
+        ],
+        "developer_impact": "Geliştiriciler ve araştırma laboratuvarları için gelecekteki uyumluluk ve denetim mekanizmalarını etkileyebilir.",
+        "id": "92c6e922be",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+            "published_at": "2026-12-23T22:19:38.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Cloudflare: Aralık Ayında Yapay Zeka Tabanlı Siber Saldırılarda %3,000 Artış",
+        "summary": "Cloudflare raporuna göre, yapay zeka destekli hacking araçlarının yaygınlaşmasıyla birlikte siber saldırı müdahale çağrılarında Aralık ayında %3,000 oranında artış görüldü.",
+        "why_it_matters": "Havacılık ve kritik altyapı sistemlerinin siber güvenliği ile otomasyon sistemlerinin korunması açısından büyük risk oluşturuyor.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Cloudflare",
+          "cybersecurity",
+          "AI_hacking",
+          "infrastructure"
+        ],
+        "subcategory": "infrastructure_chips",
+        "entities": [
+          "Cloudflare"
+        ],
+        "developer_impact": "Yazılım ve sistem mimarlarının AI tabanlı tehdit vektörlerine karşı güvenlik duvarlarını ve yama süreçlerini acilen güçlendirmesi gerekiyor.",
+        "id": "ef2f0c9393",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+            "published_at": "2026-12-23T16:43:29.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 12,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 145,
+    "rss_items_used": 65,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 105298
+  }
+}
