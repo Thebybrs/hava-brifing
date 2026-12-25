@@ -138,13 +138,14 @@ function llmBriefing(count: number): LlmBriefing {
       accidents_and_incidents: [],
       piloting_and_ops: [],
       ai_developments: [],
+      tupras_energy: [],
     },
   };
 }
 
 describe('upgrade.ts — eksik rapor kararları', () => {
-  it('Google News kesintisi (7 kaynak yok) eksiktir, tek kaynak kaybı değildir', () => {
-    expect(GNEWS_IDS).toHaveLength(7);
+  it('Google News kesintisi (tüm Google kaynakları yok) eksiktir, tek kaynak kaybı değildir', () => {
+    expect(GNEWS_IDS).toHaveLength(11);
     expect(isIncompleteBriefing(existingBriefing({ failed: GNEWS_IDS }))).toBe(true);
     expect(isIncompleteBriefing(existingBriefing({ failed: ['hn_ai'] }))).toBe(false);
     expect(

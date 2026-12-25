@@ -1,7 +1,7 @@
 // shared/gemini-response-schema.ts
 import { Type, type Schema } from '@google/genai';
 import {
-  AI_SUBCATEGORIES, COMMERCIAL_SUBCATEGORIES, CONFIDENCE_LEVELS, FLIGHT_PHASES,
+  AI_SUBCATEGORIES, COMMERCIAL_SUBCATEGORIES, CONFIDENCE_LEVELS, ENERGY_SUBCATEGORIES, FLIGHT_PHASES,
   INVESTIGATION_STATUSES, OCCURRENCE_CLASSES, PILOTING_SUBCATEGORIES, REGULATORS,
 } from './briefing.types';
 
@@ -86,6 +86,14 @@ const aiItem = obj(
   [...baseOrder, 'subcategory', 'entities', 'developer_impact'],
 );
 
+const energyItem = obj(
+  { ...baseProps,
+    subcategory: enumOf(ENERGY_SUBCATEGORIES, 'Alt kategori'),
+    entities: arr(str('Şirket/kurum/rafineri/ürün'), 'İlgili varlıklar'),
+    planning_impact: str('1-2 cümle: uzun vadeli rafineri planlamasına etki (arz-talep, marj, kapasite, yatırım)') },
+  [...baseOrder, 'subcategory', 'entities', 'planning_impact'],
+);
+
 // ---------- kök şema ----------
 export const briefingResponseSchema: Schema = obj(
   {
@@ -97,8 +105,9 @@ export const briefingResponseSchema: Schema = obj(
         accidents_and_incidents: arr(accidentItem, 'Son 24 saatteki kaza/kırım/ciddi arızalar'),
         piloting_and_ops: arr(pilotingItem, 'Pilotaj, SOP, eğitim, CRM, regülasyon'),
         ai_developments: arr(aiItem, 'Yapay zeka gelişmeleri'),
+        tupras_energy: arr(energyItem, 'Tüpraş, rafinaj ve enerji haberleri'),
       },
-      ['commercial_aviation', 'accidents_and_incidents', 'piloting_and_ops', 'ai_developments'],
+      ['commercial_aviation', 'accidents_and_incidents', 'piloting_and_ops', 'ai_developments', 'tupras_energy'],
     ),
   },
   ['headline', 'tldr', 'categories'],

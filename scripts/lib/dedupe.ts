@@ -139,6 +139,7 @@ export function filterAlreadyReported(
     ...prev.categories.accidents_and_incidents,
     ...prev.categories.piloting_and_ops,
     ...prev.categories.ai_developments,
+    ...(prev.categories.tupras_energy ?? []),
   ];
 
   for (const pItem of allPrevItems) {
@@ -180,7 +181,7 @@ function compareByPriorityAndRecency(
 
 /**
  * Priority artan, ardından publishedAt azalan sıralar.
- * Grup başına minimum kota (her grupta ≥ 10 öğe, varsa) uygular.
+ * Grup başına minimum kota (≥ 10 öğe, enerjide ≥ 16, varsa) uygular.
  */
 export function selectWithinBudget(
   items: NormalizedItem[],
@@ -190,15 +191,24 @@ export function selectWithinBudget(
   const sorted = [...items].sort(compareByPriorityAndRecency);
   if (sorted.length <= maxItems) return sorted;
 
-  const groups: FeedGroup[] = ['accidents', 'aviation', 'piloting', 'ai'];
-  const minQuota = Math.min(
-    PIPELINE_LIMITS.MIN_QUOTA_PER_GROUP,
-    Math.floor(maxItems / groups.length),
-  );
+  const groups: FeedGroup[] = [
+    'accidents',
+    'aviation',
+    'piloting',
+    'ai',
+    'energy',
+  ];
+  const evenShare = Math.floor(maxItems / groups.length);
 
   const selected = new Set<NormalizedItem>();
 
   for (const grp of groups) {
+    const minQuota = Math.min(
+      grp === 'energy'
+        ? PIPELINE_LIMITS.MIN_QUOTA_ENERGY
+        : PIPELINE_LIMITS.MIN_QUOTA_PER_GROUP,
+      evenShare,
+    );
     let count = 0;
     for (const item of sorted) {
       if (item.group === grp && !selected.has(item)) {

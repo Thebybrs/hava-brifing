@@ -1,4 +1,4 @@
-// src/pages/TodayPage.tsx — §9.4 ve §11 Faz 6 Bugün sayfası (HeadlinePanel + 4 CategorySection, ilk 3 öğe)
+// src/pages/TodayPage.tsx — §9.4 ve §11 Faz 6 Bugün sayfası (HeadlinePanel + CategorySection listesi, ilk 3 öğe)
 
 import { DailyKnowledgeCard } from '@/components/academy/DailyKnowledgeCard';
 import { CategorySection } from '@/components/briefing/CategorySection';

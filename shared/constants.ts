@@ -5,4 +5,5 @@ export const DEFAULT_LIMITS = {
   accidents: 10,
   piloting: 8,
   ai: 8,
+  energy: 8,
 } as const;

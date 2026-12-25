@@ -1,4 +1,4 @@
-// src/components/briefing/NewsCard.tsx — §9.3 ve §11 Faz 6 Ticari Havacılık, Pilotaj/SOP ve AI haber kartı
+// src/components/briefing/NewsCard.tsx — §9.3 ve §11 Faz 6 Ticari Havacılık, Pilotaj/SOP, AI ve Tüpraş/enerji haber kartı
 
 import { CheckCircle2, ChevronDown, ChevronUp } from 'lucide-react';
 import { useState } from 'react';
@@ -8,6 +8,7 @@ import type {
   AiItem,
   CategoryKey,
   CommercialItem,
+  EnergyItem,
   PilotingItem,
 } from '@/types/briefing';
 import { ConfidenceChip } from './ConfidenceChip';
@@ -15,7 +16,7 @@ import { ImportanceBadge } from './ImportanceBadge';
 import { SourceList } from './SourceList';
 import { TagList } from './TagList';
 
-export type NewsCardItem = CommercialItem | PilotingItem | AiItem;
+export type NewsCardItem = CommercialItem | PilotingItem | AiItem | EnergyItem;
 
 export interface NewsCardProps {
   item: NewsCardItem;
@@ -47,6 +48,15 @@ const SUBCATEGORY_LABELS: Record<string, string> = {
   infrastructure_chips: 'ALTYAPI & DONANIM',
   policy_safety: 'POLİTİKA & GÜVENLİK',
   product_launch: 'ÜRÜN LANSMANI',
+  // Tüpraş & enerji
+  tupras: 'TÜPRAŞ',
+  crude_supply: 'HAM PETROL & ARZ',
+  refining_margins: 'MARJ & ÜRÜN FİYATI',
+  demand_outlook: 'ARZ-TALEP ÖNGÖRÜSÜ',
+  refining_capacity: 'RAFİNERİ KAPASİTE & YATIRIM',
+  saf_biofuels: 'SAF & BİYOYAKIT',
+  power_hydrogen: 'ELEKTRİK & HİDROJEN',
+  regulation_carbon: 'REGÜLASYON & KARBON',
 };
 
 function isPilotingItem(item: NewsCardItem): item is PilotingItem {
@@ -57,8 +67,16 @@ function isAiItem(item: NewsCardItem): item is AiItem {
   return 'developer_impact' in item;
 }
 
+function isEnergyItem(item: NewsCardItem): item is EnergyItem {
+  return 'planning_impact' in item;
+}
+
 function isCommercialItem(item: NewsCardItem): item is CommercialItem {
-  return 'entities' in item && !('developer_impact' in item);
+  return (
+    'entities' in item &&
+    !('developer_impact' in item) &&
+    !('planning_impact' in item)
+  );
 }
 
 export function NewsCard({ item, category }: NewsCardProps) {
@@ -213,7 +231,18 @@ export function NewsCard({ item, category }: NewsCardProps) {
           </div>
         )}
 
-        {isCommercialItem(item) && item.entities.length > 0 && (
+        {isEnergyItem(item) && (
+          <div className="bg-efb-lime/5 border border-efb-lime/30 rounded p-2.5 space-y-1">
+            <div className="font-mono text-[10px] uppercase tracking-widest text-efb-lime font-semibold">
+              PLANLAMAYA ETKİSİ
+            </div>
+            <p className="text-xs text-efb-text leading-relaxed break-words">
+              {item.planning_impact}
+            </p>
+          </div>
+        )}
+
+        {(isCommercialItem(item) || isEnergyItem(item)) && item.entities.length > 0 && (
           <div className="flex flex-wrap items-center gap-1.5">
             <span className="font-mono text-[10px] uppercase tracking-widest text-efb-muted">
               AKTÖRLER:

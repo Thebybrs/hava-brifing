@@ -57,6 +57,7 @@ function buildEntryFromBriefing(b: Briefing): ManifestEntry {
     ...b.categories.accidents_and_incidents,
     ...b.categories.piloting_and_ops,
     ...b.categories.ai_developments,
+    ...(b.categories.tupras_energy ?? []),
   ];
 
   const maxImportance: Importance = allItems.reduce<Importance>(
@@ -77,6 +78,9 @@ function buildEntryFromBriefing(b: Briefing): ManifestEntry {
       accidents_and_incidents: b.categories.accidents_and_incidents.length,
       piloting_and_ops: b.categories.piloting_and_ops.length,
       ai_developments: b.categories.ai_developments.length,
+      ...(b.categories.tupras_energy && {
+        tupras_energy: b.categories.tupras_energy.length,
+      }),
     },
     has_fatal_accident: hasFatalAccident,
     max_importance: maxImportance,

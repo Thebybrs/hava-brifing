@@ -75,6 +75,18 @@ KESİN JSON ŞEMA KONTRATI (YALNIZCA SAF JSON DÖNDÜR, MARKDOWN KOD BLOĞU EKLE
       "subcategory": "foundation_model" | "dev_tools" | "research" | "open_source" | "infrastructure_chips" | "policy_safety" | "product_launch",
       "entities": ["string (max 6)"],
       "developer_impact": "string"
+    }],
+    "tupras_energy": [{
+      "headline": "string (≤140)",
+      "summary": "string (≤600)",
+      "why_it_matters": "string (≤300)",
+      "importance": 1..5,
+      "confidence": "confirmed" | "preliminary" | "unverified",
+      "tags": ["string (max 5)"],
+      "source_ids": ["R001"],
+      "subcategory": "tupras" | "crude_supply" | "refining_margins" | "demand_outlook" | "refining_capacity" | "saf_biofuels" | "power_hydrogen" | "regulation_carbon",
+      "entities": ["string (max 6)"],
+      "planning_impact": "string"
     }]
   }
 }`;
@@ -128,6 +140,7 @@ export function sanitizeParsedBriefing(raw: unknown): unknown {
       accidents_and_incidents: 10,
       piloting_and_ops: 8,
       ai_developments: 8,
+      tupras_energy: 8,
     };
 
     for (const [key, maxItems] of Object.entries(limits)) {
@@ -207,11 +220,13 @@ export async function runStructuredStage(input: {
     accidents: number;
     piloting: number;
     ai: number;
+    energy: number;
   } = {
     commercial: DEFAULT_LIMITS.commercial,
     accidents: DEFAULT_LIMITS.accidents,
     piloting: DEFAULT_LIMITS.piloting,
     ai: DEFAULT_LIMITS.ai,
+    energy: DEFAULT_LIMITS.energy,
   };
   let repairInstruction = '';
   let preferPlainJsonMode = false;
@@ -230,6 +245,7 @@ export async function runStructuredStage(input: {
       MAX_ACCIDENTS: limits.accidents,
       MAX_PILOTING: limits.piloting,
       MAX_AI: limits.ai,
+      MAX_ENERGY: limits.energy,
       PREVIOUS_HEADLINES: prevHeadlinesText,
       RSS_BLOCK: input.rssBlock,
       GROUNDING_BLOCK: input.groundingBlock,
@@ -289,7 +305,7 @@ export async function runStructuredStage(input: {
       logger.warn(
         'Stage B finishReason=MAX_TOKENS: kategori limitleri ≤ 5 olarak düşürülüp tekrar deneniyor.',
       );
-      limits = { commercial: 5, accidents: 5, piloting: 5, ai: 5 };
+      limits = { commercial: 5, accidents: 5, piloting: 5, ai: 5, energy: 5 };
       repairInstruction =
         'ÖNCEKİ ÇIKTI GEÇERSİZDİ: Çıktı MAX_TOKENS sınırına takıldı. Her kategoride en fazla 5 öğe olacak şekilde öz ve şemaya tam uyan JSON üret.';
       if (attempt < maxRepairRetries) {

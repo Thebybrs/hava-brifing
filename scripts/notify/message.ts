@@ -111,7 +111,7 @@ export function buildPayload(
 
   const title = `Günlük Brifing — ${formatTrtLong(b.date)}`;
   const tldrLines = b.tldr.map((line) => `• ${line}`).join('\n');
-  const countsLine = `Kaza/Olay: ${b.categories.accidents_and_incidents.length} · Ticari: ${b.categories.commercial_aviation.length} · Pilotaj: ${b.categories.piloting_and_ops.length} · AI: ${b.categories.ai_developments.length}`;
+  const countsLine = `Kaza/Olay: ${b.categories.accidents_and_incidents.length} · Ticari: ${b.categories.commercial_aviation.length} · Pilotaj: ${b.categories.piloting_and_ops.length} · AI: ${b.categories.ai_developments.length} · Tüpraş: ${b.categories.tupras_energy?.length ?? 0}`;
 
   const bodyParts = [b.headline, '', tldrLines, '', countsLine];
   if (metarLine?.trim()) {

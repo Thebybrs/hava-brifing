@@ -8,6 +8,7 @@ LİMİTLER (üst sınır, doldurma zorunlu DEĞİL):
 - accidents_and_incidents: en fazla {{MAX_ACCIDENTS}}
 - piloting_and_ops: en fazla {{MAX_PILOTING}}
 - ai_developments: en fazla {{MAX_AI}}
+- tupras_energy: en fazla {{MAX_ENERGY}}
 
 === DAHA ÖNCE RAPORLANANLAR (tekrar yazma, yalnızca yeni gelişme varsa) ===
 {{PREVIOUS_HEADLINES}}
@@ -28,6 +29,7 @@ export interface BriefingUserPromptVars {
   MAX_ACCIDENTS: number | string;
   MAX_PILOTING: number | string;
   MAX_AI: number | string;
+  MAX_ENERGY: number | string;
   PREVIOUS_HEADLINES: string;
   RSS_BLOCK: string;
   GROUNDING_BLOCK: string;
@@ -42,6 +44,7 @@ export function renderUserPrompt(vars: BriefingUserPromptVars): string {
     'MAX_ACCIDENTS',
     'MAX_PILOTING',
     'MAX_AI',
+    'MAX_ENERGY',
     'PREVIOUS_HEADLINES',
     'RSS_BLOCK',
     'GROUNDING_BLOCK',

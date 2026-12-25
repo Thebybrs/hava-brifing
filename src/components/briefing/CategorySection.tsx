@@ -26,6 +26,8 @@ export function CategorySection({
   const meta = CATEGORY_META[category];
   const Icon = meta.icon;
   const rawItems = categories[category];
+  // Kategori bu rapordan sonra eklendi: "haber yok" demek yerine bölümü gösterme
+  if (!rawItems) return null;
   const totalCount = rawItems.length;
 
   return (
@@ -79,9 +81,9 @@ export function CategorySection({
         </div>
       ) : (
         <div className="space-y-3">
-          {[...categories[category]]
+          {[...(categories[category] ?? [])]
             .sort((a, b) => b.importance - a.importance)
-            .slice(0, limit ?? categories[category].length)
+            .slice(0, limit ?? totalCount)
             .map((item) => (
               <NewsCard key={item.id} item={item} category={category} />
             ))}

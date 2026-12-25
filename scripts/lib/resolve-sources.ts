@@ -5,10 +5,12 @@ import type {
   AiItem,
   Briefing,
   CommercialItem,
+  EnergyItem,
   LlmAccidentItem,
   LlmAiItem,
   LlmBriefing,
   LlmCommercialItem,
+  LlmEnergyItem,
   LlmItemBase,
   LlmPilotingItem,
   PilotingItem,
@@ -162,6 +164,9 @@ export function publishBriefing(
   const ai_developments: AiItem[] = publishList<LlmAiItem>(
     llm.categories.ai_developments,
   );
+  const tupras_energy: EnergyItem[] = publishList<LlmEnergyItem>(
+    llm.categories.tupras_energy,
+  );
 
   return {
     categories: {
@@ -169,6 +174,7 @@ export function publishBriefing(
       accidents_and_incidents,
       piloting_and_ops,
       ai_developments,
+      tupras_energy,
     },
     dropped,
   };

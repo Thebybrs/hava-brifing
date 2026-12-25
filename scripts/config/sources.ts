@@ -1,6 +1,6 @@
 // scripts/config/sources.ts — §4.1 ve §5 RSS kaynak tablosu
 
-export type FeedGroup = 'aviation' | 'accidents' | 'piloting' | 'ai';
+export type FeedGroup = 'aviation' | 'accidents' | 'piloting' | 'ai' | 'energy';
 
 export interface FeedSource {
   id: string;                 // "avherald"
@@ -229,5 +229,86 @@ export const FEEDS: FeedSource[] = [
     priority: 3,
     maxItems: 10,
     enabled: false,
+  },
+  {
+    // Stadyum/maç haberleri sorguda, hisse ve hedef fiyat haberleri başlık filtresinde elenir.
+    id: 'tupras_gnews',
+    name: 'Tüpraş (GNews)',
+    url: 'https://news.google.com/rss/search?q=(intitle:T%C3%BCpra%C5%9F+OR+%22Dita%C5%9F%22+OR+%22Entek+Elektrik%22+OR+%22%C4%B0zmir+Rafinerisi%22+OR+%22%C4%B0zmit+Rafinerisi%22+OR+%22Star+Rafineri%22)+-Be%C5%9Fikta%C5%9F+-stadyum+-stadyumu+-stad%C4%B1+-%22T%C3%BCpra%C5%9F+Park%22+-ma%C3%A7+-konser+when:2d&hl=tr&gl=TR&ceid=TR:tr',
+    group: 'energy',
+    priority: 1,
+    maxItems: 10,
+    filter: {
+      excludeTitleRegex:
+        'hisse|hedef fiyat|fiyat tahmin|TUPRS|B[Iİ]ST|borsa|BofA|Bank of America|\\blot\\b',
+    },
+    enabled: true,
+  },
+  {
+    // Google News sonuçları tarihe göre sıralı gelmez; when:1d pencere dışını baştan eler.
+    // energynow.com eski haberleri yeni tarihle yayımladığı için dışarıda bırakılır.
+    id: 'refining_gnews',
+    name: 'Rafinaj Haberleri (GNews)',
+    url: 'https://news.google.com/rss/search?q=(intitle:refinery+OR+intitle:refineries+OR+intitle:refiners+OR+%22refining+margins%22)+-gold+-lithium+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
+    group: 'energy',
+    priority: 2,
+    maxItems: 20,
+    enabled: true,
+  },
+  {
+    id: 'oil_outlook_gnews',
+    name: 'Petrol Arz-Talep (GNews)',
+    url: 'https://news.google.com/rss/search?q=(OPEC+OR+IEA+OR+EIA)+(intitle:%22oil+demand%22+OR+intitle:%22oil+supply%22+OR+intitle:%22oil+market%22+OR+intitle:diesel+OR+intitle:crude)+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
+    group: 'energy',
+    priority: 2,
+    maxItems: 20,
+    enabled: true,
+  },
+  {
+    id: 'saf_gnews',
+    name: 'SAF & Biyoyakıt (GNews)',
+    url: 'https://news.google.com/rss/search?q=(intitle:%22aviation+fuel%22+OR+intitle:SAF+OR+ReFuelEU+OR+intitle:biofuel+OR+intitle:%22renewable+diesel%22)+(fuel+OR+refinery)+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
+    group: 'energy',
+    priority: 2,
+    maxItems: 15,
+    enabled: true,
+  },
+  {
+    // Türkiye enerji gündemi: EPDK düzenlemeleri, akaryakıt, petrol, hidrojen, karbon.
+    id: 'enerji_gunlugu',
+    name: 'Enerji Günlüğü',
+    url: 'https://www.enerjigunlugu.net/rss',
+    group: 'energy',
+    priority: 2,
+    maxItems: 10,
+    filter: {
+      includeRegex:
+        'rafineri|petrol|akaryakıt|motorin|benzin|hidrojen|biyoyakıt|biyodizel|havacılık yakıt|karbon|emisyon|Tüpraş|Entek|EPDK',
+      excludeTitleRegex: 'spot elektrik fiyatı',
+    },
+    enabled: true,
+  },
+  {
+    id: 'oilprice',
+    name: 'OilPrice.com',
+    url: 'https://oilprice.com/rss/main',
+    group: 'energy',
+    priority: 2,
+    maxItems: 8,
+    filter: {
+      includeRegex:
+        '\\b(refin\\w+|crude|diesel|gasoline|jet fuel|OPEC\\+?|IEA|EIA|oil (?:demand|supply|prices?|inventories|output)|petroleum|hydrogen|biofuels?)\\b',
+    },
+    enabled: true,
+  },
+  {
+    // ABD Enerji Enformasyon İdaresi: seyrek ama uzun vadeli arz-talep analizi.
+    id: 'eia_today',
+    name: 'EIA Today in Energy',
+    url: 'https://www.eia.gov/rss/todayinenergy.xml',
+    group: 'energy',
+    priority: 2,
+    maxItems: 5,
+    enabled: true,
   },
 ];

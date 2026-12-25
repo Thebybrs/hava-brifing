@@ -1,4 +1,4 @@
-// src/pages/ArchivePage.tsx — §9.4 ve §11 Faz 6 Arşiv listesi sayfası (tarih, headline, 4 kategori sayaç mini-rozeti, ölümlü uyarısı)
+// src/pages/ArchivePage.tsx — §9.4 ve §11 Faz 6 Arşiv listesi sayfası (tarih, headline, kategori sayaç mini-rozeti, ölümlü uyarısı)
 
 import { Archive, ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -102,11 +102,12 @@ export function ArchivePage() {
                   />
                 </div>
 
-                {/* 4 kategori sayaç mini-rozeti */}
+                {/* kategori sayaç mini-rozeti */}
                 <div className="flex flex-wrap items-center gap-1.5 pt-1">
                   {CATEGORY_KEYS.map((key) => {
                     const meta = CATEGORY_META[key];
-                    const count = entry.counts[key] ?? 0;
+                    const count = entry.counts[key];
+                    if (count === undefined) return null;
                     return (
                       <span
                         key={key}

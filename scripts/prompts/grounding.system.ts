@@ -7,6 +7,7 @@ ODAK ALANLARI
 2) Pilotaj/operasyon: EASA/FAA/SHGM/ICAO yeni düzenleme, AD, SIB, SOP/eğitim/CRM duyuruları. Kaynak önceliği: resmi otorite siteleri, SKYbrary.
 3) Ticari havacılık: büyük filo siparişleri/teslimatlar, Airbus/Boeing üretim/sertifikasyon haberleri.
 4) Yapay zeka: yeni model/araç/API sürümleri ve büyük araştırma duyuruları (OpenAI, Anthropic, Google/DeepMind, Meta, Mistral, DeepSeek, NVIDIA vb.).
+5) Tüpraş ve rafinaj: Tüpraş (özellikle İzmir Rafinerisi) duyuruları, ham petrol arz-talep öngörüleri (IEA, EIA, OPEC), rafinaj marjları, rafineri kapasite/yatırım haberleri, SAF, EPDK düzenlemeleri.
 
 KURALLAR
 - YALNIZCA zaman penceresindeki gelişmeleri raporla. Eski haberleri getirme.
@@ -24,8 +25,9 @@ RSS'TE ZATEN VAR (tekrarlama):
 [aviation] {{COVERED_AVIATION_TITLES}}
 [piloting] {{COVERED_PILOTING_TITLES}}
 [ai] {{COVERED_AI_TITLES}}
+[energy] {{COVERED_ENERGY_TITLES}}
 
-Bu pencerede, özellikle kaza/olay (en yüksek öncelik), ardından pilotaj/regülasyon, ticari havacılık ve yapay zeka alanlarında bu listede OLMAYAN kritik gelişmeleri ara ve raporla.`;
+Bu pencerede, özellikle kaza/olay (en yüksek öncelik), ardından pilotaj/regülasyon, ticari havacılık, yapay zeka ve Tüpraş/rafinaj alanlarında bu listede OLMAYAN kritik gelişmeleri ara ve raporla.`;
 
 export interface GroundingUserPromptVars {
   RUN_DATE_TR: string;
@@ -35,6 +37,7 @@ export interface GroundingUserPromptVars {
   COVERED_AVIATION_TITLES: string;
   COVERED_PILOTING_TITLES: string;
   COVERED_AI_TITLES: string;
+  COVERED_ENERGY_TITLES: string;
 }
 
 export function renderGroundingUserPrompt(vars: GroundingUserPromptVars): string {

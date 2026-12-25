@@ -7,6 +7,7 @@ import type {
   LlmAiItem,
   LlmBriefing,
   LlmCommercialItem,
+  LlmEnergyItem,
   LlmPilotingItem,
   Regulator,
 } from '@shared/briefing.types';
@@ -203,6 +204,32 @@ export function buildRssFallbackBriefing(
       };
     });
 
+  const energyItems: LlmEnergyItem[] = sortByPriorityAndRecency(
+    validItems.filter((it) => it.group === 'energy'),
+  )
+    .slice(0, 6)
+    .map((item) => {
+      const isTupras = /tüpraş|ditaş|entek/i.test(
+        `${item.title} ${item.snippet}`,
+      );
+      return {
+        headline: clip(item.title, 135),
+        summary: clip(item.snippet || item.title, 580),
+        why_it_matters: clip(
+          `${item.feedName} kaynaklı güncel enerji gelişmesi (otomatik RSS derlemesi).`,
+          280,
+        ),
+        importance: 3,
+        confidence: 'preliminary',
+        tags: buildTags(item, []),
+        source_ids: [item.ref],
+        subcategory: isTupras ? 'tupras' : 'demand_outlook',
+        entities: [isTupras ? 'Tüpraş' : clip(item.feedName, 40)],
+        planning_impact:
+          'Otomatik RSS derlemesi: planlamaya etkisi değerlendirilmedi.',
+      };
+    });
+
   const prioritizedOverall = [
     ...accidentItems.slice(0, 1),
     ...commercialItems.slice(0, 2),
@@ -245,6 +272,7 @@ export function buildRssFallbackBriefing(
       accidents_and_incidents: accidentItems,
       piloting_and_ops: pilotingItems,
       ai_developments: aiItems,
+      tupras_energy: energyItems,
     },
   });
 }

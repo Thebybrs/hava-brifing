@@ -9,6 +9,7 @@ import {
   llmAiItemZod,
   llmBriefingZod,
   llmCommercialItemZod,
+  llmEnergyItemZod,
   llmPilotingItemZod,
   manifestZod,
 } from '@shared/briefing.zod';
@@ -32,6 +33,7 @@ describe('Şema paritesi ve fixture doğrulaması (Faz 0)', () => {
       accidents_and_incidents: llmAccidentItemZod,
       piloting_and_ops: llmPilotingItemZod,
       ai_developments: llmAiItemZod,
+      tupras_energy: llmEnergyItemZod,
     } as const;
 
     for (const key of CATEGORY_KEYS) {
@@ -48,12 +50,15 @@ describe('Şema paritesi ve fixture doğrulaması (Faz 0)', () => {
     }
   });
 
-  it('2) 2026-10-22.json fixture dosyası briefingZod şemasından hatasız geçer ve 4 kategoride veri içerir', () => {
+  it('2) 2026-10-22.json fixture dosyası briefingZod şemasından hatasız geçer ve ilk 4 kategoride veri içerir', () => {
     const raw = readFileSync(path.join(briefingsDir, '2026-10-22.json'), 'utf-8');
     const parsedJson: unknown = JSON.parse(raw);
     const briefing = briefingZod.parse(parsedJson);
 
+    // Tüpraş kategorisi eklenmeden önceki raporlar alan olmadan da geçerlidir
+    expect(briefing.categories.tupras_energy).toBeUndefined();
     for (const key of CATEGORY_KEYS) {
+      if (key === 'tupras_energy') continue;
       expect(briefing.categories[key].length).toBeGreaterThanOrEqual(1);
     }
 

@@ -1,7 +1,8 @@
-// src/components/layout/BottomNav.tsx — §9.3 Mobil alt sekmeler (Bugün · Ticari · Kaza · Pilotaj · AI)
+// src/components/layout/BottomNav.tsx — §9.3 Mobil alt sekmeler (Bugün · Ticari · Kaza · Pilotaj · AI · Tüpraş)
 
 import {
   Cpu,
+  Fuel,
   Gauge,
   LayoutDashboard,
   PlaneTakeoff,
@@ -45,6 +46,13 @@ const NAV_ITEMS = [
     activeColor: 'text-efb-magenta border-t-efb-magenta',
     end: false,
   },
+  {
+    to: '/c/tupras_energy',
+    label: 'Tüpraş',
+    icon: Fuel,
+    activeColor: 'text-efb-lime border-t-efb-lime',
+    end: false,
+  },
 ] as const;
 
 export function BottomNav() {
@@ -53,7 +61,7 @@ export function BottomNav() {
       aria-label="Ana gezinme"
       className="fixed bottom-0 inset-x-0 z-30 bg-efb-panel/95 backdrop-blur border-t border-efb-line safe-bottom"
     >
-      <div className="max-w-3xl mx-auto grid grid-cols-5">
+      <div className="max-w-3xl mx-auto grid grid-cols-6">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
           return (

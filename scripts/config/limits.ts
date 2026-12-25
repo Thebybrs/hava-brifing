@@ -6,9 +6,11 @@ export const PIPELINE_LIMITS = {
   /** Zaman penceresi uzunluğu (saat) */
   WINDOW_HOURS: 24,
   /** RSS filtreleme sonrası Gemini promptuna girecek maksimum öğe sayısı */
-  MAX_RSS_ITEMS: 65,
+  MAX_RSS_ITEMS: 80,
   /** selectWithinBudget sırasında her feed grubuna ayrılan minimum kota */
   MIN_QUOTA_PER_GROUP: 10,
+  /** Tek sekmede birçok alt konu taşıdığı için enerji grubunun kotası daha yüksektir */
+  MIN_QUOTA_ENERGY: 16,
   /** Normalize başlık maksimum karakter uzunluğu */
   MAX_TITLE_CHARS: 200,
   /** Normalize özet (snippet) maksimum karakter uzunluğu */
@@ -22,7 +24,7 @@ export const PIPELINE_LIMITS = {
   /** RSS yeniden deneme başlangıç bekleme süresi (ms) */
   FEED_RETRY_BASE_MS: 1_000,
   /**
-   * Google News istekleri: aynı anda 7 istek yerine sırayla ve aralıklı gönderilir;
+   * Google News istekleri: aynı anda değil, sırayla ve aralıklı gönderilir;
    * 429/5xx/ağ hatası alanlar bu beklemelerin (ms) ardından yeniden denenir.
    */
   GNEWS_REQUEST_GAP_MS: 500,
@@ -30,10 +32,10 @@ export const PIPELINE_LIMITS = {
   /** Bu süre (ms) aşıldıktan sonra yeni Google News deneme turu başlatılmaz */
   GNEWS_RETRY_BUDGET_MS: 120_000,
   /**
-   * Alınamayan kaynak oranı bu eşiğe ulaşırsa rapor "eksik" sayılır (18 kaynakta 4+).
+   * Alınamayan kaynak oranı bu eşiğe ulaşırsa rapor "eksik" sayılır (25 kaynakta 4+).
    * Tek başına sık düşen hn_ai gibi kaynaklar raporu eksik saydırmaz.
    */
-  INCOMPLETE_FAILED_RATIO: 0.2,
+  INCOMPLETE_FAILED_RATIO: 0.15,
   /** Kategori başına maksimum öğe sınırları */
   CATEGORY_MAX: DEFAULT_LIMITS,
 } as const;
