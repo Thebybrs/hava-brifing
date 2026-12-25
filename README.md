@@ -21,10 +21,11 @@ Airbus FlySmart / Jeppesen FD Pro **Electronic Flight Bag (EFB)** koyu kokpit es
 
 ## ⚙️ Nasıl Çalışır?
 
-1. **Veri Toplama (RSS):** Her sabah 08:00 TRT'de GitHub Actions uyanır; *The Aviation Herald*, *Aviation Safety Network*, *Simple Flying*, *FlightGlobal*, *EASA*, *TechCrunch AI*, *OpenAI*, *Anthropic* ve *Google AI* kaynaklarından son 24 saatin haberlerini çeker.
+1. **Veri Toplama (RSS):** Her sabah 08:00 TRT'de GitHub Actions uyanır; *The Aviation Herald*, *Aviation Safety Network*, *Simple Flying*, *FlightGlobal*, *EASA*, *FAA (Federal Register)*, *Boldmethod*, *AOPA*, *AVweb*, *Flight Safety Australia*, *TechCrunch AI*, *OpenAI*, *Anthropic* ve *Google AI* kaynaklarından son 24 saatin haberlerini çeker.
 2. **Yapay Zeka Sentezi (Gemini):** Haberler Google Gemini modeline gönderilir; havacılık terminolojisi (`METAR`, `NOTAM`, `SOP`, `CRM`, `TCAS RA`, `AD/SIB`) korunarak Türkçe özetlenir ve şema doğrulamasından (`zod`) geçirilir.
 3. **Sıfır Maliyetli Yayın:** Üretilen rapor `public/data/briefings/YYYY-MM-DD.json` olarak repoya kaydedilir, `index.json` güncellenir ve site otomatik olarak **GitHub Pages** (veya **Vercel**) üzerinde yayınlanır.
 4. **Anlık Bildirim:** Rapor yayınlandığı anda telefonunuzdaki **ntfy** (veya **Telegram**) uygulamasına günün manşeti ve özet maddeleri bildirim olarak düşer.
+5. **Eksik Raporu Yenileme:** Sabah raporu kaynakların en az %20'si alınamadan üretildiyse, aynı günün sonraki zamanlanmış çalışmaları raporu yeniden dener. Mevcut rapor yalnızca daha fazla kaynaktan ve en az aynı sayıda haberle üretilen bir raporla değiştirilir; ikinci bir bildirim gönderilmez.
 
 ---
 
@@ -111,6 +112,12 @@ Sabah 08:00'i beklemeden sistemin çalıştığını hemen görmek için:
 2. Soldaki listeden **Daily Briefing** iş akışını seçin.
 3. Sağ taraftaki **"Run workflow"** açılır butonuna tıklayıp yeşil **"Run workflow"** düğmesine basın.
 4. Yaklaşık 1–2 dakika içinde yeni brifing üretilecek, depoya kaydedilecek, siteniz güncellenecek ve telefonunuza bildirim gelecektir.
+
+### Rapor çıkmazsa ne olur?
+
+- Rapor üretimi veya yayını hata verirse ya da gün 21:00'e kadar raporsuz kapanırsa, aynı `ntfy`/Telegram kanalına **o gün için tek bir uyarı** gelir.
+- Uyarıyı da GitHub'ın zamanlanmış çalışmaları gönderir. GitHub gecikirse "rapor çıkmadı" uyarısı gece veya ertesi sabah gelebilir.
+- GitHub iş akışını tamamen durdurursa uyarı da gelmez.
 
 ---
 

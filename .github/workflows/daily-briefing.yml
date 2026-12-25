@@ -7,7 +7,8 @@ on:
   schedule:
     # GitHub Actions cron kuyruğu 0 dk ile 11 saat arasında değişen gecikmeler yaşayabildiği için
     # tek-dakikalı kademeli tetikleyiciler + GMT+3 (08:00-20:59) zaman kapısı kullanılır.
-    # Pencere dışına düşen tetikler 2 sn'de sessizce kapanır; 08:00 GMT+3 sonrası ilk inen brifingi üretir.
+    # 07:00-07:59 arasında inen tetik 08:00'i bekler; pencerenin geri kalanı dışına düşenler üretim yapmaz.
+    # 08:00 GMT+3 sonrası ilk inen brifingi üretir, sonrakiler mevcut raporu görüp atlar.
     - cron: '17 18 * * *' # +11s gecikmede ~08:17 GMT+3
     - cron: '17 19 * * *' # +10s gecikmede ~08:17 GMT+3
     - cron: '17 20 * * *' # +9s gecikmede ~08:17 GMT+3
@@ -16,6 +17,11 @@ on:
     - cron: '17 2 * * *'  # +3s gecikmede ~08:17 GMT+3
     - cron: '37 4 * * *'  # +30-55 dk gecikmede ~08:07-08:32 GMT+3
     - cron: '7 5 * * *'   # normal günlerde (0-50 dk gecikme) ~08:07-08:57 GMT+3
+    # Gündüz yedekleri: sabah tetikleri gecikir veya hiç gelmezse pencere kapanmadan yakalar.
+    - cron: '37 6 * * *'  # 09:37 GMT+3 (11 saate kadar gecikmeyi tolere eder)
+    - cron: '37 8 * * *'  # 11:37 GMT+3 (9 saat)
+    - cron: '37 10 * * *' # 13:37 GMT+3 (7 saat)
+    - cron: '37 12 * * *' # 15:37 GMT+3 (5 saat)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -43,7 +49,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 85 # en fazla 60 dk 08:00 beklemesi + üretim
     outputs:
       briefing_changed: ${{ steps.commit.outputs.changed }}
     steps:
@@ -57,7 +63,13 @@ jobs:
           TRT_HOUR=$(TZ="Europe/Istanbul" date +%H)
           TRT_NOW=$(TZ="Europe/Istanbul" date +"%Y-%m-%d %H:%M GMT+3")
           echo "Şu anki saat: ${TRT_NOW} (saat=${TRT_HOUR})"
-          if [ "$((10#$TRT_HOUR))" -ge 8 ] && [ "$((10#$TRT_HOUR))" -lt 21 ]; then
+          if [ "$((10#$TRT_HOUR))" -eq 7 ]; then
+            TRT_MIN=$(TZ="Europe/Istanbul" date +%M)
+            WAIT_MIN=$((60 - 10#$TRT_MIN))
+            echo "Pencereye ${WAIT_MIN} dk kaldı; 08:00 GMT+3 bekleniyor."
+            sleep "$((WAIT_MIN * 60))"
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          elif [ "$((10#$TRT_HOUR))" -ge 8 ] && [ "$((10#$TRT_HOUR))" -lt 21 ]; then
             echo "run=true" >> "$GITHUB_OUTPUT"
           else
             echo "Saat 08:00-20:59 GMT+3 penceresi dışında; bu zamanlanmış deneme atlanıyor."
@@ -80,7 +92,9 @@ jobs:
         run: npm ci
 
       - name: Generate briefing
+        id: generate
         if: ${{ steps.window.outputs.run == 'true' }}
+        timeout-minutes: 18
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_FALLBACK: ${{ secrets.GEMINI_API_KEY_FALLBACK }}
@@ -113,7 +127,7 @@ jobs:
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
       - name: Notify
-        if: ${{ steps.window.outputs.run == 'true' && !inputs.dry_run && steps.commit.outputs.changed == 'true' }}
+        if: ${{ steps.window.outputs.run == 'true' && !inputs.dry_run && steps.commit.outputs.changed == 'true' && steps.generate.outputs.notify != 'false' }}
         env:
           NTFY_SERVER: ${{ vars.NTFY_SERVER }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
@@ -138,3 +152,57 @@ jobs:
       pages: write
       id-token: write
     uses: ./.github/workflows/deploy-pages.yml
+
+  # Zamanlanmış her çalışmanın (pencere dışına düşenler dahil) sonunda raporu denetler.
+  # Rapor eksikse veya çalışma başarısızsa gün başına tek uyarı gönderir.
+  alert:
+    needs: [generate, deploy]
+    if: ${{ always() && github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      ALERT_STATE_FILE: .alert-state/alerted-dates.json
+    steps:
+      - name: Checkout latest branch state
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }} # generate job'unun az önceki commit'ini de görmek için
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore alert state
+        uses: actions/cache/restore@v6
+        with:
+          path: .alert-state
+          key: briefing-alert-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: briefing-alert-state-
+
+      - name: Check daily report
+        id: check
+        env:
+          GENERATE_RESULT: ${{ needs.generate.result }}
+          DEPLOY_RESULT: ${{ needs.deploy.result }}
+          BRIEFING_CHANGED: ${{ needs.generate.outputs.briefing_changed }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: npx tsx scripts/check-daily-report.ts
+
+      - name: Save alert state
+        if: ${{ always() && steps.check.outputs.state_changed == 'true' }}
+        uses: actions/cache/save@v6
+        with:
+          path: .alert-state
+          key: briefing-alert-state-${{ github.run_id }}-${{ github.run_attempt }}

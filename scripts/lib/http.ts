@@ -10,12 +10,22 @@ export interface HttpFetchOptions {
 export class HttpStatusError extends Error {
   public readonly status: number;
   public readonly url: string;
+  /** Yönlendirme sonrası adres ve Retry-After: engelleme/hız sınırı teşhisi için loglanır */
+  public readonly finalUrl: string | null;
+  public readonly retryAfter: string | null;
 
-  constructor(url: string, status: number, statusText: string) {
+  constructor(
+    url: string,
+    status: number,
+    statusText: string,
+    details: { finalUrl?: string; retryAfter?: string | null } = {},
+  ) {
     super(`HTTP ${status} (${statusText}) — ${url}`);
     this.name = 'HttpStatusError';
     this.status = status;
     this.url = url;
+    this.finalUrl = details.finalUrl || null;
+    this.retryAfter = details.retryAfter ?? null;
   }
 }
 
@@ -41,7 +51,10 @@ export async function fetchTextWithTimeout(
     });
 
     if (!response.ok) {
-      throw new HttpStatusError(url, response.status, response.statusText);
+      throw new HttpStatusError(url, response.status, response.statusText, {
+        finalUrl: response.url,
+        retryAfter: response.headers.get('retry-after'),
+      });
     }
 
     const text = await response.text();

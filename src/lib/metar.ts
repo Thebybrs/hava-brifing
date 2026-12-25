@@ -6,7 +6,7 @@ export type { FlightCategory };
 
 export interface DecodedMetar extends MetarData {
   stationName: string;
-  observedAtUtc: string; // ISO UTC
+  observedAtUtc: string | null; // ISO UTC; raporda zaman yoksa null
   timeFormatted: string; // "18:20Z"
   windDirectionDeg: number | 'VRB' | null;
   windSpeedKt: number | null;
@@ -36,53 +36,34 @@ export const AIRFIELD_PRESETS: Record<string, { code: string; name: string; city
 };
 
 /**
- * Ağ veya CORS kesintisi durumunda dinamik geçerli son gözlem zamanını hesaplar.
- * METAR'lar saatlik :20 ve :50'de yayınlandığından, asla gelecek bir zaman üretmez.
+ * METAR yalnızca gün ve saat taşır; ay ve yıl, referans ana (verinin çekildiği zaman) en yakın
+ * geçerli tarih seçilerek bulunur. Böylece ay değişiminde eski rapor yeni gibi görünmez.
  */
-export function getFallbackMetar(station: string): string {
-  const code = station.toUpperCase();
-  const now = new Date();
-  const day = String(now.getUTCDate()).padStart(2, '0');
-  const currentUtcMin = now.getUTCMinutes();
-  let hour = now.getUTCHours();
-  let minStr = '50';
-
-  if (currentUtcMin >= 50) {
-    minStr = '50';
-  } else if (currentUtcMin >= 20) {
-    minStr = '20';
-  } else {
-    minStr = '50';
-    hour = (hour - 1 + 24) % 24;
+function resolveObservationDate(
+  day: number,
+  hour: number,
+  minute: number,
+  reference: Date,
+): Date | null {
+  let best: Date | null = null;
+  for (const monthOffset of [-1, 0, 1]) {
+    const candidate = new Date(
+      Date.UTC(
+        reference.getUTCFullYear(),
+        reference.getUTCMonth() + monthOffset,
+        day,
+        hour,
+        minute,
+      ),
+    );
+    if (candidate.getUTCDate() !== day) continue; // örn. 31 Kasım
+    const distance = Math.abs(candidate.getTime() - reference.getTime());
+    if (!best || distance < Math.abs(best.getTime() - reference.getTime())) {
+      best = candidate;
+    }
   }
-
-  const hourStr = String(hour).padStart(2, '0');
-  const zulu = `${day}${hourStr}${minStr}Z`;
-
-  const templates: Record<string, string> = {
-    LTFM: `LTFM ${zulu} 04012KT 9999 FEW030 14/08 Q1022 NOSIG`,
-    LTFJ: `LTFJ ${zulu} 03010KT 9999 SCT035 15/09 Q1022 NOSIG`,
-    LTAI: `LTAI ${zulu} 34006KT CAVOK 19/11 Q1019 NOSIG`,
-    LTAC: `LTAC ${zulu} 02008KT CAVOK 11/04 Q1025 NOSIG`,
-  };
-
-  return templates[code] || `LTFM ${zulu} 04012KT 9999 FEW030 14/08 Q1022 NOSIG`;
+  return best;
 }
-
-export const FALLBACK_METARS: Record<string, string> = {
-  get LTFM() {
-    return getFallbackMetar('LTFM');
-  },
-  get LTFJ() {
-    return getFallbackMetar('LTFJ');
-  },
-  get LTAI() {
-    return getFallbackMetar('LTAI');
-  },
-  get LTAC() {
-    return getFallbackMetar('LTAC');
-  },
-};
 
 const WEATHER_TRANSLATIONS: Record<string, string> = {
   '-RA': 'Hafif Yağmur',
@@ -207,8 +188,13 @@ export function calculateFlightCategory(
 
 /**
  * Ham METAR metnini ayrıştırarak yapılandırılmış DecodedMetar (ve MetarData) nesnesine çevirir.
+ * `reference`, verinin çekildiği andır; gözlem tarihinin ayı buna göre belirlenir.
  */
-export function parseMetar(rawMetar: string, stationCode?: string): DecodedMetar {
+export function parseMetar(
+  rawMetar: string,
+  stationCode?: string,
+  reference: Date = new Date(),
+): DecodedMetar {
   const cleaned = rawMetar.trim().replace(/\s+/g, ' ');
   const tokens = cleaned.split(' ');
 
@@ -225,7 +211,7 @@ export function parseMetar(rawMetar: string, stationCode?: string): DecodedMetar
   // 2. Zaman (örn. 241450Z -> 24'ü 14:50 UTC)
   const timeMatch = /\b(\d{2})(\d{2})(\d{2})Z\b/.exec(cleaned);
   let time: MetarData['time'] | undefined;
-  let observedAtUtc = new Date().toISOString();
+  let observedAtUtc: string | null = null;
   let timeFormatted = '—';
 
   if (timeMatch && timeMatch[1] && timeMatch[2] && timeMatch[3]) {
@@ -233,24 +219,23 @@ export function parseMetar(rawMetar: string, stationCode?: string): DecodedMetar
     const hour = parseInt(timeMatch[2], 10);
     const minute = parseInt(timeMatch[3], 10);
 
-    const now = new Date();
-    const utcDate = new Date(
-      Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), day, hour, minute),
-    );
-    observedAtUtc = utcDate.toISOString();
+    const utcDate = resolveObservationDate(day, hour, minute, reference);
+    if (utcDate) {
+      observedAtUtc = utcDate.toISOString();
 
-    const trtHour = (hour + 3) % 24;
-    const trtFormatted = `${String(trtHour).padStart(2, '0')}:${String(minute).padStart(2, '0')} TRT`;
-    timeFormatted = `${timeMatch[2]}:${timeMatch[3]}Z`;
+      const trtHour = (hour + 3) % 24;
+      const trtFormatted = `${String(trtHour).padStart(2, '0')}:${String(minute).padStart(2, '0')} TRT`;
+      timeFormatted = `${timeMatch[2]}:${timeMatch[3]}Z`;
 
-    time = {
-      day,
-      hour,
-      minute,
-      zulu: timeFormatted,
-      trtFormatted,
-      isoDate: utcDate.toISOString(),
-    };
+      time = {
+        day,
+        hour,
+        minute,
+        zulu: timeFormatted,
+        trtFormatted,
+        isoDate: observedAtUtc,
+      };
+    }
   }
 
   // 3. Rüzgar (örn. 06009KT, 06015G25KT, VRB02KT, 00000KT)
@@ -514,7 +499,7 @@ export function parseMetar(rawMetar: string, stationCode?: string): DecodedMetar
     altimeter,
     trend,
     flightCategory,
-    fetchedAt: Date.now(),
+    fetchedAt: reference.getTime(),
     // Cadet / EFB Genişletilmiş Alanlar
     observedAtUtc,
     timeFormatted,
@@ -537,14 +522,71 @@ export function parseMetar(rawMetar: string, stationCode?: string): DecodedMetar
   };
 }
 
+const CACHE_KEY_PREFIX = 'efb_metar_';
+
+export interface MetarResult {
+  metar: DecodedMetar;
+  source: 'live' | 'cache';
+  fetchedAt: number; // Servisten alındığı an (epoch ms)
+}
+
+/**
+ * Servis yanıtından istenen meydana ait METAR satırını seçer.
+ * Başka meydanın raporu veya gözlem zamanı olmayan metin kabul edilmez.
+ */
+export function extractMetarLine(text: string, station: string): string | null {
+  const pattern = new RegExp(`\\b${station.toUpperCase()} \\d{6}Z\\b`);
+  return (
+    text
+      .split('\n')
+      .map((line) => line.trim())
+      .find((line) => pattern.test(line)) ?? null
+  );
+}
+
+/** Son başarılı METAR'ı gerçek çekilme zamanıyla birlikte önbellekten okur. */
+export function readCachedMetar(station: string): MetarResult | null {
+  const code = station.toUpperCase();
+  try {
+    const cached = window.localStorage.getItem(`${CACHE_KEY_PREFIX}${code}`);
+    if (!cached) return null;
+
+    const { raw, fetchedAt } = JSON.parse(cached);
+    if (typeof raw !== 'string' || !Number.isFinite(fetchedAt)) return null;
+
+    const line = extractMetarLine(raw, code);
+    if (!line) return null;
+
+    return {
+      metar: parseMetar(line, code, new Date(fetchedAt)),
+      source: 'cache',
+      fetchedAt,
+    };
+  } catch {
+    return null; // Bozuk kayıt veya erişilemeyen localStorage
+  }
+}
+
+export function writeCachedMetar(station: string, raw: string, fetchedAt: number): void {
+  try {
+    window.localStorage.setItem(
+      `${CACHE_KEY_PREFIX}${station.toUpperCase()}`,
+      JSON.stringify({ raw, fetchedAt }),
+    );
+  } catch {
+    // localStorage dolu veya kısıtlı olabilir
+  }
+}
+
 /**
  * Canlı METAR çeker.
  * 1) Tarayıcı uyumlu ve CORS izinli VATSIM NOAA mirror servisini (metar.vatsim.net) dener.
  * 2) Başarısız olursa NOAA Aviation Weather API'yi dener.
  * 3) Çekilen veriyi yerel hafızaya (localStorage) kaydeder.
- * 4) Ağ yoksa önce localStorage'a, yoksa dinamik geçerli fallback zamanına başvurur.
+ * 4) İkisi de başarısızsa önbellekteki son gerçek raporu, o da yoksa null döndürür.
+ *    Hiçbir durumda tahmini veya örnek METAR üretilmez.
  */
-export async function fetchLiveMetar(station: string): Promise<DecodedMetar> {
+export async function fetchLiveMetar(station: string): Promise<MetarResult | null> {
   const code = station.toUpperCase();
   const endpoints = [
     `https://metar.vatsim.net/${code}`,
@@ -563,43 +605,20 @@ export async function fetchLiveMetar(station: string): Promise<DecodedMetar> {
       });
       clearTimeout(timer);
 
-      if (res.ok) {
-        const text = await res.text();
-        const lines = text.trim().split('\n').filter((l) => l.trim().length > 0);
-        if (lines[0] && lines[0].includes(code)) {
-          try {
-            if (typeof window !== 'undefined' && window.localStorage) {
-              window.localStorage.setItem(
-                `efb_metar_${code}`,
-                JSON.stringify({ raw: lines[0], fetchedAt: Date.now() }),
-              );
-            }
-          } catch {
-            // localStorage hatası yutulur
-          }
-          return parseMetar(lines[0], code);
-        }
+      const line = res.ok ? extractMetarLine(await res.text(), code) : null;
+      if (line) {
+        const fetchedAt = Date.now();
+        writeCachedMetar(code, line, fetchedAt);
+        return {
+          metar: parseMetar(line, code, new Date(fetchedAt)),
+          source: 'live',
+          fetchedAt,
+        };
       }
     } catch {
       // Bir sonraki endpoint'e geç
     }
   }
 
-  // Ağ çağrıları başarısız olduysa önbelleğe bak
-  try {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      const cached = window.localStorage.getItem(`efb_metar_${code}`);
-      if (cached) {
-        const parsed = JSON.parse(cached);
-        if (parsed.raw) {
-          return parseMetar(parsed.raw, code);
-        }
-      }
-    }
-  } catch {
-    // localStorage hatası yutulur
-  }
-
-  const fallback = getFallbackMetar(code);
-  return parseMetar(fallback, code);
+  return readCachedMetar(code);
 }
