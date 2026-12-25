@@ -6,6 +6,7 @@ export interface FeedSource {
   id: string;                 // "avherald"
   name: string;               // "The Aviation Herald"
   url: string;
+  fallbackUrl?: string;       // url alınamazsa denenen, yayıncının kendi RSS adresi
   group: FeedGroup;           // kategori İPUCU (modeli kısıtlamaz)
   priority: 1 | 2 | 3;        // 1 = en yüksek (token bütçesi kısıtında önce alınır)
   maxItems: number;           // feed başına üst sınır
@@ -63,6 +64,7 @@ export const FEEDS: FeedSource[] = [
     id: 'flightglobal',
     name: 'FlightGlobal',
     url: 'https://news.google.com/rss/search?q=site:flightglobal.com+when:2d&hl=en-US&gl=US&ceid=US:en',
+    fallbackUrl: 'https://www.flightglobal.com/rss',
     group: 'aviation',
     priority: 2,
     maxItems: 20,
@@ -122,6 +124,7 @@ export const FEEDS: FeedSource[] = [
     id: 'openai_blog',
     name: 'OpenAI News',
     url: 'https://news.google.com/rss/search?q=site:openai.com+when:3d&hl=en-US&gl=US&ceid=US:en',
+    fallbackUrl: 'https://openai.com/news/rss.xml',
     group: 'ai',
     priority: 1,
     maxItems: 10,

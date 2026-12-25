@@ -1,5 +1,7 @@
 // scripts/generate-briefing.ts — §4.6 ORCHESTRATOR (13 adımlı uçtan uca akış)
 
+import { realpathSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import {
   SCHEMA_VERSION,
   type Briefing,
@@ -28,6 +30,14 @@ import { buildCatalog, publishBriefing } from './lib/resolve-sources';
 import { fetchAllFeeds } from './lib/rss';
 import { buildRssFallbackBriefing } from './lib/rss-fallback';
 import { readBriefing, writeBriefing } from './lib/storage';
+import {
+  countPublishedItems,
+  decideExistingBriefing,
+  hasBetterCoverage,
+  isBetterBriefing,
+  RSS_FALLBACK_MODEL,
+  writeNotifyOutput,
+} from './lib/upgrade';
 import { computeWindow, formatTrtLong, trtDateString } from './lib/window';
 import { buildPayload, fetchLtfmSnapshot, notifyAll } from './notify';
 import { BRIEFING_SYSTEM_PROMPT } from './prompts/briefing.system';
@@ -96,7 +106,7 @@ async function runNotifyOnlyMode(): Promise<void> {
   });
 }
 
-async function runFullPipeline(): Promise<void> {
+export async function runFullPipeline(): Promise<void> {
   const startedAt = Date.now();
 
   // Adım 1: env doğrula (zod) -> hata varsa exit 1
@@ -105,7 +115,7 @@ async function runFullPipeline(): Promise<void> {
   // Adım 2: now, date (TRT), 24s pencere
   const now = new Date();
   const date = env.BRIEFING_DATE ?? trtDateString(now);
-  const window = computeWindow(now, PIPELINE_LIMITS.WINDOW_HOURS);
+  let window = computeWindow(now, PIPELINE_LIMITS.WINDOW_HOURS);
   const dateLabel = formatTrtLong(date);
   const warnings: string[] = [];
 
@@ -120,16 +130,37 @@ async function runFullPipeline(): Promise<void> {
   });
 
   let existingTodayWasRssFallback = false;
+  // Eksik kaynakla üretilmiş AI raporu: yalnızca daha iyisi üretilirse değiştirilir
+  let incompleteExisting: Briefing | null = null;
   if (env.SKIP_IF_EXISTS && !env.DRY_RUN) {
     const existingToday = await readBriefing(date).catch(() => null);
-    if (existingToday !== null && existingToday.model !== 'rss-fallback') {
+    const action = existingToday
+      ? decideExistingBriefing(existingToday, trtDateString(now))
+      : null;
+    if (existingToday && action === 'keep') {
       logger.info('Bugünün brifingi zaten mevcut, tekrar üretim atlandı.', {
         date,
         model: existingToday.model,
       });
       return;
     }
-    if (existingToday?.model === 'rss-fallback') {
+    if (existingToday && action === 'upgrade-sources') {
+      incompleteExisting = existingToday;
+      // İlk raporun kapsadığı saatler yenilenen raporda da kalsın
+      const existingFrom = new Date(existingToday.window.from);
+      if (existingFrom < window.from) {
+        window = { from: existingFrom, to: window.to };
+      }
+      logger.info(
+        'Bugünün brifingi eksik kaynakla üretilmiş; daha kapsamlı bir rapor deneniyor.',
+        {
+          date,
+          feedsOk: existingToday.meta.rss_feeds_ok,
+          feedsFailed: existingToday.meta.rss_feeds_failed,
+        },
+      );
+    }
+    if (action === 'upgrade-model') {
       existingTodayWasRssFallback = true;
       logger.info(
         'Bugünün brifingi daha önce rss-fallback ile üretilmiş; tam AI brifingine yükseltme deneniyor.',
@@ -204,6 +235,20 @@ async function runFullPipeline(): Promise<void> {
     },
   );
 
+  if (
+    incompleteExisting &&
+    !hasBetterCoverage(incompleteExisting, {
+      feedsOk: rssFeedsOk,
+      itemsUsed: items.length,
+    })
+  ) {
+    logger.info(
+      'Yeni toplama mevcut rapordan daha kapsamlı değil; mevcut rapor korundu.',
+      { date, feedsOk: rssFeedsOk, itemsUsed: items.length },
+    );
+    return;
+  }
+
   // Adım 6: Stage A — Google Search Grounding (Ücretsiz katmanda kota harcamaması için ENABLE_GROUNDING=true ise çalışır)
   const grounding = env.ENABLE_GROUNDING
     ? await logger.group(
@@ -224,7 +269,7 @@ async function runFullPipeline(): Promise<void> {
 
   let llm!: LlmBriefing;
   let resolvedModel: string | null = null;
-  let keepExistingRssFallback = false;
+  let keepExisting = false;
 
   await logger.group('Adım 7: Stage B (Structured JSON Üretimi)', async () => {
     try {
@@ -286,12 +331,19 @@ async function runFullPipeline(): Promise<void> {
       }
 
       if (!recovered && env.ALLOW_RSS_FALLBACK) {
-        if (existingTodayWasRssFallback) {
+        if (incompleteExisting) {
+          logger.info(
+            'LLM sağlayıcıları erişilemez; mevcut AI raporu rss-fallback ile değiştirilmedi.',
+            { date },
+          );
+          keepExisting = true;
+          recovered = true;
+        } else if (existingTodayWasRssFallback) {
           logger.info(
             'Bugün için rss-fallback brifingi zaten mevcut ve LLM hâlâ erişilemez; yinelenen yazım ve bildirim atlandı.',
             { date },
           );
-          keepExistingRssFallback = true;
+          keepExisting = true;
           recovered = true;
         } else {
           logger.warn(
@@ -304,7 +356,7 @@ async function runFullPipeline(): Promise<void> {
             },
           );
           llm = buildRssFallbackBriefing(items, dateLabel);
-          resolvedModel = 'rss-fallback';
+          resolvedModel = RSS_FALLBACK_MODEL;
           warnings.push(
             'Gemini API geçici yoğunluk (503/429) nedeniyle yanıt veremedi; bugünün brifingi doğrudan RSS kaynaklarından derlendi. API normale döndüğünde otomatik güncellenecektir.',
           );
@@ -318,7 +370,7 @@ async function runFullPipeline(): Promise<void> {
     }
   });
 
-  if (keepExistingRssFallback) {
+  if (keepExisting) {
     return;
   }
 
@@ -337,14 +389,11 @@ async function runFullPipeline(): Promise<void> {
     );
   }
 
-  const totalPublishedItems =
-    categories.commercial_aviation.length +
-    categories.accidents_and_incidents.length +
-    categories.piloting_and_ops.length +
-    categories.ai_developments.length;
+  const totalPublishedItems = countPublishedItems({ categories });
 
   // §4.6 Toplam boş içerik koruması: 4 kategorinin toplamı 0 ise dosya YAZILMAZ, exit 1
-  if (totalPublishedItems === 0) {
+  // (yenileme denemesinde hata değildir: aşağıdaki karşılaştırma mevcut raporu korur)
+  if (totalPublishedItems === 0 && !incompleteExisting) {
     throw new Error(
       'Toplam boş içerik koruması: 4 kategorinin tamamı boş döndü; brifing dosyası yazılmadı.',
     );
@@ -380,6 +429,18 @@ async function runFullPipeline(): Promise<void> {
   // Adım 10: Son güvenlik ağı — briefingZod.parse
   const validatedBriefing = briefingZod.parse(briefing);
 
+  if (
+    incompleteExisting &&
+    !isBetterBriefing(incompleteExisting, validatedBriefing)
+  ) {
+    logger.info('Yeni rapor mevcut rapordan daha iyi değil; mevcut rapor korundu.', {
+      date,
+      existingItems: countPublishedItems(incompleteExisting),
+      newItems: totalPublishedItems,
+    });
+    return;
+  }
+
   // Adım 11: DRY_RUN ? stdout : writeBriefing + upsertManifest + writeManifest
   if (env.DRY_RUN) {
     logger.info('DRY_RUN=true: dosya yazma ve bildirim atlandı.');
@@ -400,7 +461,12 @@ async function runFullPipeline(): Promise<void> {
   });
 
   // Adım 12: NOTIFY !== false && !DRY_RUN ise bildirim gönder
-  if (env.NOTIFY) {
+  // Eksik raporun yenilenmesi sessizdir: o günün bildirimi zaten gönderilmiştir.
+  const shouldNotify = incompleteExisting === null;
+  await writeNotifyOutput(shouldNotify);
+  if (!shouldNotify) {
+    logger.info('Eksik rapor yenilendi; yinelenen bildirim gönderilmeyecek.');
+  } else if (env.NOTIFY) {
     await logger.group('Adım 12: Bildirim Gönderimi', async () => {
       const ltfmMetar = await fetchLtfmSnapshot();
       const payload = buildPayload(validatedBriefing, env.SITE_URL, ltfmMetar);
@@ -421,9 +487,16 @@ async function main(): Promise<void> {
   await runFullPipeline();
 }
 
-main().catch((err) => {
-  const summary = err instanceof Error ? err.message : String(err);
-  logger.error(`generate-briefing fatal hata: ${summary}`);
-  process.stderr.write(`FATAL: ${summary}\n`);
-  process.exit(1);
-});
+// Testler modülü import edebilsin diye yalnızca doğrudan çalıştırıldığında başlar
+const entryPath = process.argv[1];
+if (
+  entryPath &&
+  realpathSync(entryPath) === realpathSync(fileURLToPath(import.meta.url))
+) {
+  main().catch((err) => {
+    const summary = err instanceof Error ? err.message : String(err);
+    logger.error(`generate-briefing fatal hata: ${summary}`);
+    process.stderr.write(`FATAL: ${summary}\n`);
+    process.exit(1);
+  });
+}
