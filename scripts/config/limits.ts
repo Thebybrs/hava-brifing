@@ -30,10 +30,10 @@ export const PIPELINE_LIMITS = {
   /** Bu süre (ms) aşıldıktan sonra yeni Google News deneme turu başlatılmaz */
   GNEWS_RETRY_BUDGET_MS: 120_000,
   /**
-   * Alınamayan kaynak oranı bu eşiğe ulaşırsa rapor "eksik" sayılır (13 kaynakta 4+).
+   * Alınamayan kaynak oranı bu eşiğe ulaşırsa rapor "eksik" sayılır (18 kaynakta 4+).
    * Tek başına sık düşen hn_ai gibi kaynaklar raporu eksik saydırmaz.
    */
-  INCOMPLETE_FAILED_RATIO: 0.3,
+  INCOMPLETE_FAILED_RATIO: 0.2,
   /** Kategori başına maksimum öğe sınırları */
   CATEGORY_MAX: DEFAULT_LIMITS,
 } as const;

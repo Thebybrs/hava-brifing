@@ -25,7 +25,7 @@ Airbus FlySmart / Jeppesen FD Pro **Electronic Flight Bag (EFB)** koyu kokpit es
 2. **Yapay Zeka Sentezi (Gemini):** Haberler Google Gemini modeline gönderilir; havacılık terminolojisi (`METAR`, `NOTAM`, `SOP`, `CRM`, `TCAS RA`, `AD/SIB`) korunarak Türkçe özetlenir ve şema doğrulamasından (`zod`) geçirilir.
 3. **Sıfır Maliyetli Yayın:** Üretilen rapor `public/data/briefings/YYYY-MM-DD.json` olarak repoya kaydedilir, `index.json` güncellenir ve site otomatik olarak **GitHub Pages** (veya **Vercel**) üzerinde yayınlanır.
 4. **Anlık Bildirim:** Rapor yayınlandığı anda telefonunuzdaki **ntfy** (veya **Telegram**) uygulamasına günün manşeti ve özet maddeleri bildirim olarak düşer.
-5. **Eksik Raporu Yenileme:** Sabah raporu kaynakların en az %30'u alınamadan üretildiyse, aynı günün sonraki zamanlanmış çalışmaları raporu yeniden dener. Mevcut rapor yalnızca daha fazla kaynaktan ve en az aynı sayıda haberle üretilen bir raporla değiştirilir; ikinci bir bildirim gönderilmez.
+5. **Eksik Raporu Yenileme:** Sabah raporu kaynakların en az %20'si alınamadan üretildiyse, aynı günün sonraki zamanlanmış çalışmaları raporu yeniden dener. Mevcut rapor yalnızca daha fazla kaynaktan ve en az aynı sayıda haberle üretilen bir raporla değiştirilir; ikinci bir bildirim gönderilmez.
 
 ---
 

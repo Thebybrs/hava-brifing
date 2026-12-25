@@ -143,7 +143,7 @@ function llmBriefing(count: number): LlmBriefing {
 }
 
 describe('upgrade.ts — eksik rapor kararları', () => {
-  it('25 Aralık durumu (7/13 kaynak yok) eksiktir, tek kaynak kaybı değildir', () => {
+  it('Google News kesintisi (7 kaynak yok) eksiktir, tek kaynak kaybı değildir', () => {
     expect(GNEWS_IDS).toHaveLength(7);
     expect(isIncompleteBriefing(existingBriefing({ failed: GNEWS_IDS }))).toBe(true);
     expect(isIncompleteBriefing(existingBriefing({ failed: ['hn_ai'] }))).toBe(false);
@@ -170,9 +170,9 @@ describe('upgrade.ts — eksik rapor kararları', () => {
 
   it('kapsam karşılaştırması eşit veya daha zayıf adayı reddeder', () => {
     const existing = existingBriefing({ failed: GNEWS_IDS, itemsUsed: 15 });
-    expect(hasBetterCoverage(existing, { feedsOk: 13, itemsUsed: 60 })).toBe(true);
+    expect(hasBetterCoverage(existing, { feedsOk: ENABLED.length, itemsUsed: 60 })).toBe(true);
     expect(hasBetterCoverage(existing, { feedsOk: 6, itemsUsed: 60 })).toBe(false);
-    expect(hasBetterCoverage(existing, { feedsOk: 13, itemsUsed: 14 })).toBe(false);
+    expect(hasBetterCoverage(existing, { feedsOk: ENABLED.length, itemsUsed: 14 })).toBe(false);
     expect(
       isBetterBriefing(
         existing,
@@ -230,8 +230,8 @@ describe('runFullPipeline — aynı gün yeniden çalışma', () => {
 
     expect(mocks.writeBriefing).toHaveBeenCalledTimes(1);
     const written = mocks.writeBriefing.mock.calls[0]![0] as Briefing;
-    expect(written.meta.rss_feeds_ok).toBe(13);
-    expect(written.meta.rss_items_used).toBe(13);
+    expect(written.meta.rss_feeds_ok).toBe(ENABLED.length);
+    expect(written.meta.rss_items_used).toBe(ENABLED.length);
     expect(written.window.from).toBe(FIRST_WINDOW_FROM);
     expect(mocks.writeManifest).toHaveBeenCalledTimes(1);
     expect(mocks.notifyAll).not.toHaveBeenCalled();
