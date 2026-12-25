@@ -67,7 +67,7 @@ export const CATEGORY_META: Record<CategoryKey, CategoryMeta> = {
   },
   tupras_energy: {
     key: 'tupras_energy',
-    label: 'Tüpraş, Rafinaj & Enerji',
+    label: 'Tüpraş & Enerji',
     shortLabel: 'Tüpraş',
     icon: Fuel,
     colorClass: 'text-efb-lime',
