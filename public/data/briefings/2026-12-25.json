@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:57:00.249Z",
+  "window": {
+    "from": "2026-12-24T05:55:50.889Z",
+    "to": "2026-12-25T05:55:50.889Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "Delta Air Lines Airbus A321neo Minneapolis Havalimanı'nda Taxiway'den Çıktı",
+  "tldr": [
+    "Delta Air Lines'a ait Airbus A321neo, Minneapolis'te olumsuz hava koşullarında taxiway dışına kaydı.",
+    "Nvidia CEO'su Jensen Huang, şirketin yeni bir frontier AI model şirketi olacağını açıkladı.",
+    "Popüler yapılacaklar listesi uygulaması Things, ChatGPT ve Claude entegrasyonu kazandı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Alaska Airlines 2027 Yılında Transatlantik Rotalarını Genişletiyor",
+        "summary": "Alaska Airlines, Seattle-Tacoma International Airport (SEA) merkezli transatlantik uçuş ağını genişletme kararı aldı. Havayolu 2027 yılında Atina ve Paris rotalarını eklemeyi planlıyor ve ilave Avrupa rotaları için fizibilite çalışmalarını sürdürüyor.",
+        "why_it_matters": "Kuzey Amerika taşıyıcılarının filo ve rota planlamasındaki stratejik genişleme hamlelerini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Alaska Airlines",
+          "Route Network",
+          "Transatlantic"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "Alaska Airlines",
+          "Seattle–Tacoma International Airport"
+        ],
+        "id": "aef5e64748",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/alaska-airlines-eyes-up-to-4-more-europe-routes/",
+            "published_at": "2026-12-24T20:14:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "American Airlines 2027'de Üç Rota İptalini Kesinleştirdi",
+        "summary": "American Airlines, 2026 yılındaki bir dizi rota iptalinin ardından 2027'de üç destinasyona uçuş yapmayacağını duyurdu. Kapsam dışı kalan havalimanları arasında Doha Hamad International Airport (DOH), Santa Maria Public Airport (SMX) ve Tijuana yer alıyor.",
+        "why_it_matters": "Küresel ağ taşıyıcılarının kapasite optimizasyonu ve pazar odaklı rota ayarlamalarını takip etmek açısından önemlidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "American Airlines",
+          "Route Network",
+          "Doha"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "American Airlines",
+          "Hamad International Airport"
+        ],
+        "id": "97b321f3d5",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/all-gone-american-airlines-wont-fly-to-these-3-destinations-in-2027/",
+            "published_at": "2026-12-24T19:30:18.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Delta Air Lines Airbus A321neo Minneapolis'te Taxiway'den Kaydı",
+        "summary": "Delta Air Lines işletmesindeki bir Airbus A321neo, Seattle-Tacoma International Airport (SEA) seferine hazırlanmak üzere Minneapolis-Saint Paul International Airport (MSP) kompleksinde hareket ederken şiddetli kış şartları altında taxiway dışına kaydı. Uçakta toplam 196 yolcu ve mürettebat bulunuyordu.",
+        "why_it_matters": "Kış operasyonlarında de-icing ve düşük sürtünme katsayısına sahip pist/taxiway şartlarında yer emniyeti açısından kritik bir örnektir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Runway Excursion",
+          "Winter Operations",
+          "Airbus A321neo"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Minneapolis-Saint Paul International Airport (KMSP), United States",
+        "aircraft_type": "Airbus A321neo",
+        "registration": null,
+        "operator": "Delta Air Lines",
+        "flight_number": null,
+        "flight_phase": "pushback_taxi",
+        "occupants": 196,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "Güçlü kış fırtınası ve olumsuz hava koşulları",
+          "Taxiway üzerinde kayma"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "d8d2db7680",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/delta-air-lines-airbus-a321neo-slides-off-taxiway-minneapolis-harsh-winter-weather/",
+            "published_at": "2026-12-24T21:26:14.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [],
+    "ai_developments": [
+      {
+        "headline": "Jensen Huang: Nvidia Frontier AI Model Şirketi Olacak",
+        "summary": "Nvidia CEO'su Jensen Huang, şirketin artık bir donanım üreticisinin ötesinde bir frontier AI model şirketi konumuna geleceğini açıkladı. Bu hamle, Nvidia'nın yapay zeka ekosistemindeki stratejik rolünü model geliştirme alanına da genişlettiğini gösteriyor.",
+        "why_it_matters": "Yapay zeka altyapı pazarındaki rekabet dinamiklerini ve donanım-yazılım entegrasyon stratejilerini doğrudan etkiler.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Nvidia",
+          "Frontier Model",
+          "AI Strategy"
+        ],
+        "subcategory": "foundation_model",
+        "entities": [
+          "Nvidia",
+          "Jensen Huang"
+        ],
+        "developer_impact": "Donanım sağlayıcısının doğrudan model geliştirme alanına girmesi, AI araştırma ve çıkarım maliyetleri dengesini değiştirebilir.",
+        "id": "43851895f5",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+            "published_at": "2026-12-24T11:33:09.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Things Uygulaması ChatGPT ve Claude Entegrasyonu Kazandı",
+        "summary": "Popüler görev yönetim ve to-do uygulaması Things, kullanıcıların tercih ettikleri yapay zeka asistanları olan ChatGPT ve Claude ile doğrudan entegre çalışabileceğini duyurdu. Kullanıcılar artık AI asistanlarına görev oluşturma ve program yönetimi komutları verebiliyor.",
+        "why_it_matters": "Geliştirici araçları ve üretkenlik yazılımlarında LLM function calling entegrasyonlarının yaygınlaşmasını gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "ChatGPT",
+          "Claude",
+          "Integration",
+          "Productivity"
+        ],
+        "subcategory": "dev_tools",
+        "entities": [
+          "Things",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "developer_impact": "API ve tool use / function calling yeteneklerinin günlük üretkenlik uygulamalarına pratik entegrasyonuna iyi bir örnektir.",
+        "id": "818cfb09e5",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+            "published_at": "2026-12-24T15:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "The Aviation Herald RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=site:avherald.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+    "Aviation Safety Network RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=site:aviation-safety.net+OR+\"aircraft+incident\"+OR+\"runway+excursion\"+when:1d&hl=en-US&gl=US&ceid=US:en",
+    "FlightGlobal RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=site:flightglobal.com+when:2d&hl=en-US&gl=US&ceid=US:en",
+    "Boeing News (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=Boeing+when:2d&hl=en-US&gl=US&ceid=US:en",
+    "Airbus News (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=Airbus+when:2d&hl=en-US&gl=US&ceid=US:en",
+    "Türk Hava Yolları / THY (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=(%22Turkish+Airlines%22+OR+%22T%C3%BCrk+Hava+Yollar%C4%B1%22+OR+THY)+when:2d&hl=tr&gl=TR&ceid=TR:tr",
+    "OpenAI News RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=site:openai.com+when:3d&hl=en-US&gl=US&ceid=US:en"
+  ],
+  "meta": {
+    "rss_feeds_ok": 6,
+    "rss_feeds_failed": [
+      "avherald_gnews",
+      "asn_gnews",
+      "flightglobal",
+      "boeing_gnews",
+      "airbus_gnews",
+      "thy_gnews",
+      "openai_blog"
+    ],
+    "rss_items_fetched": 75,
+    "rss_items_used": 15,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 69361
+  }
+}

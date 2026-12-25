@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T06:00:58.215Z",
-  "latest": "2026-12-24",
+  "updated_at": "2026-12-25T05:57:00.253Z",
+  "latest": "2026-12-25",
   "briefings": [
+    {
+      "date": "2026-12-25",
+      "path": "2026-12-25.json",
+      "headline": "Delta Air Lines Airbus A321neo Minneapolis Havalimanı'nda Taxiway'den Çıktı",
+      "counts": {
+        "commercial_aviation": 2,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 0,
+        "ai_developments": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-25T05:57:00.249Z"
+    },
     {
       "date": "2026-12-24",
       "path": "2026-12-24.json",
