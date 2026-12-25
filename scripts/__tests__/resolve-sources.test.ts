@@ -154,6 +154,7 @@ describe('resolve-sources.ts & Faz 2 yardımcıları', () => {
       MAX_ACCIDENTS: 10,
       MAX_PILOTING: 8,
       MAX_AI: 8,
+      MAX_ENERGY: 8,
       PREVIOUS_HEADLINES: '- Önceki başlık',
       RSS_BLOCK: rssBlock,
       GROUNDING_BLOCK: groundingBlock,

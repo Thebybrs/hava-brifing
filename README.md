@@ -1,6 +1,6 @@
 # ✈️ Hava Brifing — Günlük Havacılık, Pilotaj ve Yapay Zeka EFB Uygulaması
 
-**Hava Brifing**, her sabah Türkiye saati ile **08:00'de (05:00 UTC)** son 24 saatin küresel havacılık, uçak kaza/kırım, pilotaj/SOP ve yapay zeka gelişmelerini otomatik olarak derleyen, özetleyen ve telefonunuza bildirim gönderen **sunucusuz (serverless) bir Progressive Web App (PWA)** uygulamasıdır.
+**Hava Brifing**, her sabah Türkiye saati ile **08:00'de (05:00 UTC)** son 24 saatin küresel havacılık, uçak kaza/kırım, pilotaj/SOP, yapay zeka ve Tüpraş/rafinaj/enerji gelişmelerini otomatik olarak derleyen, özetleyen ve telefonunuza bildirim gönderen **sunucusuz (serverless) bir Progressive Web App (PWA)** uygulamasıdır.
 
 Airbus FlySmart / Jeppesen FD Pro **Electronic Flight Bag (EFB)** koyu kokpit estetiğiyle tasarlanmıştır; çevrimdışı (offline) çalışır ve veritabanı maliyeti **sıfırdır**.
 
@@ -21,11 +21,11 @@ Airbus FlySmart / Jeppesen FD Pro **Electronic Flight Bag (EFB)** koyu kokpit es
 
 ## ⚙️ Nasıl Çalışır?
 
-1. **Veri Toplama (RSS):** Her sabah 08:00 TRT'de GitHub Actions uyanır; *The Aviation Herald*, *Aviation Safety Network*, *Simple Flying*, *FlightGlobal*, *EASA*, *FAA (Federal Register)*, *Boldmethod*, *AOPA*, *AVweb*, *Flight Safety Australia*, *TechCrunch AI*, *OpenAI*, *Anthropic* ve *Google AI* kaynaklarından son 24 saatin haberlerini çeker.
+1. **Veri Toplama (RSS):** Her sabah 08:00 TRT'de GitHub Actions uyanır; *The Aviation Herald*, *Aviation Safety Network*, *Simple Flying*, *FlightGlobal*, *EASA*, *FAA (Federal Register)*, *Boldmethod*, *AOPA*, *AVweb*, *Flight Safety Australia*, *TechCrunch AI*, *OpenAI*, *Anthropic*, *Google AI* ile Tüpraş/rafinaj/enerji için *Google News*, *Enerji Günlüğü*, *OilPrice.com* ve *EIA* kaynaklarından son 24 saatin haberlerini çeker.
 2. **Yapay Zeka Sentezi (Gemini):** Haberler Google Gemini modeline gönderilir; havacılık terminolojisi (`METAR`, `NOTAM`, `SOP`, `CRM`, `TCAS RA`, `AD/SIB`) korunarak Türkçe özetlenir ve şema doğrulamasından (`zod`) geçirilir.
 3. **Sıfır Maliyetli Yayın:** Üretilen rapor `public/data/briefings/YYYY-MM-DD.json` olarak repoya kaydedilir, `index.json` güncellenir ve site otomatik olarak **GitHub Pages** (veya **Vercel**) üzerinde yayınlanır.
 4. **Anlık Bildirim:** Rapor yayınlandığı anda telefonunuzdaki **ntfy** (veya **Telegram**) uygulamasına günün manşeti ve özet maddeleri bildirim olarak düşer.
-5. **Eksik Raporu Yenileme:** Sabah raporu kaynakların en az %20'si alınamadan üretildiyse, aynı günün sonraki zamanlanmış çalışmaları raporu yeniden dener. Mevcut rapor yalnızca daha fazla kaynaktan ve en az aynı sayıda haberle üretilen bir raporla değiştirilir; ikinci bir bildirim gönderilmez.
+5. **Eksik Raporu Yenileme:** Sabah raporu kaynakların en az %15'i alınamadan üretildiyse, aynı günün sonraki zamanlanmış çalışmaları raporu yeniden dener. Mevcut rapor yalnızca daha fazla kaynaktan ve en az aynı sayıda haberle üretilen bir raporla değiştirilir; ikinci bir bildirim gönderilmez.
 
 ---
 

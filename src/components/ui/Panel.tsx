@@ -18,6 +18,7 @@ const ACCENT_STRIPE_CLASS: Record<PanelAccent, string> = {
   accidents_and_incidents: CATEGORY_META.accidents_and_incidents.stripeClass,
   piloting_and_ops: CATEGORY_META.piloting_and_ops.stripeClass,
   ai_developments: CATEGORY_META.ai_developments.stripeClass,
+  tupras_energy: CATEGORY_META.tupras_energy.stripeClass,
   cyan: 'border-l-efb-cyan',
   green: 'border-l-efb-green',
   amber: 'border-l-efb-amber',

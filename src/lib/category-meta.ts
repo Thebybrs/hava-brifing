@@ -2,6 +2,7 @@
 
 import {
   Cpu,
+  Fuel,
   Gauge,
   PlaneTakeoff,
   TriangleAlert,
@@ -63,6 +64,16 @@ export const CATEGORY_META: Record<CategoryKey, CategoryMeta> = {
     stripeClass: 'border-l-efb-magenta',
     badgeClass: 'bg-efb-magenta/10 text-efb-magenta border-efb-magenta/30',
     route: '/c/ai_developments',
+  },
+  tupras_energy: {
+    key: 'tupras_energy',
+    label: 'Tüpraş & Enerji',
+    shortLabel: 'Tüpraş',
+    icon: Fuel,
+    colorClass: 'text-efb-lime',
+    stripeClass: 'border-l-efb-lime',
+    badgeClass: 'bg-efb-lime/10 text-efb-lime border-efb-lime/30',
+    route: '/c/tupras_energy',
   },
 };
 

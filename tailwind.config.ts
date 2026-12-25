@@ -18,6 +18,7 @@ export default {
           amber: '#FFB000',
           red: '#FF4D4D',
           magenta: '#E066FF',
+          lime: '#C4D94B',
           white: '#FFFFFF',
         },
       },

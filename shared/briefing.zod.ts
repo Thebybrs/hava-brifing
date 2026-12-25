@@ -4,6 +4,7 @@ import {
   CATEGORY_KEYS,
   COMMERCIAL_SUBCATEGORIES,
   CONFIDENCE_LEVELS,
+  ENERGY_SUBCATEGORIES,
   FLIGHT_PHASES,
   INVESTIGATION_STATUSES,
   OCCURRENCE_CLASSES,
@@ -30,6 +31,7 @@ export const investigationStatusZod = z.enum(INVESTIGATION_STATUSES);
 export const pilotingSubcategoryZod = z.enum(PILOTING_SUBCATEGORIES);
 export const regulatorZod = z.enum(REGULATORS);
 export const aiSubcategoryZod = z.enum(AI_SUBCATEGORIES);
+export const energySubcategoryZod = z.enum(ENERGY_SUBCATEGORIES);
 
 // ---------- Katman 1: LLM Çıktısı ----------
 const llmBaseProps = {
@@ -86,6 +88,13 @@ export const llmAiItemZod = z.object({
   developer_impact: z.string().min(1),
 });
 
+export const llmEnergyItemZod = z.object({
+  ...llmBaseProps,
+  subcategory: energySubcategoryZod,
+  entities: z.array(z.string().min(1)).max(6),
+  planning_impact: z.string().min(1),
+});
+
 export const llmBriefingZod = z.object({
   headline: z.string().min(1).max(140),
   tldr: z.array(z.string().min(1).max(160)).min(3).max(5),
@@ -94,6 +103,8 @@ export const llmBriefingZod = z.object({
     accidents_and_incidents: z.array(llmAccidentItemZod).max(10),
     piloting_and_ops: z.array(llmPilotingItemZod).max(8),
     ai_developments: z.array(llmAiItemZod).max(8),
+    // Model bu alanı atlarsa havacılık raporu yine de yayımlanır
+    tupras_energy: z.array(llmEnergyItemZod).max(8).default([]),
   }),
 });
 
@@ -155,6 +166,14 @@ export const aiItemZod = z.object({
   ...publishedExtraProps,
 });
 
+export const energyItemZod = z.object({
+  ...publishedBaseProps,
+  subcategory: energySubcategoryZod,
+  entities: z.array(z.string().min(1)).max(6),
+  planning_impact: z.string().min(1),
+  ...publishedExtraProps,
+});
+
 export const pipelineMetaZod = z.object({
   rss_feeds_ok: z.number().int().nonnegative(),
   rss_feeds_failed: z.array(z.string()),
@@ -182,6 +201,7 @@ export const briefingZod = z.object({
     accidents_and_incidents: z.array(accidentItemZod),
     piloting_and_ops: z.array(pilotingItemZod),
     ai_developments: z.array(aiItemZod),
+    tupras_energy: z.array(energyItemZod).optional(),
   }),
   warnings: z.array(z.string()),
   meta: pipelineMetaZod,
@@ -197,6 +217,7 @@ export const manifestEntryZod = z.object({
     accidents_and_incidents: z.number().int().nonnegative(),
     piloting_and_ops: z.number().int().nonnegative(),
     ai_developments: z.number().int().nonnegative(),
+    tupras_energy: z.number().int().nonnegative().optional(),
   }),
   has_fatal_accident: z.boolean(),
   max_importance: importanceZod,

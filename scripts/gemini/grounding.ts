@@ -52,6 +52,7 @@ export async function runGroundingStage(ctx: {
         ctx.coveredTitlesByGroup.piloting,
       ),
       COVERED_AI_TITLES: formatTitlesList(ctx.coveredTitlesByGroup.ai),
+      COVERED_ENERGY_TITLES: formatTitlesList(ctx.coveredTitlesByGroup.energy),
     });
 
     const response = await generateWithRetry({

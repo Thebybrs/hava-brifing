@@ -28,7 +28,7 @@ describe('notify/message.ts & telegram/ntfy — Bildirim yükü, kırpma ve önc
     expect(payload.body).toContain(baseFixture.headline);
     expect(payload.body).toContain('• ');
     expect(payload.body).toContain(
-      'Kaza/Olay: 2 · Ticari: 1 · Pilotaj: 1 · AI: 1',
+      'Kaza/Olay: 2 · Ticari: 1 · Pilotaj: 1 · AI: 1 · Tüpraş: 0',
     );
   });
 

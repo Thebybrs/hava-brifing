@@ -56,7 +56,8 @@ export function CategoryPage() {
     );
   }
 
-  const allItems = data.categories[category];
+  const categoryItems = data.categories[category];
+  const allItems = categoryItems ?? [];
   const matchesFilter = (conf: Confidence) =>
     confidenceFilter === 'all' || conf === confidenceFilter;
 
@@ -123,9 +124,15 @@ export function CategoryPage() {
 
       {filteredCount === 0 ? (
         <EmptyState
-          title="Bu pencerede kayda değer gelişme yok"
+          title={
+            categoryItems
+              ? 'Bu pencerede kayda değer gelişme yok'
+              : 'İlk haberler sıradaki brifingle gelecek'
+          }
           description={
-            confidenceFilter === 'all'
+            !categoryItems
+              ? 'Bu rapor, sekme eklenmeden önce hazırlandı.'
+              : confidenceFilter === 'all'
               ? `${meta.label} kategorisinde bugün için kayıt bulunmuyor.`
               : 'Seçili doğruluk filtresine uyan haber bulunamadı.'
           }
@@ -141,7 +148,7 @@ export function CategoryPage() {
         </div>
       ) : (
         <div className="space-y-3">
-          {[...data.categories[category]]
+          {[...(data.categories[category] ?? [])]
             .filter((item) => matchesFilter(item.confidence))
             .sort((a, b) => b.importance - a.importance)
             .map((item) => (

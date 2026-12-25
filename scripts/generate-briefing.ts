@@ -62,6 +62,7 @@ function extractBriefingHeadlines(b: Briefing | null): string[] {
     ...b.categories.accidents_and_incidents.map((i) => i.headline),
     ...b.categories.piloting_and_ops.map((i) => i.headline),
     ...b.categories.ai_developments.map((i) => i.headline),
+    ...(b.categories.tupras_energy ?? []).map((i) => i.headline),
   ];
 }
 
@@ -73,6 +74,7 @@ function groupTitlesByFeedGroup(
     aviation: [],
     piloting: [],
     ai: [],
+    energy: [],
   };
   for (const item of items) {
     grouped[item.group].push(item.title);
@@ -307,6 +309,7 @@ export async function runFullPipeline(): Promise<void> {
             MAX_ACCIDENTS: DEFAULT_LIMITS.accidents,
             MAX_PILOTING: DEFAULT_LIMITS.piloting,
             MAX_AI: DEFAULT_LIMITS.ai,
+            MAX_ENERGY: DEFAULT_LIMITS.energy,
             PREVIOUS_HEADLINES: prevHeadlinesText,
             RSS_BLOCK: rssBlock,
             GROUNDING_BLOCK: groundingBlock,
@@ -391,11 +394,11 @@ export async function runFullPipeline(): Promise<void> {
 
   const totalPublishedItems = countPublishedItems({ categories });
 
-  // §4.6 Toplam boş içerik koruması: 4 kategorinin toplamı 0 ise dosya YAZILMAZ, exit 1
+  // §4.6 Toplam boş içerik koruması: kategorilerin toplamı 0 ise dosya YAZILMAZ, exit 1
   // (yenileme denemesinde hata değildir: aşağıdaki karşılaştırma mevcut raporu korur)
   if (totalPublishedItems === 0 && !incompleteExisting) {
     throw new Error(
-      'Toplam boş içerik koruması: 4 kategorinin tamamı boş döndü; brifing dosyası yazılmadı.',
+      'Toplam boş içerik koruması: kategorilerin tamamı boş döndü; brifing dosyası yazılmadı.',
     );
   }
 

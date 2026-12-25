@@ -33,7 +33,8 @@ export function StatusStrip({ briefing, status }: StatusStripProps) {
     briefing.categories.commercial_aviation.length +
     accidentCount +
     briefing.categories.piloting_and_ops.length +
-    briefing.categories.ai_developments.length;
+    briefing.categories.ai_developments.length +
+    (briefing.categories.tupras_energy?.length ?? 0);
 
   return (
     <div className="bg-efb-bg border-b border-efb-line">

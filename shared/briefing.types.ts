@@ -11,6 +11,7 @@ export const CATEGORY_KEYS = [
   'accidents_and_incidents',
   'piloting_and_ops',
   'ai_developments',
+  'tupras_energy',
 ] as const;
 export type CategoryKey = (typeof CATEGORY_KEYS)[number];
 
@@ -91,6 +92,18 @@ export const AI_SUBCATEGORIES = [
 ] as const;
 export type AiSubcategory = (typeof AI_SUBCATEGORIES)[number];
 
+export const ENERGY_SUBCATEGORIES = [
+  'tupras',             // Tüpraş, rafinerileri ve iştirakleri (Entek, Ditaş, Opet, Körfez Ulaştırma)
+  'crude_supply',       // ham petrol arzı, tedarik, sevkiyat
+  'refining_margins',   // crack/marj ve ürün fiyatları
+  'demand_outlook',     // arz-talep dengesi ve öngörüler (IEA, EIA, OPEC)
+  'refining_capacity',  // rafineri kapasitesi, yatırım, kapanma, duruş
+  'saf_biofuels',
+  'power_hydrogen',
+  'regulation_carbon',  // EPDK, ReFuelEU, ETS/CBAM, stok yükümlülüğü
+] as const;
+export type EnergySubcategory = (typeof ENERGY_SUBCATEGORIES)[number];
+
 // ============================================================
 // KATMAN 1 — LLM ÇIKTISI (Gemini responseSchema bunu zorlar)
 // ============================================================
@@ -155,6 +168,14 @@ export interface LlmAiItem extends LlmItemBase {
   developer_impact: string;
 }
 
+export interface LlmEnergyItem extends LlmItemBase {
+  subcategory: EnergySubcategory;
+  /** Şirket/kurum/rafineri/ürün adları ("Tüpraş", "IEA", "Brent", "ULSD") */
+  entities: string[];
+  /** Uzun vadeli rafineri planlamasına etki: arz-talep, marj, kapasite, yatırım (1–2 cümle) */
+  planning_impact: string;
+}
+
 export interface LlmBriefing {
   /** Günün manşeti, Türkçe, ≤ 120 karakter */
   headline: string;
@@ -165,6 +186,7 @@ export interface LlmBriefing {
     accidents_and_incidents: LlmAccidentItem[];     // 0–10
     piloting_and_ops: LlmPilotingItem[];            // 0–8
     ai_developments: LlmAiItem[];                   // 0–8
+    tupras_energy: LlmEnergyItem[];                 // 0–8
   };
 }
 
@@ -189,6 +211,7 @@ export type CommercialItem = Published<LlmCommercialItem>;
 export type AccidentItem = Published<LlmAccidentItem>;
 export type PilotingItem = Published<LlmPilotingItem>;
 export type AiItem = Published<LlmAiItem>;
+export type EnergyItem = Published<LlmEnergyItem>;
 
 export interface PipelineMeta {
   rss_feeds_ok: number;
@@ -215,6 +238,8 @@ export interface Briefing {
     accidents_and_incidents: AccidentItem[];
     piloting_and_ops: PilotingItem[];
     ai_developments: AiItem[];
+    /** Bu kategori eklenmeden önce yayımlanan raporlarda alan yoktur */
+    tupras_energy?: EnergyItem[];
   };
   warnings: string[];               // "FlightGlobal RSS alınamadı" vb.
   meta: PipelineMeta;
@@ -227,7 +252,10 @@ export interface ManifestEntry {
   date: string;                     // "2026-10-23"
   path: string;                     // "2026-10-23.json" (index.json'a göre göreli)
   headline: string;
-  counts: Record<CategoryKey, number>;
+  /** Rapor yayımlandığında var olmayan kategorinin sayacı yoktur */
+  counts: Record<Exclude<CategoryKey, 'tupras_energy'>, number> & {
+    tupras_energy?: number;
+  };
   has_fatal_accident: boolean;
   max_importance: Importance;
   generated_at: string;
