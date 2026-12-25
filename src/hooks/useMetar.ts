@@ -1,16 +1,15 @@
 // src/hooks/useMetar.ts — Canlı METAR verisi çekme, önbellekleme ve otomatik yenileme kancası
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { parseMetar } from '@/lib/metar';
+import {
+  extractMetarLine,
+  parseMetar,
+  readCachedMetar,
+  writeCachedMetar,
+} from '@/lib/metar';
 import type { MetarData } from '@/types/metar';
 
-const CACHE_KEY_PREFIX = 'efb_metar_';
 const DEFAULT_REFRESH_INTERVAL_MS = 5 * 60 * 1000; // 5 dakika
-
-interface CachedPayload {
-  raw: string;
-  fetchedAt: number;
-}
 
 export interface UseMetarOptions {
   icao?: string;
@@ -43,21 +42,11 @@ export function useMetar({
   // 1. Önbellekten okuma (Mount esnasında)
   useEffect(() => {
     isMountedRef.current = true;
-    try {
-      const cachedStr = localStorage.getItem(`${CACHE_KEY_PREFIX}${icao}`);
-      if (cachedStr) {
-        const parsed: CachedPayload = JSON.parse(cachedStr);
-        if (parsed.raw) {
-          const metarObj = parseMetar(parsed.raw);
-          setData(metarObj);
-          setRaw(parsed.raw);
-          setLastUpdated(new Date(parsed.fetchedAt));
-          setIsCached(true);
-        }
-      }
-    } catch {
-      // Önbellek hatası yutulur
-    }
+    const cached = readCachedMetar(icao);
+    setData(cached?.metar ?? null);
+    setRaw(cached?.metar.raw ?? null);
+    setLastUpdated(cached ? new Date(cached.fetchedAt) : null);
+    setIsCached(cached !== null);
 
     return () => {
       isMountedRef.current = false;
@@ -68,6 +57,7 @@ export function useMetar({
   const fetchMetarData = useCallback(async () => {
     if (!navigator.onLine) {
       setIsCached(true);
+      setError('İnternet bağlantısı yok, METAR verisi alınamadı.');
       return;
     }
 
@@ -94,11 +84,8 @@ export function useMetar({
         clearTimeout(timeoutId);
 
         if (res.ok) {
-          const text = (await res.text()).trim();
-          if (text && text.includes(icao)) {
-            fetchedRaw = text;
-            break;
-          }
+          fetchedRaw = extractMetarLine(await res.text(), icao);
+          if (fetchedRaw) break;
         }
       } catch (err) {
         fetchError = err as Error;
@@ -109,42 +96,31 @@ export function useMetar({
 
     if (fetchedRaw) {
       try {
-        const parsedObj = parseMetar(fetchedRaw);
+        const now = new Date();
+        const parsedObj = parseMetar(fetchedRaw, icao, now);
         setData(parsedObj);
         setRaw(fetchedRaw);
-        const now = new Date();
         setLastUpdated(now);
         setIsCached(false);
         setError(null);
 
         // Önbelleğe kaydet
-        try {
-          const payload: CachedPayload = {
-            raw: fetchedRaw,
-            fetchedAt: now.getTime(),
-          };
-          localStorage.setItem(
-            `${CACHE_KEY_PREFIX}${icao}`,
-            JSON.stringify(payload),
-          );
-        } catch {
-          // localStorage dolu veya kısıtlı olabilir
-        }
+        writeCachedMetar(icao, fetchedRaw, now.getTime());
       } catch (err) {
         setError('METAR verisi çözümlenemedi.');
       }
     } else {
-      if (!data) {
-        setError(
-          fetchError?.name === 'AbortError'
-            ? 'Bağlantı zaman aşımına uğradı.'
-            : 'METAR verisi alınamadı.',
-        );
-      }
+      // Ekrandaki rapor (varsa) artık canlı değil
+      setIsCached(true);
+      setError(
+        fetchError?.name === 'AbortError'
+          ? 'Bağlantı zaman aşımına uğradı, METAR verisi alınamadı.'
+          : 'METAR verisi alınamadı.',
+      );
     }
 
     setIsLoading(false);
-  }, [icao, data]);
+  }, [icao]);
 
   // 3. İlk yükleme & periyodik yenileme
   useEffect(() => {
@@ -172,7 +148,7 @@ export function useMetar({
     isLoading,
     error,
     lastUpdated,
-    isCached,
+    isCached: isCached && data !== null,
     refetch: fetchMetarData,
   };
 }

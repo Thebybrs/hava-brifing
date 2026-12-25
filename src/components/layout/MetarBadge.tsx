@@ -246,6 +246,8 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
   };
 
   const flightCat = data?.flightCategory;
+  const observedAge = data?.time ? relativeTime(data.time.isoDate) : null;
+  const isUnavailable = !data && !isLoading && error !== null;
 
   // Mini kutu rüzgar özeti
   const miniWind = data?.wind
@@ -267,7 +269,13 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
         onClick={handleToggle}
         aria-expanded={isOpen}
         aria-haspopup="dialog"
-        title="İstanbul Havalimanı (LTFM) Canlı METAR — Detaylar için tıklayın"
+        title={
+          isUnavailable
+            ? `${icao} METAR verisi alınamadı — Detaylar için tıklayın`
+            : isCached
+              ? `${icao} önbellekteki METAR, canlı değil (gözlem: ${observedAge ?? 'zamanı bilinmiyor'}) — Detaylar için tıklayın`
+              : `${icao} Canlı METAR — Detaylar için tıklayın`
+        }
         className={`flex items-center gap-1 sm:gap-1.5 px-1.5 sm:px-2 py-1 rounded bg-efb-bg border font-mono text-[10px] sm:text-[11px] text-efb-white transition-all cursor-pointer select-none group focus:outline-none focus:ring-1 focus:ring-efb-cyan shrink-0 ${
           isOpen
             ? 'border-efb-cyan bg-efb-panel2 text-efb-cyan'
@@ -279,7 +287,9 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
           className={`w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full shrink-0 transition-colors ${
             isLoading && !data
               ? 'bg-efb-muted animate-ping'
-              : flightCat?.dotClass || 'bg-efb-green'
+              : isCached || !flightCat
+                ? 'bg-efb-amber'
+                : flightCat.dotClass
           }`}
         />
 
@@ -298,6 +308,9 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
 
             {/* Geniş Ekranlar (Rüzgar + Sıcaklık + Kategori Rozeti) */}
             <span className="hidden sm:inline-flex items-center gap-1.5 text-efb-muted">
+              {isCached && observedAge && (
+                <span className="text-efb-amber">{observedAge}</span>
+              )}
               {miniWind && <span>{miniWind}</span>}
               {miniTemp && (
                 <span className="text-efb-text font-medium">{miniTemp}C</span>
@@ -311,10 +324,10 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
               )}
             </span>
           </>
-        ) : isLoading ? (
-          <span className="text-efb-muted text-[10px] animate-pulse">...</span>
+        ) : isUnavailable ? (
+          <span className="text-efb-amber text-[10px]">VERİ YOK</span>
         ) : (
-          <span className="text-efb-amber text-[10px]">METAR</span>
+          <span className="text-efb-muted text-[10px] animate-pulse">...</span>
         )}
       </button>
 
@@ -578,12 +591,14 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
             <div>
               {isCached ? (
                 <span className="text-efb-amber">
-                  ● Çevrimdışı (Önbellek)
+                  ● Önbellek, canlı değil — Gözlem: {observedAge ?? '—'}
                 </span>
               ) : lastUpdated ? (
                 <span>
                   ● Güncellendi: {relativeTime(lastUpdated.toISOString())}
                 </span>
+              ) : isUnavailable ? (
+                <span className="text-efb-amber">● Veri alınamadı</span>
               ) : (
                 <span>● NOAA / VATSIM</span>
               )}
