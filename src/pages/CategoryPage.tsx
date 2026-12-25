@@ -2,6 +2,8 @@
 
 import { useState } from 'react';
 import { useParams } from 'react-router-dom';
+import cockpitImage from '@/assets/empty/kokpit.webp';
+import refineryImage from '@/assets/empty/rafineri.webp';
 import { AccidentCard } from '@/components/briefing/AccidentCard';
 import { NewsCard } from '@/components/briefing/NewsCard';
 import { EmptyState } from '@/components/ui/EmptyState';
@@ -11,7 +13,7 @@ import { Skeleton } from '@/components/ui/Skeleton';
 import { useBriefing } from '@/hooks/useBriefing';
 import { CATEGORY_META, isCategoryKey } from '@/lib/category-meta';
 import { formatDateLong } from '@/lib/format';
-import type { Confidence } from '@/types/briefing';
+import type { CategoryKey, Confidence } from '@/types/briefing';
 
 type ConfidenceFilter = 'all' | Confidence;
 
@@ -21,6 +23,12 @@ const FILTER_CHIPS: readonly { value: ConfidenceFilter; label: string }[] = [
   { value: 'preliminary', label: 'Ön bilgi' },
   { value: 'unverified', label: 'Doğrulanmadı' },
 ];
+
+/** Haber olmayan günlerde boş sekmeyi dolduran çizimler */
+const EMPTY_IMAGES: Partial<Record<CategoryKey, string>> = {
+  piloting_and_ops: cockpitImage,
+  tupras_energy: refineryImage,
+};
 
 export function CategoryPage() {
   const { category } = useParams<{ category: string }>();
@@ -124,6 +132,7 @@ export function CategoryPage() {
 
       {filteredCount === 0 ? (
         <EmptyState
+          image={allItems.length === 0 ? EMPTY_IMAGES[category] : undefined}
           title={
             categoryItems
               ? 'Bu pencerede kayda değer gelişme yok'

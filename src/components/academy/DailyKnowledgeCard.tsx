@@ -15,11 +15,13 @@ import {
 import { useState } from 'react';
 import { DataField } from '@/components/ui/DataField';
 import { Panel } from '@/components/ui/Panel';
+import { AIRCRAFT_IMAGES } from '@/data/aircraft-images';
 import {
   getKnowledgeCardByIndex,
   getTodayKnowledgeCardIndex,
   getTotalKnowledgeCardsCount,
 } from '@/lib/cadet';
+import { KnowledgeDiagram } from './KnowledgeDiagram';
 
 export function DailyKnowledgeCard() {
   const todayIdx = getTodayKnowledgeCardIndex();
@@ -29,6 +31,7 @@ export function DailyKnowledgeCard() {
   const total = getTotalKnowledgeCardsCount();
   const card = getKnowledgeCardByIndex(currentIndex);
   const isToday = currentIndex === todayIdx;
+  const aircraftImage = AIRCRAFT_IMAGES[card.id];
 
   const handlePrev = () => {
     setShowAnswer(false);
@@ -124,6 +127,20 @@ export function DailyKnowledgeCard() {
       {/* ================= 1. TÜR: UÇAK TANIMA KARTI (AIRCRAFT SPEC) ================= */}
       {card.aircraftSpec && (
         <div className="space-y-3">
+          {aircraftImage && (
+            <figure>
+              <img
+                src={aircraftImage}
+                alt={`${card.title} uçağının yandan temsili çizimi`}
+                width={1200}
+                height={360}
+                className="block w-full h-auto"
+              />
+              <figcaption className="text-right font-mono text-micro text-efb-muted">
+                Temsili çizim
+              </figcaption>
+            </figure>
+          )}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
             <DataField label="MOTOR MODELİ" value={card.aircraftSpec.engineModel} />
             <DataField label="KOLTUK DÜZENİ" value={card.aircraftSpec.seatingCapacity} />
@@ -156,6 +173,7 @@ export function DailyKnowledgeCard() {
       {/* ================= 2. TÜR: MÜLAKAT TERİM KARTI (AVIATION TERM) ================= */}
       {card.aviationTerm && (
         <div className="space-y-2.5">
+          {card.diagram && <KnowledgeDiagram name={card.diagram} />}
           <div className="bg-efb-bg/70 border border-efb-line rounded p-2.5 space-y-1">
             <div className="font-mono text-label uppercase tracking-wider text-efb-muted flex items-center gap-1.5">
               <BookOpen className="w-3 h-3 text-efb-green" aria-hidden="true" />
@@ -226,6 +244,7 @@ export function DailyKnowledgeCard() {
                   🎯 PROFESYONEL TEKNİK AÇIKLAMA
                 </div>
                 <p className="text-xs text-efb-white leading-relaxed">{card.technicalQa.detailedAnswer}</p>
+                {card.diagram && <KnowledgeDiagram name={card.diagram} />}
               </div>
             )}
           </div>

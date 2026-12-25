@@ -30,6 +30,13 @@ export interface TechnicalQaDetails {
   category: 'Aerodinamik' | 'Uçak Sistemleri' | 'Meteoroloji' | 'Uçuş Prensipleri';
 }
 
+/** Karta eşlik eden şema (KnowledgeDiagram) */
+export type KnowledgeDiagramKey =
+  | 'altimetry'
+  | 'takeoff_speeds'
+  | 'stabilized_approach'
+  | 'swept_wing';
+
 export interface CadetKnowledgeCard {
   id: string;
   type: KnowledgeType;
@@ -40,6 +47,7 @@ export interface CadetKnowledgeCard {
   aircraftSpec?: AircraftSpecDetails;
   aviationTerm?: AviationTermDetails;
   technicalQa?: TechnicalQaDetails;
+  diagram?: KnowledgeDiagramKey;
 }
 
 export const CADET_KNOWLEDGE_CARDS: CadetKnowledgeCard[] = [
@@ -153,6 +161,7 @@ export const CADET_KNOWLEDGE_CARDS: CadetKnowledgeCard[] = [
   // =================== 2. MÜLAKAT TERİMLERİ (TERMS) ===================
   {
     id: 'term_qnh_qfe_qne',
+    diagram: 'altimetry',
     type: 'aviation_term',
     title: 'QNH vs QFE vs QNE',
     subtitle: 'Altimetre Basınç Referansları',
@@ -167,6 +176,7 @@ export const CADET_KNOWLEDGE_CARDS: CadetKnowledgeCard[] = [
   },
   {
     id: 'term_v_speeds',
+    diagram: 'takeoff_speeds',
     type: 'aviation_term',
     title: 'V1 - VR - V2 - VREF Hızları',
     subtitle: 'Kalkış ve İniş Kritik Hız Tanımları',
@@ -223,6 +233,7 @@ export const CADET_KNOWLEDGE_CARDS: CadetKnowledgeCard[] = [
   },
   {
     id: 'term_stabilized_approach',
+    diagram: 'stabilized_approach',
     type: 'aviation_term',
     title: 'Stabilize Yaklaşma Kriterleri',
     subtitle: '1000 ft AAL Kapısı ve Pas Geçme Zorunluluğu',
@@ -239,6 +250,7 @@ export const CADET_KNOWLEDGE_CARDS: CadetKnowledgeCard[] = [
   // =================== 3. TEKNİK MÜLAKAT SORULARI ===================
   {
     id: 'qa_swept_wing',
+    diagram: 'swept_wing',
     type: 'technical_qa',
     title: 'Neden Ok Açılı (Swept-back) Kanat Kullanılır?',
     subtitle: 'Yüksek Hızlı Uçuş Aerodinamiği',
