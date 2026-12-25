@@ -152,6 +152,12 @@ export function normalizeItem(
   } ${rawContentCandidate}`;
 
   if (feed.filter) {
+    if (
+      feed.filter.excludeTitleRegex &&
+      new RegExp(feed.filter.excludeTitleRegex, 'i').test(cleanTitle)
+    ) {
+      return null;
+    }
     if (feed.filter.includeRegex) {
       const re = new RegExp(feed.filter.includeRegex, 'i');
       if (

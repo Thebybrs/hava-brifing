@@ -21,7 +21,7 @@ Airbus FlySmart / Jeppesen FD Pro **Electronic Flight Bag (EFB)** koyu kokpit es
 
 ## ⚙️ Nasıl Çalışır?
 
-1. **Veri Toplama (RSS):** Her sabah 08:00 TRT'de GitHub Actions uyanır; *The Aviation Herald*, *Aviation Safety Network*, *Simple Flying*, *FlightGlobal*, *EASA*, *TechCrunch AI*, *OpenAI*, *Anthropic* ve *Google AI* kaynaklarından son 24 saatin haberlerini çeker.
+1. **Veri Toplama (RSS):** Her sabah 08:00 TRT'de GitHub Actions uyanır; *The Aviation Herald*, *Aviation Safety Network*, *Simple Flying*, *FlightGlobal*, *EASA*, *FAA (Federal Register)*, *Boldmethod*, *AOPA*, *AVweb*, *Flight Safety Australia*, *TechCrunch AI*, *OpenAI*, *Anthropic* ve *Google AI* kaynaklarından son 24 saatin haberlerini çeker.
 2. **Yapay Zeka Sentezi (Gemini):** Haberler Google Gemini modeline gönderilir; havacılık terminolojisi (`METAR`, `NOTAM`, `SOP`, `CRM`, `TCAS RA`, `AD/SIB`) korunarak Türkçe özetlenir ve şema doğrulamasından (`zod`) geçirilir.
 3. **Sıfır Maliyetli Yayın:** Üretilen rapor `public/data/briefings/YYYY-MM-DD.json` olarak repoya kaydedilir, `index.json` güncellenir ve site otomatik olarak **GitHub Pages** (veya **Vercel**) üzerinde yayınlanır.
 4. **Anlık Bildirim:** Rapor yayınlandığı anda telefonunuzdaki **ntfy** (veya **Telegram**) uygulamasına günün manşeti ve özet maddeleri bildirim olarak düşer.
