@@ -26,7 +26,7 @@ export function UpdateToast() {
             <div className="font-mono text-xs font-bold text-efb-white">
               Yeni sürüm hazır
             </div>
-            <div className="text-[11px] text-efb-muted truncate">
+            <div className="text-label text-efb-muted truncate">
               Uygulamayı güncellemek için yenileyin
             </div>
           </div>

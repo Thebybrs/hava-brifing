@@ -18,7 +18,7 @@ export function TagList({ tags, className = '' }: TagListProps) {
       {tags.map((tag) => (
         <span
           key={tag}
-          className="px-1.5 py-0.5 rounded bg-efb-bg/80 border border-efb-line font-mono text-[10px] text-efb-muted tracking-wide"
+          className="px-1.5 py-0.5 rounded bg-efb-bg/80 border border-efb-line font-mono text-label text-efb-muted tracking-wide"
         >
           #{tag}
         </span>

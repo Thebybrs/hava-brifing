@@ -26,7 +26,7 @@ export function HeadlinePanel({
         className="p-4 sm:p-5 space-y-4"
       >
         {/* Üst bilgi şeridi */}
-        <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono uppercase tracking-widest">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-label font-mono uppercase tracking-widest">
           <span className="inline-flex items-center gap-1.5 text-efb-text font-semibold">
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
             <span>{badgeLabel}</span>
@@ -44,13 +44,13 @@ export function HeadlinePanel({
         {/* TL;DR Özet Maddeleri */}
         {briefing.tldr.length > 0 && (
           <div className="border-t border-efb-line pt-3 space-y-2">
-            <div className="font-mono text-[10px] uppercase tracking-widest text-efb-muted">
+            <div className="font-mono text-label uppercase tracking-widest text-efb-muted">
               YÖNETİCİ ÖZETİ // TL;DR
             </div>
             <ul className="space-y-2 text-sm text-efb-text">
               {briefing.tldr.map((bullet, idx) => (
                 <li key={idx} className="flex items-start gap-2.5">
-                  <span className="font-mono text-[11px] font-bold text-efb-muted bg-efb-panel2 border border-efb-line rounded px-1.5 py-0.2 mt-0.5 shrink-0">
+                  <span className="font-mono text-label font-bold text-efb-muted bg-efb-panel2 border border-efb-line rounded px-1.5 py-0.2 mt-0.5 shrink-0">
                     {String(idx + 1).padStart(2, '0')}
                   </span>
                   <span className="leading-relaxed break-words">{bullet}</span>
@@ -79,7 +79,7 @@ export function HeadlinePanel({
         </div>
 
         {briefing.meta.grounding_used && (
-          <div className="inline-flex items-center gap-1.5 px-2 py-1 rounded bg-efb-green/10 border border-efb-green/30 font-mono text-[10px] text-efb-green">
+          <div className="inline-flex items-center gap-1.5 px-2 py-1 rounded bg-efb-green/10 border border-efb-green/30 font-mono text-label text-efb-green">
             <Globe className="w-3 h-3" aria-hidden="true" />
             <span>
               GOOGLE WEB GROUNDING AKTİF ({briefing.meta.grounding_queries.length}{' '}

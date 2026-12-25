@@ -30,7 +30,7 @@ export function DataField({
     <div
       className={`bg-efb-bg/60 border border-efb-line/80 rounded px-2.5 py-1.5 ${className}`.trim()}
     >
-      <div className="text-[10px] uppercase tracking-widest text-efb-muted leading-tight">
+      <div className="text-label uppercase tracking-widest text-efb-muted leading-tight">
         {label}
       </div>
       <div

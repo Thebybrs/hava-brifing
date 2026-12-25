@@ -55,7 +55,7 @@ export function DailyKnowledgeCard() {
             Pilot Akademi // Günün Havacılık Bilgisi
           </span>
           {isToday && (
-            <span className="px-1.5 py-0.2 rounded bg-efb-panel2 border border-efb-line text-[9px] font-mono font-bold text-efb-text uppercase">
+            <span className="px-1.5 py-0.2 rounded bg-efb-panel2 border border-efb-line text-micro font-mono font-bold text-efb-text uppercase">
               Bugün
             </span>
           )}
@@ -63,7 +63,7 @@ export function DailyKnowledgeCard() {
 
         {/* Gezinme Kontrolleri (<, >, Bugün, Sayaç) */}
         <div className="flex items-center gap-1.5 font-mono text-xs">
-          <span className="text-efb-muted text-[11px]">
+          <span className="text-efb-muted text-label">
             {currentIndex + 1} / {total}
           </span>
           <div className="flex items-center rounded border border-efb-line bg-efb-bg/80 p-0.5">
@@ -80,7 +80,7 @@ export function DailyKnowledgeCard() {
                 type="button"
                 onClick={handleResetToday}
                 title="Bugünün Kartına Dön"
-                className="px-1.5 py-0.5 text-[10px] text-efb-cyan hover:underline font-bold"
+                className="px-1.5 py-0.5 text-label text-efb-cyan hover:underline font-bold"
               >
                 <RotateCcw className="w-3 h-3 inline mr-0.5" aria-hidden="true" />
                 Bugün
@@ -102,7 +102,7 @@ export function DailyKnowledgeCard() {
       <div className="space-y-1">
         <div className="flex items-center gap-2">
           <span
-            className={`px-2 py-0.5 rounded border text-[10px] font-mono font-bold uppercase tracking-wider ${
+            className={`px-2 py-0.5 rounded border text-label font-mono font-bold uppercase tracking-wider ${
               card.badgeColor === 'cyan'
                 ? 'bg-efb-blue/15 text-efb-blue border-efb-blue/40'
                 : card.badgeColor === 'amber'
@@ -136,7 +136,7 @@ export function DailyKnowledgeCard() {
           </div>
 
           <div className="bg-efb-bg/60 border border-efb-line rounded p-2.5 space-y-1">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-efb-muted flex items-center gap-1.5">
+            <div className="font-mono text-label uppercase tracking-wider text-efb-muted flex items-center gap-1.5">
               <Plane className="w-3 h-3 text-efb-muted" aria-hidden="true" />
               <span>THY FİLOSUNDAKİ GÖREVİ</span>
             </div>
@@ -144,7 +144,7 @@ export function DailyKnowledgeCard() {
           </div>
 
           <div className="bg-efb-panel2 border border-efb-line rounded p-2.5 space-y-1">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-efb-muted font-bold flex items-center gap-1.5">
+            <div className="font-mono text-label uppercase tracking-wider text-efb-muted font-bold flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5 text-efb-muted" aria-hidden="true" />
               <span>MÜLAKAT TÜYOSU & TEKNİK ÖZELLİK</span>
             </div>
@@ -157,7 +157,7 @@ export function DailyKnowledgeCard() {
       {card.aviationTerm && (
         <div className="space-y-2.5">
           <div className="bg-efb-bg/70 border border-efb-line rounded p-2.5 space-y-1">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-efb-muted flex items-center gap-1.5">
+            <div className="font-mono text-label uppercase tracking-wider text-efb-muted flex items-center gap-1.5">
               <BookOpen className="w-3 h-3 text-efb-green" aria-hidden="true" />
               <span>TANIM</span>
             </div>
@@ -165,7 +165,7 @@ export function DailyKnowledgeCard() {
           </div>
 
           <div className="bg-efb-green/10 border border-efb-green/35 rounded p-2.5 space-y-1">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-efb-green font-bold flex items-center gap-1.5">
+            <div className="font-mono text-label uppercase tracking-wider text-efb-green font-bold flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
               <span>KAPTAN PİLOTA VERİLECEK MÜLAKAT CEVABI</span>
             </div>
@@ -176,7 +176,7 @@ export function DailyKnowledgeCard() {
 
           <div className="px-2.5 py-1.5 rounded bg-efb-amber/10 border border-efb-amber/30 text-xs flex items-start gap-2">
             <Lightbulb className="w-3.5 h-3.5 text-efb-amber mt-0.5 shrink-0" aria-hidden="true" />
-            <p className="text-[11px] text-efb-muted leading-relaxed">
+            <p className="text-label text-efb-muted leading-relaxed">
               <strong className="text-efb-amber font-semibold">Sık Yapılan Hata: </strong>
               {card.aviationTerm.commonMistake}
             </p>
@@ -188,14 +188,14 @@ export function DailyKnowledgeCard() {
       {card.technicalQa && (
         <div className="space-y-3">
           <div className="bg-efb-magenta/5 border border-efb-magenta/30 rounded p-3 space-y-2">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-efb-magenta font-bold flex items-center gap-1.5">
+            <div className="font-mono text-label uppercase tracking-wider text-efb-magenta font-bold flex items-center gap-1.5">
               <Lightbulb className="w-3.5 h-3.5" aria-hidden="true" />
               <span>MÜLAKAT TEKNİK SORUSU ({card.technicalQa.category})</span>
             </div>
             <p className="text-sm font-medium text-efb-white leading-relaxed">
               {card.technicalQa.question}
             </p>
-            <div className="text-[11px] text-efb-muted font-mono italic">
+            <div className="text-label text-efb-muted font-mono italic">
               İpucu: {card.technicalQa.hint}
             </div>
           </div>
@@ -222,7 +222,7 @@ export function DailyKnowledgeCard() {
 
             {showAnswer && (
               <div className="mt-2.5 p-3 rounded bg-efb-bg/80 border border-efb-magenta/40 text-xs text-efb-text leading-relaxed space-y-1.5 animate-fade-in">
-                <div className="font-mono text-[10px] uppercase tracking-wider text-efb-magenta font-bold">
+                <div className="font-mono text-label uppercase tracking-wider text-efb-magenta font-bold">
                   🎯 PROFESYONEL TEKNİK AÇIKLAMA
                 </div>
                 <p className="text-xs text-efb-white leading-relaxed">{card.technicalQa.detailedAnswer}</p>

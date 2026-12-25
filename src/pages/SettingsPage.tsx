@@ -17,6 +17,7 @@ import { useBriefingIndex } from '@/hooks/useBriefingIndex';
 import { usePwaInstall } from '@/hooks/usePwaInstall';
 import { formatTrt, formatZulu } from '@/lib/format';
 import {
+  applyFontScale,
   clearReadItems,
   getReadItemIds,
   getUserSettings,
@@ -45,10 +46,7 @@ export function SettingsPage() {
   const handleFontScaleChange = (next: FontScaleSetting) => {
     setFontScale(next);
     saveUserSettings({ fontScale: next });
-    if (typeof document !== 'undefined') {
-      document.documentElement.style.fontSize =
-        next === 'large' ? '17px' : '16px';
-    }
+    applyFontScale(next);
   };
 
   const handleClearCaches = async () => {
@@ -104,7 +102,7 @@ export function SettingsPage() {
             <div className="text-xs font-medium text-efb-white">
               Kokpit Yazı Ölçeği
             </div>
-            <div className="text-[11px] text-efb-muted">
+            <div className="text-label text-efb-muted">
               Okuma ergonomisi için temel metin boyutunu ayarlayın
             </div>
           </div>
@@ -222,7 +220,7 @@ export function SettingsPage() {
             </h2>
           </div>
           {latestBriefing && (
-            <span className="font-mono text-[11px] text-efb-muted">
+            <span className="font-mono text-label text-efb-muted">
               SÜRE: {(latestBriefing.meta.duration_ms / 1000).toFixed(1)} sn
             </span>
           )}
@@ -254,13 +252,13 @@ export function SettingsPage() {
 
             {latestBriefing.warnings.length > 0 ? (
               <div className="bg-efb-amber/10 border border-efb-amber/30 rounded p-2.5 space-y-1">
-                <div className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-efb-amber font-semibold">
+                <div className="inline-flex items-center gap-1.5 font-mono text-label uppercase tracking-wider text-efb-amber font-semibold">
                   <AlertTriangle className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>
                     VERİ HATTI NOTLARI ({latestBriefing.warnings.length})
                   </span>
                 </div>
-                <ul className="space-y-0.5 font-mono text-[11px] text-efb-muted">
+                <ul className="space-y-0.5 font-mono text-label text-efb-muted">
                   {latestBriefing.warnings.map((w, i) => (
                     <li key={i} className="break-words">
                       • {w}
@@ -269,7 +267,7 @@ export function SettingsPage() {
                 </ul>
               </div>
             ) : (
-              <div className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded bg-efb-green/10 border border-efb-green/30 font-mono text-[11px] text-efb-green">
+              <div className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded bg-efb-green/10 border border-efb-green/30 font-mono text-label text-efb-green">
                 <CheckCircle2 className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                 <span>
                   Son üretimde teknik uyarı kaydı yok — tüm aktif veri kaynakları

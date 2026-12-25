@@ -70,7 +70,7 @@ export function BottomNav() {
               }
             >
               <Icon className="w-4 h-4" />
-              <span className="text-[10px] font-mono uppercase tracking-wider">
+              <span className="text-label font-mono uppercase tracking-wider">
                 {item.label}
               </span>
             </NavLink>

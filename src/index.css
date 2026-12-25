@@ -14,11 +14,22 @@
     color-scheme: dark;
   }
 
+  html {
+    font-size: 16px;
+  }
+
+  html[data-font-scale='large'] {
+    font-size: 18px;
+  }
+
   html,
   body {
     @apply bg-efb-bg text-efb-text font-sans antialiased selection:bg-efb-cyan/25 selection:text-efb-white;
-    font-size: 15px;
     line-height: 1.5;
+  }
+
+  body {
+    @apply text-body;
   }
 }
 

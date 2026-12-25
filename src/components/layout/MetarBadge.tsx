@@ -276,7 +276,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
               ? `${icao} önbellekteki METAR, canlı değil (gözlem: ${observedAge ?? 'zamanı bilinmiyor'}) — Detaylar için tıklayın`
               : `${icao} Canlı METAR — Detaylar için tıklayın`
         }
-        className={`flex items-center gap-1 sm:gap-1.5 px-1.5 sm:px-2 py-1 rounded bg-efb-bg border font-mono text-[10px] sm:text-[11px] text-efb-white transition-all cursor-pointer select-none group focus:outline-none focus:ring-1 focus:ring-efb-cyan shrink-0 ${
+        className={`flex items-center gap-1 sm:gap-1.5 px-1.5 sm:px-2 py-1 rounded bg-efb-bg border font-mono text-label text-efb-white transition-all cursor-pointer select-none group focus:outline-none focus:ring-1 focus:ring-efb-cyan shrink-0 ${
           isOpen
             ? 'border-efb-cyan bg-efb-panel2 text-efb-cyan'
             : 'border-efb-line hover:border-efb-cyan/60 hover:bg-efb-panel2'
@@ -302,7 +302,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
         {data ? (
           <>
             {/* Küçük Ekranlar (Yalnızca Sıcaklık veya Kategori) */}
-            <span className="text-efb-text sm:hidden font-medium text-[10px]">
+            <span className="text-efb-text sm:hidden font-medium text-label">
               {miniTemp ?? flightCat?.category}
             </span>
 
@@ -317,7 +317,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
               )}
               {flightCat && (
                 <span
-                  className={`px-1 py-0.5 rounded text-[9px] font-bold leading-none ${flightCat.badgeClass}`}
+                  className={`px-1 py-0.5 rounded text-micro font-bold leading-none ${flightCat.badgeClass}`}
                 >
                   {flightCat.category}
                 </span>
@@ -325,9 +325,9 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
             </span>
           </>
         ) : isUnavailable ? (
-          <span className="text-efb-amber text-[10px]">VERİ YOK</span>
+          <span className="text-efb-amber text-label">VERİ YOK</span>
         ) : (
-          <span className="text-efb-muted text-[10px] animate-pulse">...</span>
+          <span className="text-efb-muted text-label animate-pulse">...</span>
         )}
       </button>
 
@@ -399,13 +399,13 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
                   </span>
                   {flightCat && (
                     <span
-                      className={`px-1.5 py-0.5 rounded text-[10px] font-bold ${flightCat.badgeClass}`}
+                      className={`px-1.5 py-0.5 rounded text-label font-bold ${flightCat.badgeClass}`}
                     >
                       {flightCat.nameTr}
                     </span>
                   )}
                 </div>
-                <div className="text-[11px] text-efb-muted font-sans mt-0.5 truncate">
+                <div className="text-label text-efb-muted font-sans mt-0.5 truncate">
                   {data?.airportName || 'İstanbul Havalimanı'}
                 </div>
               </div>
@@ -437,7 +437,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
 
           {/* Ham METAR Satırı */}
           <div className="space-y-1">
-            <div className="flex items-center justify-between text-[10px] tracking-wider text-efb-muted uppercase">
+            <div className="flex items-center justify-between text-label tracking-wider text-efb-muted uppercase">
               <span>Ham METAR</span>
               {raw && (
                 <button
@@ -459,7 +459,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
                 </button>
               )}
             </div>
-            <div className="bg-efb-bg/95 border border-efb-line rounded p-2 text-[11px] text-efb-text select-all break-words leading-relaxed max-h-24 overflow-y-auto">
+            <div className="bg-efb-bg/95 border border-efb-line rounded p-2 text-label text-efb-text select-all break-words leading-relaxed max-h-24 overflow-y-auto">
               {raw || (error ? error : 'METAR verisi yükleniyor...')}
             </div>
           </div>
@@ -469,7 +469,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
             <div className="grid grid-cols-2 gap-2 text-xs">
               {/* Rüzgar */}
               <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2">
-                <div className="flex items-center gap-1 text-[10px] uppercase tracking-wider text-efb-muted">
+                <div className="flex items-center gap-1 text-label uppercase tracking-wider text-efb-muted">
                   <Wind className="w-3 h-3 text-efb-muted" />
                   <span>Rüzgar</span>
                 </div>
@@ -480,7 +480,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
 
               {/* Görüş */}
               <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2">
-                <div className="flex items-center gap-1 text-[10px] uppercase tracking-wider text-efb-muted">
+                <div className="flex items-center gap-1 text-label uppercase tracking-wider text-efb-muted">
                   <Eye className="w-3 h-3 text-efb-muted" />
                   <span>Görüş</span>
                 </div>
@@ -491,7 +491,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
 
               {/* Sıcaklık & İşba */}
               <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2">
-                <div className="flex items-center gap-1 text-[10px] uppercase tracking-wider text-efb-muted">
+                <div className="flex items-center gap-1 text-label uppercase tracking-wider text-efb-muted">
                   <Thermometer className="w-3 h-3 text-efb-muted" />
                   <span>Sıcaklık / İşba</span>
                 </div>
@@ -499,7 +499,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
                   {data.temperature ? (
                     <span>
                       {data.temperature.celsius}°C
-                      <span className="text-efb-muted font-normal text-[11px] ml-1">
+                      <span className="text-efb-muted font-normal text-label ml-1">
                         (İşba: {data.temperature.dewpointCelsius ?? '—'}°C)
                       </span>
                     </span>
@@ -511,7 +511,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
 
               {/* Basınç / QNH */}
               <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2">
-                <div className="flex items-center gap-1 text-[10px] uppercase tracking-wider text-efb-muted">
+                <div className="flex items-center gap-1 text-label uppercase tracking-wider text-efb-muted">
                   <Gauge className="w-3 h-3 text-efb-muted" />
                   <span>Altimetre (QNH)</span>
                 </div>
@@ -522,7 +522,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
 
               {/* Bulut & Tavan */}
               <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2 col-span-2">
-                <div className="flex items-center justify-between text-[10px] uppercase tracking-wider text-efb-muted">
+                <div className="flex items-center justify-between text-label uppercase tracking-wider text-efb-muted">
                   <span className="flex items-center gap-1">
                     <Cloud className="w-3 h-3 text-efb-muted" />
                     <span>Bulut & Tavan (Ceiling)</span>
@@ -536,7 +536,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
                     </span>
                   </span>
                 </div>
-                <div className="mt-1 font-semibold text-efb-white text-[11px] truncate">
+                <div className="mt-1 font-semibold text-efb-white text-label truncate">
                   {data.clouds && data.clouds.length > 0
                     ? data.clouds
                         .map(
@@ -551,10 +551,10 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
               {/* Hava Olayı (varsa) */}
               {data.weather && data.weather.length > 0 && (
                 <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2 col-span-2">
-                  <div className="text-[10px] uppercase tracking-wider text-efb-muted">
+                  <div className="text-label uppercase tracking-wider text-efb-muted">
                     Hava Olayı
                   </div>
-                  <div className="mt-1 font-semibold text-efb-amber text-[11px]">
+                  <div className="mt-1 font-semibold text-efb-amber text-label">
                     {data.weather
                       .map((w) => `${w.code} (${w.descriptionTr})`)
                       .join(', ')}
@@ -563,9 +563,9 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
               )}
 
               {/* Gözlem Saati & Trend */}
-              <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2 col-span-2 flex items-center justify-between text-[11px]">
+              <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2 col-span-2 flex items-center justify-between text-label">
                 <div>
-                  <span className="text-[10px] uppercase tracking-wider text-efb-muted block">
+                  <span className="text-label uppercase tracking-wider text-efb-muted block">
                     Gözlem Zamanı
                   </span>
                   <span className="text-efb-white font-semibold">
@@ -574,7 +574,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
                 </div>
                 {data.trend && (
                   <div className="text-right">
-                    <span className="text-[10px] uppercase tracking-wider text-efb-muted block">
+                    <span className="text-label uppercase tracking-wider text-efb-muted block">
                       Trend
                     </span>
                     <span className="text-efb-white font-semibold">
@@ -587,7 +587,7 @@ export function MetarBadge({ icao = 'LTFM', className = '' }: MetarBadgeProps) {
           )}
 
           {/* Alt Bilgi & Yenile Butonu */}
-          <div className="pt-2 border-t border-efb-line/60 flex items-center justify-between text-[10px] text-efb-muted">
+          <div className="pt-2 border-t border-efb-line/60 flex items-center justify-between text-label text-efb-muted">
             <div>
               {isCached ? (
                 <span className="text-efb-amber">

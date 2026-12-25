@@ -13,8 +13,8 @@ const CONFIDENCE_CONFIG: Record<
 > = {
   confirmed: {
     label: 'ONAYLI',
-    styleClass: 'bg-efb-green/10 text-efb-green border border-efb-green/40',
-    dotClass: 'bg-efb-green',
+    styleClass: 'bg-efb-panel2 text-efb-text border border-efb-line',
+    dotClass: 'bg-efb-muted',
   },
   preliminary: {
     label: 'ÖN BİLGİ',
@@ -37,7 +37,7 @@ export function ConfidenceChip({
 
   return (
     <span
-      className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded font-mono text-[10px] uppercase tracking-wider font-semibold ${cfg.styleClass} ${className}`.trim()}
+      className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded font-mono text-label uppercase tracking-wider font-semibold ${cfg.styleClass} ${className}`.trim()}
     >
       <span
         className={`w-1.5 h-1.5 rounded-full ${cfg.dotClass}`}
