@@ -13,6 +13,7 @@ export default {
           text: '#E6EDF5',
           muted: '#8CA0B8',
           cyan: '#2EC8FF',
+          blue: '#5B9DFF',
           green: '#3DDC84',
           amber: '#FFB000',
           red: '#FF4D4D',

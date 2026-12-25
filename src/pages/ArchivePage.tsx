@@ -38,7 +38,7 @@ export function ArchivePage() {
     <div className="space-y-4">
       <Panel accent="cyan" className="p-4 flex items-center justify-between gap-2">
         <div className="flex items-center gap-2.5">
-          <Archive className="w-5 h-5 text-efb-cyan shrink-0" aria-hidden="true" />
+          <Archive className="w-5 h-5 text-efb-muted shrink-0" aria-hidden="true" />
           <div>
             <h1 className="text-base sm:text-lg font-semibold text-efb-white">
               Brifing Arşivi
@@ -48,7 +48,7 @@ export function ArchivePage() {
             </p>
           </div>
         </div>
-        <span className="px-2.5 py-1 rounded border border-efb-cyan/30 bg-efb-cyan/10 font-mono text-xs font-bold text-efb-cyan shrink-0">
+        <span className="px-2.5 py-1 rounded border border-efb-line bg-efb-panel2 font-mono text-xs font-bold text-efb-text shrink-0">
           {data.briefings.length} GÜN
         </span>
       </Panel>

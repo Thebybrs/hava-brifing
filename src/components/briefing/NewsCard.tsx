@@ -114,7 +114,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
                 className="inline-flex items-center gap-1 font-mono text-[10px] text-efb-muted"
                 title="Okundu olarak işaretlendi"
               >
-                <CheckCircle2 className="w-3 h-3 text-efb-cyan" aria-hidden="true" />
+                <CheckCircle2 className="w-3 h-3 text-efb-muted" aria-hidden="true" />
                 <span>OKUNDU</span>
               </span>
             )}
@@ -164,7 +164,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
 
         {/* Neden Önemli */}
         <div className="bg-efb-bg/70 border border-efb-line rounded p-2.5 space-y-1">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-efb-cyan font-semibold">
+          <div className="font-mono text-[10px] uppercase tracking-widest text-efb-muted font-semibold">
             NEDEN ÖNEMLİ
           </div>
           <p className="text-xs text-efb-text leading-relaxed break-words">
@@ -203,7 +203,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
                 {item.entities.map((ent) => (
                   <span
                     key={ent}
-                    className="px-2 py-0.5 rounded bg-efb-magenta/10 border border-efb-magenta/30 font-mono text-[11px] text-efb-magenta font-medium"
+                    className="px-2 py-0.5 rounded bg-efb-panel2 border border-efb-line font-mono text-[11px] text-efb-text font-medium"
                   >
                     {ent}
                   </span>
@@ -221,7 +221,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
             {item.entities.map((entity) => (
               <span
                 key={entity}
-                className="px-2 py-0.5 rounded bg-efb-cyan/10 border border-efb-cyan/30 font-mono text-[11px] text-efb-cyan font-medium"
+                className="px-2 py-0.5 rounded bg-efb-panel2 border border-efb-line font-mono text-[11px] text-efb-text font-medium"
               >
                 {entity}
               </span>

@@ -50,12 +50,12 @@ export function DailyKnowledgeCard() {
       {/* Üst Bar: Günün Bilgisi Başlığı + Kart Gezinti Kontrolleri */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <GraduationCap className="w-4 h-4 text-efb-cyan shrink-0" aria-hidden="true" />
+          <GraduationCap className="w-4 h-4 text-efb-muted shrink-0" aria-hidden="true" />
           <span className="font-mono text-xs font-bold uppercase tracking-wider text-efb-white">
             Pilot Akademi // Günün Havacılık Bilgisi
           </span>
           {isToday && (
-            <span className="px-1.5 py-0.2 rounded bg-efb-cyan/20 border border-efb-cyan/40 text-[9px] font-mono font-bold text-efb-cyan uppercase">
+            <span className="px-1.5 py-0.2 rounded bg-efb-panel2 border border-efb-line text-[9px] font-mono font-bold text-efb-text uppercase">
               Bugün
             </span>
           )}
@@ -104,7 +104,7 @@ export function DailyKnowledgeCard() {
           <span
             className={`px-2 py-0.5 rounded border text-[10px] font-mono font-bold uppercase tracking-wider ${
               card.badgeColor === 'cyan'
-                ? 'bg-efb-cyan/15 text-efb-cyan border-efb-cyan/40'
+                ? 'bg-efb-blue/15 text-efb-blue border-efb-blue/40'
                 : card.badgeColor === 'amber'
                   ? 'bg-efb-amber/15 text-efb-amber border-efb-amber/40'
                   : card.badgeColor === 'green'
@@ -125,7 +125,7 @@ export function DailyKnowledgeCard() {
       {card.aircraftSpec && (
         <div className="space-y-3">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-            <DataField label="MOTOR MODELİ" value={card.aircraftSpec.engineModel} tone="cyan" />
+            <DataField label="MOTOR MODELİ" value={card.aircraftSpec.engineModel} />
             <DataField label="KOLTUK DÜZENİ" value={card.aircraftSpec.seatingCapacity} />
             <DataField label="MAKS KALKIŞ (MTOW)" value={card.aircraftSpec.maxTakeoffWeightKg} tone="amber" />
             <DataField
@@ -137,15 +137,15 @@ export function DailyKnowledgeCard() {
 
           <div className="bg-efb-bg/60 border border-efb-line rounded p-2.5 space-y-1">
             <div className="font-mono text-[10px] uppercase tracking-wider text-efb-muted flex items-center gap-1.5">
-              <Plane className="w-3 h-3 text-efb-cyan" aria-hidden="true" />
+              <Plane className="w-3 h-3 text-efb-muted" aria-hidden="true" />
               <span>THY FİLOSUNDAKİ GÖREVİ</span>
             </div>
             <p className="text-xs text-efb-text leading-relaxed">{card.aircraftSpec.thyFleetRole}</p>
           </div>
 
-          <div className="bg-efb-cyan/10 border border-efb-cyan/30 rounded p-2.5 space-y-1">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-efb-cyan font-bold flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-efb-cyan" aria-hidden="true" />
+          <div className="bg-efb-panel2 border border-efb-line rounded p-2.5 space-y-1">
+            <div className="font-mono text-[10px] uppercase tracking-wider text-efb-muted font-bold flex items-center gap-1.5">
+              <Sparkles className="w-3.5 h-3.5 text-efb-muted" aria-hidden="true" />
               <span>MÜLAKAT TÜYOSU & TEKNİK ÖZELLİK</span>
             </div>
             <p className="text-xs text-efb-white leading-relaxed">{card.aircraftSpec.interviewTip}</p>

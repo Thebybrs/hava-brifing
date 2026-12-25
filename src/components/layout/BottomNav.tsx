@@ -21,7 +21,7 @@ const NAV_ITEMS = [
     to: '/c/commercial_aviation',
     label: 'Ticari',
     icon: PlaneTakeoff,
-    activeColor: 'text-efb-cyan border-t-efb-cyan',
+    activeColor: 'text-efb-blue border-t-efb-blue',
     end: false,
   },
   {

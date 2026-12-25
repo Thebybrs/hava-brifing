@@ -72,7 +72,7 @@ export function SettingsPage() {
           <h1 className="text-base sm:text-lg font-semibold text-efb-white">
             EFB Sistem Ayarları
           </h1>
-          <span className="font-mono text-xs text-efb-cyan">
+          <span className="font-mono text-xs text-efb-muted">
             ŞEMA v{manifest?.schema_version ?? 1}
           </span>
         </div>
@@ -81,7 +81,7 @@ export function SettingsPage() {
           <DataField
             label="SON BRİFİNG"
             value={manifest?.latest ?? '—'}
-            tone="cyan"
+            tone="default"
           />
           <DataField
             label="SON GÜNCELLEME"
@@ -198,7 +198,7 @@ export function SettingsPage() {
             iOS / iPadOS kurulumu için Safari alt çubuğundaki{' '}
             <strong className="text-efb-white">Paylaş</strong> düğmesine
             dokunun ve listeden{' '}
-            <strong className="text-efb-cyan">Ana Ekrana Ekle</strong>{' '}
+            <strong className="text-efb-white">Ana Ekrana Ekle</strong>{' '}
             seçeneğini seçin.
           </p>
         ) : (
@@ -206,7 +206,7 @@ export function SettingsPage() {
             Tarayıcınızın adres çubuğundaki{' '}
             <strong className="text-efb-white">Uygulamayı Yükle</strong>{' '}
             simgesini veya tarayıcı menüsündeki{' '}
-            <strong className="text-efb-cyan">Ana Ekrana Ekle</strong>{' '}
+            <strong className="text-efb-white">Ana Ekrana Ekle</strong>{' '}
             seçeneğini kullanarak kurulum yapabilirsiniz.
           </p>
         )}
@@ -239,7 +239,7 @@ export function SettingsPage() {
               <DataField
                 label="HABER SEÇİMİ"
                 value={`${latestBriefing.meta.rss_items_used} / ${latestBriefing.meta.rss_items_fetched}`}
-                tone="cyan"
+                tone="default"
               />
               <DataField
                 label="WEB GROUNDING"
@@ -297,8 +297,8 @@ export function SettingsPage() {
           Her sabah Türkiye saati ile 08:00&apos;de üretilen brifing özetini
           telefonunuza anlık bildirim olarak almak için{' '}
           <strong className="text-efb-white font-mono">ntfy</strong> mobil
-          uygulamasında özel konunuza (<code className="text-efb-cyan">NTFY_TOPIC</code>)
-          abone olabilir veya Telegram bot kanalınızı (<code className="text-efb-cyan">TELEGRAM_CHAT_ID</code>)
+          uygulamasında özel konunuza (<code className="text-efb-white">NTFY_TOPIC</code>)
+          abone olabilir veya Telegram bot kanalınızı (<code className="text-efb-white">TELEGRAM_CHAT_ID</code>)
           yapılandırabilirsiniz.
         </p>
       </Panel>

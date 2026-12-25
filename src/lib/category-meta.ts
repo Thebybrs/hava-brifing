@@ -29,9 +29,9 @@ export const CATEGORY_META: Record<CategoryKey, CategoryMeta> = {
     label: 'Ticari Havacılık & Filo',
     shortLabel: 'Ticari',
     icon: PlaneTakeoff,
-    colorClass: 'text-efb-cyan',
-    stripeClass: 'border-l-efb-cyan',
-    badgeClass: 'bg-efb-cyan/10 text-efb-cyan border-efb-cyan/30',
+    colorClass: 'text-efb-blue',
+    stripeClass: 'border-l-efb-blue',
+    badgeClass: 'bg-efb-blue/10 text-efb-blue border-efb-blue/30',
     route: '/c/commercial_aviation',
   },
   accidents_and_incidents: {

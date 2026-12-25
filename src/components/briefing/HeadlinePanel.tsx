@@ -27,7 +27,7 @@ export function HeadlinePanel({
       >
         {/* Üst bilgi şeridi */}
         <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono uppercase tracking-widest">
-          <span className="inline-flex items-center gap-1.5 text-efb-cyan font-semibold">
+          <span className="inline-flex items-center gap-1.5 text-efb-text font-semibold">
             <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
             <span>{badgeLabel}</span>
           </span>
@@ -50,7 +50,7 @@ export function HeadlinePanel({
             <ul className="space-y-2 text-sm text-efb-text">
               {briefing.tldr.map((bullet, idx) => (
                 <li key={idx} className="flex items-start gap-2.5">
-                  <span className="font-mono text-[11px] font-bold text-efb-cyan bg-efb-cyan/10 border border-efb-cyan/30 rounded px-1.5 py-0.2 mt-0.5 shrink-0">
+                  <span className="font-mono text-[11px] font-bold text-efb-muted bg-efb-panel2 border border-efb-line rounded px-1.5 py-0.2 mt-0.5 shrink-0">
                     {String(idx + 1).padStart(2, '0')}
                   </span>
                   <span className="leading-relaxed break-words">{bullet}</span>
@@ -62,7 +62,7 @@ export function HeadlinePanel({
 
         {/* Telemetri özeti */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1">
-          <DataField label="TARİH (TRT)" value={briefing.date} tone="cyan" />
+          <DataField label="TARİH (TRT)" value={briefing.date} />
           <DataField
             label="ÜRETİM SAATİ"
             value={`${formatTrt(briefing.generated_at)} (${formatZulu(briefing.generated_at)})`}

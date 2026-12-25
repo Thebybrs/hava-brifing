@@ -41,7 +41,7 @@ const OCCURRENCE_BADGE: Record<
   },
   incident: {
     label: 'INCIDENT',
-    styleClass: 'bg-efb-cyan/15 text-efb-cyan border border-efb-cyan/40',
+    styleClass: 'bg-efb-panel2 text-efb-text border border-efb-line',
   },
   ground_event: {
     label: 'GROUND EVENT',
@@ -156,7 +156,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
                 className="inline-flex items-center gap-1 font-mono text-[10px] text-efb-muted"
                 title="Okundu olarak işaretlendi"
               >
-                <CheckCircle2 className="w-3 h-3 text-efb-cyan" aria-hidden="true" />
+                <CheckCircle2 className="w-3 h-3 text-efb-muted" aria-hidden="true" />
                 <span>OKUNDU</span>
               </span>
             )}
@@ -177,7 +177,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
           <DataField
             label="TYPE"
             value={item.aircraft_type || '—'}
-            tone="cyan"
+            tone="default"
           />
           <DataField
             label="REG"
@@ -283,7 +283,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
               ) : (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div className="space-y-1">
-                    <div className="font-mono text-[10px] uppercase tracking-widest text-efb-cyan font-semibold">
+                    <div className="font-mono text-[10px] uppercase tracking-widest text-efb-muted font-semibold">
                       TEKNİK BULGULAR
                     </div>
                     {item.technical_findings.length === 0 ? (
@@ -292,7 +292,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
                       <ul className="space-y-1 text-efb-text">
                         {item.technical_findings.map((finding, idx) => (
                           <li key={idx} className="flex items-start gap-1.5">
-                            <span className="font-mono text-efb-cyan">▪</span>
+                            <span className="font-mono text-efb-muted">▪</span>
                             <span className="break-words">{finding}</span>
                           </li>
                         ))}
@@ -333,7 +333,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
           </span>
           <span className="text-efb-muted">
             OTORİTE:{' '}
-            <strong className="text-efb-cyan font-semibold">
+            <strong className="text-efb-white font-semibold">
               {item.investigating_authority ?? '—'}
             </strong>
           </span>

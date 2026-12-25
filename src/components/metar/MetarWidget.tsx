@@ -78,7 +78,7 @@ export function MetarWidget() {
       {/* Üst Bar: Başlık + Meydan Butonları + Yenile */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
-          <CloudSun className="w-4 h-4 text-efb-cyan shrink-0" aria-hidden="true" />
+          <CloudSun className="w-4 h-4 text-efb-muted shrink-0" aria-hidden="true" />
           <span className="font-mono text-xs font-bold uppercase tracking-wider text-efb-white">
             {isLive ? 'Canlı Kokpit METAR Çözücü' : 'Kokpit METAR Çözücü'}
           </span>
@@ -147,7 +147,7 @@ export function MetarWidget() {
                 {metar.category}
               </span>
             </div>
-            <div className="font-mono text-[11px] text-efb-cyan tracking-wider break-all bg-efb-panel/80 p-1.5 rounded border border-efb-line/50">
+            <div className="font-mono text-[11px] text-efb-text tracking-wider break-all bg-efb-panel/80 p-1.5 rounded border border-efb-line/50">
               {metar.raw}
             </div>
           </div>
@@ -161,7 +161,7 @@ export function MetarWidget() {
                   ? `${metar.windDirectionDeg === 'VRB' ? 'VRB' : `${String(metar.windDirectionDeg).padStart(3, '0')}°`} / ${metar.windSpeedKt} kt`
                   : '—'
               }
-              tone={metar.windGustKt ? 'amber' : 'cyan'}
+              tone={metar.windGustKt ? 'amber' : 'default'}
             />
             <DataField
               label="GÖRÜŞ"
@@ -223,8 +223,8 @@ export function MetarWidget() {
                   </div>
                 </div>
 
-                <div className="p-2.5 rounded bg-efb-cyan/5 border border-efb-cyan/25 space-y-1">
-                  <div className="font-mono text-[10px] uppercase tracking-wider text-efb-cyan font-bold">
+                <div className="p-2.5 rounded bg-efb-panel2 border border-efb-line space-y-1">
+                  <div className="font-mono text-[10px] uppercase tracking-wider text-efb-muted font-bold">
                     🎯 ADAY PİLOT İÇİN MÜLAKAT NOTU
                   </div>
                   <p className="text-xs text-efb-text">{metar.takeaway}</p>

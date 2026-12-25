@@ -1,4 +1,4 @@
-// src/components/briefing/ImportanceBadge.tsx — §9.3 5 küçük sinyal çubuğu (5: kırmızı, 4: amber, ≤3: cyan)
+// src/components/briefing/ImportanceBadge.tsx — §9.3 5 küçük sinyal çubuğu (5: kırmızı, 1-4: gri)
 
 import type { Importance } from '@/types/briefing';
 
@@ -11,14 +11,12 @@ const LEVELS: readonly Importance[] = [1, 2, 3, 4, 5];
 
 function getActiveColorClass(importance: Importance): string {
   if (importance >= 5) return 'bg-efb-red';
-  if (importance === 4) return 'bg-efb-amber';
-  return 'bg-efb-cyan';
+  return 'bg-efb-muted';
 }
 
 function getTextColorClass(importance: Importance): string {
   if (importance >= 5) return 'text-efb-red';
-  if (importance === 4) return 'text-efb-amber';
-  return 'text-efb-cyan';
+  return 'text-efb-muted';
 }
 
 export function ImportanceBadge({

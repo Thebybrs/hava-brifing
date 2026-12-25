@@ -52,7 +52,7 @@ export function StatusStrip({ briefing, status }: StatusStripProps) {
           </span>
         )}
 
-        <span className="text-efb-cyan">● TOPLAM {totalCount} HABER</span>
+        <span className="text-efb-text">● TOPLAM {totalCount} HABER</span>
 
         <span className="text-efb-muted ml-auto">
           ● GÜNCEL: {formatTrt(briefing.generated_at)}
