@@ -113,6 +113,12 @@ Sabah 08:00'i beklemeden sistemin çalıştığını hemen görmek için:
 3. Sağ taraftaki **"Run workflow"** açılır butonuna tıklayıp yeşil **"Run workflow"** düğmesine basın.
 4. Yaklaşık 1–2 dakika içinde yeni brifing üretilecek, depoya kaydedilecek, siteniz güncellenecek ve telefonunuza bildirim gelecektir.
 
+### Rapor çıkmazsa ne olur?
+
+- Rapor üretimi veya yayını hata verirse ya da gün 21:00'e kadar raporsuz kapanırsa, aynı `ntfy`/Telegram kanalına **o gün için tek bir uyarı** gelir.
+- Uyarıyı da GitHub'ın zamanlanmış çalışmaları gönderir. GitHub gecikirse "rapor çıkmadı" uyarısı gece veya ertesi sabah gelebilir.
+- GitHub iş akışını tamamen durdurursa uyarı da gelmez.
+
 ---
 
 ## 💻 Bilgisayarda (Lokal) Çalıştırma
