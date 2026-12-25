@@ -19,7 +19,7 @@ export function SourceList({ sources, className = '' }: SourceListProps) {
       className={`flex flex-wrap items-center gap-2 pt-2 border-t border-efb-line/70 ${className}`.trim()}
       aria-label="Haber kaynakları"
     >
-      <span className="font-mono text-[10px] uppercase tracking-widest text-efb-muted">
+      <span className="font-mono text-label uppercase tracking-widest text-efb-muted">
         KAYNAK:
       </span>
       {sources.map((src, idx) => (
@@ -34,12 +34,12 @@ export function SourceList({ sources, className = '' }: SourceListProps) {
             {src.name}
           </span>
           {src.origin === 'grounding' && (
-            <span className="px-1 py-0.2 rounded bg-efb-cyan/15 border border-efb-cyan/40 text-[9px] font-bold uppercase tracking-wider text-efb-cyan">
+            <span className="px-1 py-0.2 rounded bg-efb-cyan/15 border border-efb-cyan/40 text-micro font-bold uppercase tracking-wider text-efb-cyan">
               WEB
             </span>
           )}
           {src.published_at && (
-            <span className="text-[10px] text-efb-muted">
+            <span className="text-label text-efb-muted">
               {formatZulu(src.published_at)}
             </span>
           )}

@@ -20,16 +20,18 @@ export function TopBar({ activeDate }: TopBarProps) {
       <div className="max-w-3xl mx-auto px-2.5 sm:px-3 h-12 flex items-center justify-between gap-1.5 sm:gap-2">
         <Link
           to="/"
+          aria-label="BRİFİNG EFB ana sayfa"
           className="flex items-center gap-1.5 sm:gap-2 min-w-0 group focus:outline-none shrink-0"
         >
           <span className="w-7 h-7 rounded bg-efb-panel2 border border-efb-line flex items-center justify-center text-efb-cyan group-hover:border-efb-cyan transition-colors shrink-0">
             <Plane className="w-4 h-4" />
           </span>
-          <div className="min-w-0">
+          {/* Dar ekranda sağdaki düğmeler taşmasın: önce "EFB", büyük yazıda tüm ad gizlenir */}
+          <div className="min-w-0 max-[339px]:hidden max-[399px]:[html[data-font-scale=large]_&]:hidden">
             <div className="font-mono text-xs font-bold tracking-wider sm:tracking-widest text-efb-white leading-none whitespace-nowrap">
-              BRİFİNG <span className="text-efb-cyan font-normal">EFB</span>
+              BRİFİNG <span className="text-efb-cyan font-normal max-[399px]:hidden max-[429px]:[html[data-font-scale=large]_&]:hidden">EFB</span>
             </div>
-            <div className="text-[11px] text-efb-muted truncate max-w-[130px] sm:max-w-none leading-tight mt-0.5 hidden sm:block">
+            <div className="text-label text-efb-muted truncate max-w-[130px] sm:max-w-none leading-tight mt-0.5 hidden sm:block">
               {activeDate ? formatDateLong(activeDate) : 'Günlük Operasyon Özeti'}
             </div>
           </div>
@@ -40,7 +42,7 @@ export function TopBar({ activeDate }: TopBarProps) {
 
           <div
             title={isOnline ? 'Çevrimiçi' : 'Çevrimdışı'}
-            className="flex items-center gap-1 sm:gap-1.5 px-1.5 sm:px-2 py-1 rounded bg-efb-bg border border-efb-line font-mono text-[10px] sm:text-[11px] text-efb-white whitespace-nowrap"
+            className="flex items-center gap-1 sm:gap-1.5 px-1.5 sm:px-2 py-1 rounded bg-efb-bg border border-efb-line font-mono text-label text-efb-white whitespace-nowrap"
           >
             <span
               className={`w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full shrink-0 ${

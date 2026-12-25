@@ -1286,7 +1286,7 @@ jobs:
 | `efb.text` | `#E6EDF5` | Ana metin |
 | `efb.muted` | `#8CA0B8` | İkincil metin / etiketler |
 | `efb.cyan` | `#2EC8FF` | Aktif/seçili, linkler, bilgi (ECAM "mavi/cyan") |
-| `efb.green` | `#3DDC84` | Normal/onaylı (`confirmed`) |
+| `efb.green` | `#3DDC84` | Normal durum, pilotaj kategorisi |
 | `efb.amber` | `#FFB000` | Caution (`preliminary`, importance 4) |
 | `efb.red` | `#FF4D4D` | Warning (ölümlü kaza, importance 5) |
 | `efb.magenta` | `#E066FF` | AI kategorisi vurgusu (ND magenta) |
@@ -1302,13 +1302,13 @@ jobs:
 - Gövde: `Inter` (system fallback: `ui-sans-serif`).
 - Sayısal/etiket/veri alanları: **`B612 Mono`** (Airbus & Toulouse Üniversitesi tasarımı kokpit fontu; Google Fonts'ta açık lisanslı). Alternatif: `JetBrains Mono`.
 - Fontlar `@fontsource/*` paketleriyle **self-host** edilir (offline PWA için CDN bağımlılığı olmasın): `@fontsource/inter`, `@fontsource/b612-mono`.
-- Ölçek: etiket `10–11px uppercase tracking-widest`, gövde `15px/1.5`, başlık `17–20px semibold`.
+- Ölçek: etiket `12px` (`text-label`), gövde `15px/1.5` (`text-body`), başlık `17–20px semibold`; hepsi `rem` tabanlı, "Büyük" seçeneğinde birlikte büyür.
 
 ### 9.3 Bileşen kuralları
 - **Panel:** `bg-efb-panel border border-efb-line rounded-md`, sol kenarda 3px kategori renk şeridi.
 - **DataField (etiket/değer):** üstte 10px `efb.muted` uppercase etiket, altında mono `efb.white` değer. `AccidentCard` bunlardan 2×3 ızgara kurar: `TYPE · REG · PHASE · OPER · LOC · CASUALTIES`.
 - **ImportanceBadge:** 5 küçük çubuk (sinyal gücü gibi) — 1–5 dolu; 5'te kırmızı, 4'te amber, ≤3 cyan.
-- **ConfidenceChip:** `confirmed`→yeşil "ONAYLI", `preliminary`→amber "ÖN BİLGİ", `unverified`→gri çizgili "DOĞRULANMADI".
+- **ConfidenceChip:** `confirmed`→gri "ONAYLI" (yeşil pilotaja ayrıldı), `preliminary`→amber "ÖN BİLGİ", `unverified`→gri çizgili "DOĞRULANMADI".
 - **StatusStrip (ECAM mesaj şeridi):** Üstte kayan olmayan sabit şerit; örn. `● 2 KAZA/OLAY  ● 1 ÖLÜMLÜ` (ölümlü varsa kırmızı), `● GÜNCEL: 08:07 TRT`.
 - **TopBar:** Sol: "BRİFİNG" logotipi; orta: tarih; sağ: `ZULU 05:12Z` canlı saat (mono) + online/offline nokta.
 - **BottomNav (mobil):** 5 sekme: Bugün · Ticari · Kaza · Pilotaj · AI (+ Arşiv üst menüde/ayarlarda). Safe-area (`pb-[env(safe-area-inset-bottom)]`), min dokunma alanı 44px.

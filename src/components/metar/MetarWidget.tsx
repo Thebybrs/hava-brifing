@@ -82,13 +82,13 @@ export function MetarWidget() {
           <span className="font-mono text-xs font-bold uppercase tracking-wider text-efb-white">
             {isLive ? 'Canlı Kokpit METAR Çözücü' : 'Kokpit METAR Çözücü'}
           </span>
-          <span className="font-mono text-[10px] text-efb-muted hidden sm:inline">
+          <span className="font-mono text-label text-efb-muted hidden sm:inline">
             (NOAA Aviation Weather)
           </span>
         </div>
 
         {/* Meydan Hap Butonları */}
-        <div className="flex items-center gap-1 bg-efb-bg/80 border border-efb-line rounded p-0.5">
+        <div className="flex flex-wrap items-center gap-1 max-w-full bg-efb-bg/80 border border-efb-line rounded p-0.5">
           {Object.keys(AIRFIELD_PRESETS).map((code) => {
             const active = code === selectedStation;
             return (
@@ -96,7 +96,7 @@ export function MetarWidget() {
                 key={code}
                 type="button"
                 onClick={() => selectStation(code)}
-                className={`px-2 py-0.5 rounded font-mono text-[11px] font-semibold transition-colors ${
+                className={`px-2 py-0.5 rounded font-mono text-label font-semibold transition-colors ${
                   active
                     ? 'bg-efb-cyan/20 text-efb-cyan border border-efb-cyan/40'
                     : 'text-efb-muted hover:text-efb-white'
@@ -122,7 +122,7 @@ export function MetarWidget() {
         <>
           {/* Gözlem Yaşı: canlı değilse açık uyarı */}
           {isLive ? (
-            <div className="font-mono text-[11px] text-efb-muted">
+            <div className="font-mono text-label text-efb-muted">
               Gözlem: {metar.timeFormatted}
               {metar.observedAtUtc && ` (${relativeTime(metar.observedAtUtc)})`}
             </div>
@@ -143,11 +143,11 @@ export function MetarWidget() {
           <div className="bg-efb-bg/60 border border-efb-line/80 rounded p-2.5 space-y-1.5">
             <div className="flex items-center justify-between text-xs font-mono">
               <span className="text-efb-white font-semibold">{metar.stationName}</span>
-              <span className={`px-2 py-0.2 rounded border text-[10px] font-bold font-mono ${catStyle.badge}`}>
+              <span className={`px-2 py-0.2 rounded border text-label font-bold font-mono ${catStyle.badge}`}>
                 {metar.category}
               </span>
             </div>
-            <div className="font-mono text-[11px] text-efb-text tracking-wider break-all bg-efb-panel/80 p-1.5 rounded border border-efb-line/50">
+            <div className="font-mono text-label text-efb-text tracking-wider break-all bg-efb-panel/80 p-1.5 rounded border border-efb-line/50">
               {metar.raw}
             </div>
           </div>
@@ -204,7 +204,7 @@ export function MetarWidget() {
 
             {expanded && (
               <div className="mt-2 p-3 rounded bg-efb-bg/70 border border-efb-line text-xs space-y-2 text-efb-text leading-relaxed animate-fade-in">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] font-mono">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-label font-mono">
                   <div>
                     <span className="text-efb-muted">Rüzgar Durumu: </span>
                     <span className="text-efb-white">{metar.windSummary}</span>
@@ -224,7 +224,7 @@ export function MetarWidget() {
                 </div>
 
                 <div className="p-2.5 rounded bg-efb-panel2 border border-efb-line space-y-1">
-                  <div className="font-mono text-[10px] uppercase tracking-wider text-efb-muted font-bold">
+                  <div className="font-mono text-label uppercase tracking-wider text-efb-muted font-bold">
                     🎯 ADAY PİLOT İÇİN MÜLAKAT NOTU
                   </div>
                   <p className="text-xs text-efb-text">{metar.takeaway}</p>

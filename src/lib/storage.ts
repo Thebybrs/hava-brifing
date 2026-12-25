@@ -85,6 +85,11 @@ export function getUserSettings(): UserSettings {
   }
 }
 
+export function applyFontScale(scale: FontScaleSetting): void {
+  if (typeof document === 'undefined') return;
+  document.documentElement.dataset.fontScale = scale;
+}
+
 export function saveUserSettings(settings: UserSettings): void {
   if (typeof window === 'undefined') return;
   try {
