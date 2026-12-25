@@ -80,6 +80,7 @@ jobs:
         run: npm ci
 
       - name: Generate briefing
+        id: generate
         if: ${{ steps.window.outputs.run == 'true' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -113,7 +114,7 @@ jobs:
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
       - name: Notify
-        if: ${{ steps.window.outputs.run == 'true' && !inputs.dry_run && steps.commit.outputs.changed == 'true' }}
+        if: ${{ steps.window.outputs.run == 'true' && !inputs.dry_run && steps.commit.outputs.changed == 'true' && steps.generate.outputs.notify != 'false' }}
         env:
           NTFY_SERVER: ${{ vars.NTFY_SERVER }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
