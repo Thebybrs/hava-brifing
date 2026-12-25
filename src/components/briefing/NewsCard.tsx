@@ -233,7 +233,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
 
         {isEnergyItem(item) && (
           <div className="bg-efb-lime/5 border border-efb-lime/30 rounded p-2.5 space-y-1">
-            <div className="font-mono text-[10px] uppercase tracking-widest text-efb-lime font-semibold">
+            <div className="font-mono text-label uppercase tracking-widest text-efb-lime font-semibold">
               PLANLAMAYA ETKİSİ
             </div>
             <p className="text-xs text-efb-text leading-relaxed break-words">

@@ -61,7 +61,7 @@ export function BottomNav() {
       aria-label="Ana gezinme"
       className="fixed bottom-0 inset-x-0 z-30 bg-efb-panel/95 backdrop-blur border-t border-efb-line safe-bottom"
     >
-      <div className="max-w-3xl mx-auto grid grid-cols-6">
+      <div className="max-w-3xl mx-auto flex">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
           return (
@@ -70,7 +70,7 @@ export function BottomNav() {
               to={item.to}
               end={item.end}
               className={({ isActive }) =>
-                `min-h-[52px] flex flex-col items-center justify-center gap-0.5 border-t-2 transition-colors ${
+                `flex-auto min-w-[44px] min-h-[52px] flex flex-col items-center justify-center gap-0.5 border-t-2 transition-colors ${
                   isActive
                     ? `${item.activeColor} bg-efb-panel2/60 font-semibold`
                     : 'border-t-transparent text-efb-muted hover:text-efb-text'
