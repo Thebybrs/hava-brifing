@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import type { FeedSource } from '../config/sources';
+import { FEEDS, type FeedSource } from '../config/sources';
 import { normalizeItem } from '../lib/normalize';
 import { parseFeedXml } from '../lib/rss';
 
@@ -83,5 +83,43 @@ describe('normalize.ts & rss.ts — HTML temizliği, URL canonicalization ve fil
     expect(item!.snippet.length).toBeLessThanOrEqual(400);
     expect(item!.publishedAt).toBeNull();
     expect(item!.url).toBe('https://example.com/news');
+  });
+
+  it('excludeTitleRegex başlığı eşleşen öğeyi, özeti eşleşmese de eler', () => {
+    const feed = FEEDS.find((f) => f.id === 'boldmethod')!;
+    const link = 'https://www.boldmethod.com/x';
+    expect(
+      normalizeItem(
+        { title: 'Quiz: 6 IFR Questions', link, description: 'Good luck!' },
+        feed,
+      ),
+    ).toBeNull();
+    expect(
+      normalizeItem(
+        { title: 'How To Correct A High Flare During Landing', link },
+        feed,
+      ),
+    ).not.toBeNull();
+  });
+
+  it('faa_rules AD kurallarını alır, hava sahası düzenlemelerini eler', () => {
+    const feed = FEEDS.find((f) => f.id === 'faa_rules')!;
+    const link = 'https://www.federalregister.gov/documents/x';
+    expect(
+      normalizeItem(
+        { title: 'Airworthiness Directives; Airbus SAS Airplanes', link },
+        feed,
+      ),
+    ).not.toBeNull();
+    expect(
+      normalizeItem(
+        {
+          title: 'Establishment of Class E Airspace; Peoria, IL',
+          link,
+          description: 'This action corrects a final rule.',
+        },
+        feed,
+      ),
+    ).toBeNull();
   });
 });

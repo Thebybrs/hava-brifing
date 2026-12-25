@@ -10,7 +10,11 @@ export interface FeedSource {
   group: FeedGroup;           // kategori İPUCU (modeli kısıtlamaz)
   priority: 1 | 2 | 3;        // 1 = en yüksek (token bütçesi kısıtında önce alınır)
   maxItems: number;           // feed başına üst sınır
-  filter?: { includeRegex?: string; minPoints?: number }; // HN gibi gürültülü kaynaklar
+  filter?: {
+    includeRegex?: string;      // başlık VEYA özet eşleşmeli
+    excludeTitleRegex?: string; // başlık eşleşirse öğe atılır
+    minPoints?: number;         // HN gibi gürültülü kaynaklar
+  };
   enabled: boolean;
 }
 
@@ -158,9 +162,69 @@ export const FEEDS: FeedSource[] = [
     enabled: true,
   },
   {
+    // Yaklaşım, iniş, IFR ve sistem bilgisi. Quiz'ler yalnızca soru içerdiği için elenir.
+    id: 'boldmethod',
+    name: 'Boldmethod',
+    url: 'https://www.boldmethod.com/rss/',
+    group: 'piloting',
+    priority: 2,
+    maxItems: 10,
+    filter: { excludeTitleRegex: '\\bquiz\\b' },
+    enabled: true,
+  },
+  {
+    id: 'aopa_news',
+    name: 'AOPA',
+    url: 'https://aopa.org/rss',
+    group: 'piloting',
+    priority: 2,
+    maxItems: 10,
+    enabled: true,
+  },
+  {
+    // Genel havacılık haberleri de yayımladığı için pilotaj/regülasyon konularına daraltılır.
+    id: 'avweb',
+    name: 'AVweb',
+    url: 'https://avweb.com/feed/',
+    group: 'piloting',
+    priority: 2,
+    maxItems: 10,
+    filter: {
+      includeRegex:
+        '\\b(pilots?|flight ?crews?|first officers?|captains?|airm[ae]n|checkrides?|flight training|visual separation|runway|airworthiness|inspection requirements|advisory circular|Aeronautical Information Manual|BasicMed|EASA|NTSB)\\b',
+    },
+    enabled: true,
+  },
+  {
+    // CASA (Avustralya sivil havacılık otoritesi) emniyet dergisi: human factors, karar verme.
+    id: 'flight_safety_australia',
+    name: 'Flight Safety Australia',
+    url: 'https://www.flightsafetyaustralia.com/feed/',
+    group: 'piloting',
+    priority: 2,
+    maxItems: 10,
+    enabled: true,
+  },
+  {
+    // FAA'in kesinleşen kuralları (ABD Resmî Gazetesi). Hava sahası düzenlemeleri elenir.
+    id: 'faa_rules',
+    name: 'FAA (Federal Register)',
+    url: 'https://www.federalregister.gov/api/v1/documents.rss?conditions[agencies][]=federal-aviation-administration&conditions[type][]=RULE',
+    group: 'piloting',
+    priority: 2,
+    maxItems: 10,
+    filter: {
+      includeRegex:
+        '\\b(airworthiness directives?|airm[ae]n|flight ?crew|pilot certificat\\w*|pilot training)\\b',
+    },
+    enabled: true,
+  },
+  {
+    // Eski adres (/newsroom/rss) 404 veriyor; bu adres çalışıyor ama seyrek ve
+    // çoğunlukla siyasi/idari bülten yayımlıyor. FAA kapsamı faa_rules ile sağlanır.
     id: 'faa_news',
     name: 'FAA News',
-    url: 'https://www.faa.gov/newsroom/rss',
+    url: 'https://www.faa.gov/newsroom/press_releases/rss',
     group: 'piloting',
     priority: 3,
     maxItems: 10,
