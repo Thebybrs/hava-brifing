@@ -12,7 +12,7 @@ export function StatusStrip({ briefing, status }: StatusStripProps) {
   if (status === 'loading' && !briefing) {
     return (
       <div className="bg-efb-bg border-b border-efb-line">
-        <div className="max-w-3xl mx-auto px-3 py-1.5 font-mono text-[11px] text-efb-muted flex items-center gap-3">
+        <div className="max-w-3xl mx-auto px-3 py-1.5 font-mono text-label text-efb-muted flex items-center gap-3">
           <span className="text-efb-cyan">● ECAM STANDBY</span>
           <span>VERİ YÜKLENİYOR...</span>
         </div>
@@ -38,7 +38,7 @@ export function StatusStrip({ briefing, status }: StatusStripProps) {
 
   return (
     <div className="bg-efb-bg border-b border-efb-line">
-      <div className="max-w-3xl mx-auto px-3 py-1.5 font-mono text-[11px] flex flex-wrap items-center gap-x-4 gap-y-1">
+      <div className="max-w-3xl mx-auto px-3 py-1.5 font-mono text-label flex flex-wrap items-center gap-x-4 gap-y-1">
         <span
           className={
             accidentCount > 0 ? 'text-efb-amber font-semibold' : 'text-efb-green'

@@ -22,6 +22,13 @@ export default {
           white: '#FFFFFF',
         },
       },
+      // rem tabanlı: Ayarlar'daki yazı ölçeğiyle birlikte büyür
+      fontSize: {
+        micro: '0.6875rem',
+        label: '0.75rem',
+        body: '0.9375rem',
+        title: '1.0625rem',
+      },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         mono: ['"B612 Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],

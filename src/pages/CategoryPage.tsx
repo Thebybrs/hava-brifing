@@ -93,7 +93,7 @@ export function CategoryPage() {
           role="group"
           aria-label="Doğruluk düzeyi filtresi"
         >
-          <span className="font-mono text-[10px] uppercase tracking-widest text-efb-muted mr-1">
+          <span className="font-mono text-label uppercase tracking-widest text-efb-muted mr-1">
             FİLTRE:
           </span>
           {FILTER_CHIPS.map((chip) => {

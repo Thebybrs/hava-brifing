@@ -129,13 +129,13 @@ export function AccidentCard({ item }: AccidentCardProps) {
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
             <span
-              className={`px-2 py-0.5 rounded font-mono text-[10px] font-bold uppercase tracking-wider ${occBadge.styleClass}`}
+              className={`px-2 py-0.5 rounded font-mono text-label font-bold uppercase tracking-wider ${occBadge.styleClass}`}
             >
               {occBadge.label}
             </span>
 
             {hasFatalities && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-efb-red/20 border border-efb-red text-efb-red font-mono text-[10px] font-bold uppercase tracking-wider">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-efb-red/20 border border-efb-red text-efb-red font-mono text-label font-bold uppercase tracking-wider">
                 <AlertOctagon className="w-3 h-3" aria-hidden="true" />
                 <span>ÖLÜMLÜ ({item.fatalities})</span>
               </span>
@@ -144,7 +144,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
             <ConfidenceChip confidence={item.confidence} />
 
             {item.occurred_at_utc && (
-              <span className="font-mono text-[10px] text-efb-muted px-1.5 py-0.5 rounded bg-efb-bg border border-efb-line">
+              <span className="font-mono text-label text-efb-muted px-1.5 py-0.5 rounded bg-efb-bg border border-efb-line">
                 {formatZulu(item.occurred_at_utc)} / {formatTrt(item.occurred_at_utc)}
               </span>
             )}
@@ -153,7 +153,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
           <div className="flex items-center gap-2">
             {read && (
               <span
-                className="inline-flex items-center gap-1 font-mono text-[10px] text-efb-muted"
+                className="inline-flex items-center gap-1 font-mono text-label text-efb-muted"
                 title="Okundu olarak işaretlendi"
               >
                 <CheckCircle2 className="w-3 h-3 text-efb-muted" aria-hidden="true" />
@@ -165,7 +165,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
         </div>
 
         {/* Başlık */}
-        <h3 className="text-[17px] font-semibold text-efb-white leading-snug break-words">
+        <h3 className="text-title font-semibold text-efb-white leading-snug break-words">
           {item.headline}
         </h3>
 
@@ -206,7 +206,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
         {/* Özet + Devamı */}
         <div className="space-y-1">
           <p
-            className={`text-[15px] leading-relaxed text-efb-text break-words ${
+            className={`text-body leading-relaxed text-efb-text break-words ${
               isLongSummary && !summaryExpanded ? 'line-clamp-3' : ''
             }`}
           >
@@ -240,7 +240,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
 
         {/* Neden Önemli */}
         <div className="bg-efb-bg/70 border border-efb-line rounded p-2.5 space-y-1">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-efb-amber font-semibold">
+          <div className="font-mono text-label uppercase tracking-widest text-efb-amber font-semibold">
             NEDEN ÖNEMLİ
           </div>
           <p className="text-xs text-efb-text leading-relaxed break-words">
@@ -283,7 +283,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
               ) : (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div className="space-y-1">
-                    <div className="font-mono text-[10px] uppercase tracking-widest text-efb-muted font-semibold">
+                    <div className="font-mono text-label uppercase tracking-widest text-efb-muted font-semibold">
                       TEKNİK BULGULAR
                     </div>
                     {item.technical_findings.length === 0 ? (
@@ -301,7 +301,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
                   </div>
 
                   <div className="space-y-1">
-                    <div className="font-mono text-[10px] uppercase tracking-widest text-efb-amber font-semibold">
+                    <div className="font-mono text-label uppercase tracking-widest text-efb-amber font-semibold">
                       OPERASYONEL BULGULAR
                     </div>
                     {item.operational_findings.length === 0 ? (
@@ -324,7 +324,7 @@ export function AccidentCard({ item }: AccidentCardProps) {
         </div>
 
         {/* Soruşturma durumu satırı */}
-        <div className="flex flex-wrap items-center justify-between gap-2 px-2.5 py-1.5 rounded bg-efb-bg/70 border border-efb-line/70 font-mono text-[11px]">
+        <div className="flex flex-wrap items-center justify-between gap-2 px-2.5 py-1.5 rounded bg-efb-bg/70 border border-efb-line/70 font-mono text-label">
           <span className="text-efb-muted">
             SORUŞTURMA:{' '}
             <strong className="text-efb-white font-semibold">

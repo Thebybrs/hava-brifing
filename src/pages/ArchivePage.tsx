@@ -80,7 +80,7 @@ export function ArchivePage() {
 
                   <div className="flex items-center gap-2">
                     {entry.has_fatal_accident && (
-                      <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-efb-red/15 border border-efb-red/50 text-efb-red font-mono text-[10px] font-bold uppercase tracking-wider">
+                      <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-efb-red/15 border border-efb-red/50 text-efb-red font-mono text-label font-bold uppercase tracking-wider">
                         <span
                           className="w-1.5 h-1.5 rounded-full bg-efb-red"
                           aria-hidden="true"
@@ -93,7 +93,7 @@ export function ArchivePage() {
                 </div>
 
                 <div className="flex items-center justify-between gap-2">
-                  <h2 className="text-sm sm:text-[15px] font-medium text-efb-white group-hover:text-efb-cyan transition-colors break-words">
+                  <h2 className="text-sm sm:text-body font-medium text-efb-white group-hover:text-efb-cyan transition-colors break-words">
                     {entry.headline}
                   </h2>
                   <ChevronRight
@@ -111,7 +111,7 @@ export function ArchivePage() {
                     return (
                       <span
                         key={key}
-                        className={`px-2 py-0.5 rounded border font-mono text-[10px] font-semibold ${meta.badgeClass}`}
+                        className={`px-2 py-0.5 rounded border font-mono text-label font-semibold ${meta.badgeClass}`}
                       >
                         {meta.shortLabel.toUpperCase()}: {count}
                       </span>

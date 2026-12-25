@@ -107,7 +107,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
         {/* Üst meta satırı */}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
-            <span className="px-1.5 py-0.5 rounded bg-efb-bg border border-efb-line font-mono text-[10px] uppercase tracking-wider text-efb-muted">
+            <span className="px-1.5 py-0.5 rounded bg-efb-bg border border-efb-line font-mono text-label uppercase tracking-wider text-efb-muted">
               {subcatLabel}
             </span>
 
@@ -117,7 +117,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
                 .map((reg) => (
                   <span
                     key={reg}
-                    className="px-1.5 py-0.5 rounded bg-efb-green/10 border border-efb-green/30 font-mono text-[10px] font-bold text-efb-green"
+                    className="px-1.5 py-0.5 rounded bg-efb-green/10 border border-efb-green/30 font-mono text-label font-bold text-efb-green"
                   >
                     {reg}
                   </span>
@@ -129,7 +129,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
           <div className="flex items-center gap-2">
             {read && (
               <span
-                className="inline-flex items-center gap-1 font-mono text-[10px] text-efb-muted"
+                className="inline-flex items-center gap-1 font-mono text-label text-efb-muted"
                 title="Okundu olarak işaretlendi"
               >
                 <CheckCircle2 className="w-3 h-3 text-efb-muted" aria-hidden="true" />
@@ -141,14 +141,14 @@ export function NewsCard({ item, category }: NewsCardProps) {
         </div>
 
         {/* Başlık */}
-        <h3 className="text-[17px] font-semibold text-efb-white leading-snug break-words">
+        <h3 className="text-title font-semibold text-efb-white leading-snug break-words">
           {item.headline}
         </h3>
 
         {/* Özet + Devamı */}
         <div className="space-y-1">
           <p
-            className={`text-[15px] leading-relaxed text-efb-text break-words ${
+            className={`text-body leading-relaxed text-efb-text break-words ${
               isLongSummary && !expanded ? 'line-clamp-3' : ''
             }`}
           >
@@ -182,7 +182,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
 
         {/* Neden Önemli */}
         <div className="bg-efb-bg/70 border border-efb-line rounded p-2.5 space-y-1">
-          <div className="font-mono text-[10px] uppercase tracking-widest text-efb-muted font-semibold">
+          <div className="font-mono text-label uppercase tracking-widest text-efb-muted font-semibold">
             NEDEN ÖNEMLİ
           </div>
           <p className="text-xs text-efb-text leading-relaxed break-words">
@@ -193,7 +193,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
         {/* Kategoriye özgü alt satır */}
         {isPilotingItem(item) && (
           <div className="bg-efb-green/5 border border-efb-green/30 rounded p-2.5 space-y-1">
-            <div className="font-mono text-[10px] uppercase tracking-widest text-efb-green font-semibold">
+            <div className="font-mono text-label uppercase tracking-widest text-efb-green font-semibold">
               OPS ÇIKARIMI
             </div>
             <p className="text-xs text-efb-text leading-relaxed break-words">
@@ -205,7 +205,7 @@ export function NewsCard({ item, category }: NewsCardProps) {
         {isAiItem(item) && (
           <div className="space-y-2">
             <div className="bg-efb-magenta/5 border border-efb-magenta/30 rounded p-2.5 space-y-1">
-              <div className="font-mono text-[10px] uppercase tracking-widest text-efb-magenta font-semibold">
+              <div className="font-mono text-label uppercase tracking-widest text-efb-magenta font-semibold">
                 GELİŞTİRİCİ ETKİSİ
               </div>
               <p className="text-xs text-efb-text leading-relaxed break-words">
@@ -215,13 +215,13 @@ export function NewsCard({ item, category }: NewsCardProps) {
 
             {item.entities.length > 0 && (
               <div className="flex flex-wrap items-center gap-1.5">
-                <span className="font-mono text-[10px] uppercase tracking-widest text-efb-muted">
+                <span className="font-mono text-label uppercase tracking-widest text-efb-muted">
                   MODELLER / AKTÖRLER:
                 </span>
                 {item.entities.map((ent) => (
                   <span
                     key={ent}
-                    className="px-2 py-0.5 rounded bg-efb-panel2 border border-efb-line font-mono text-[11px] text-efb-text font-medium"
+                    className="px-2 py-0.5 rounded bg-efb-panel2 border border-efb-line font-mono text-label text-efb-text font-medium"
                   >
                     {ent}
                   </span>
@@ -244,13 +244,13 @@ export function NewsCard({ item, category }: NewsCardProps) {
 
         {(isCommercialItem(item) || isEnergyItem(item)) && item.entities.length > 0 && (
           <div className="flex flex-wrap items-center gap-1.5">
-            <span className="font-mono text-[10px] uppercase tracking-widest text-efb-muted">
+            <span className="font-mono text-label uppercase tracking-widest text-efb-muted">
               AKTÖRLER:
             </span>
             {item.entities.map((entity) => (
               <span
                 key={entity}
-                className="px-2 py-0.5 rounded bg-efb-panel2 border border-efb-line font-mono text-[11px] text-efb-text font-medium"
+                className="px-2 py-0.5 rounded bg-efb-panel2 border border-efb-line font-mono text-label text-efb-text font-medium"
               >
                 {entity}
               </span>

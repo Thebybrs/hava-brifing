@@ -31,7 +31,7 @@ export function ImportanceBadge({
       role="img"
       aria-label={`Önem düzeyi: ${importance}/5`}
       title={`Önem düzeyi: ${importance}/5`}
-      className={`inline-flex items-center gap-1.5 font-mono text-[10px] ${className}`.trim()}
+      className={`inline-flex items-center gap-1.5 font-mono text-label ${className}`.trim()}
     >
       <span className="inline-flex items-end gap-[2px] h-3" aria-hidden="true">
         {LEVELS.map((level) => {
