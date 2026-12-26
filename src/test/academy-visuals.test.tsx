@@ -13,6 +13,34 @@ vi.mock('@/lib/cadet', async (importOriginal) => ({
 
 const indexOf = (id: string) => CADET_KNOWLEDGE_CARDS.findIndex((c) => c.id === id);
 
+describe('Pilot Akademi soruları', () => {
+  afterEach(cleanup);
+
+  it('her kartın takip sorusu ve https kaynağı var, kimlikler benzersiz', () => {
+    for (const card of CADET_KNOWLEDGE_CARDS) {
+      expect(card.followUp.question.trim(), card.id).toMatch(/\?$/);
+      expect(card.followUp.answer.length, card.id).toBeGreaterThan(40);
+      expect(new URL(card.source.url).protocol, card.id).toBe('https:');
+    }
+    expect(new Set(CADET_KNOWLEDGE_CARDS.map((c) => c.id)).size).toBe(CADET_KNOWLEDGE_CARDS.length);
+  });
+
+  it('takip sorusu ana cevaptan sonra gelir, kart değişince cevaplar kapanır', () => {
+    todayIndex = indexOf('qa_lift');
+    const { followUp } = CADET_KNOWLEDGE_CARDS[todayIndex]!;
+    render(<DailyKnowledgeCard />);
+    expect(screen.queryByText(followUp.question)).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Cevabı Gör' }));
+    expect(screen.queryByText(followUp.answer)).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Bu Cevabı Gör' }));
+    expect(screen.getByText(followUp.answer)).toBeTruthy();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Sonraki Bilgi' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Önceki Bilgi' }));
+    expect(screen.queryByText(followUp.question)).toBeNull();
+  });
+});
+
 describe('Pilot Akademi görselleri', () => {
   afterEach(cleanup);
 

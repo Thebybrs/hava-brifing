@@ -7,6 +7,8 @@ export interface DataFieldProps {
   value: ReactNode;
   tone?: 'default' | 'cyan' | 'green' | 'amber' | 'red';
   className?: string;
+  /** Uzun değeri kesmek yerine alt satıra geçirir */
+  wrap?: boolean;
 }
 
 const TONE_CLASS: Record<NonNullable<DataFieldProps['tone']>, string> = {
@@ -22,6 +24,7 @@ export function DataField({
   value,
   tone = 'default',
   className = '',
+  wrap = false,
 }: DataFieldProps) {
   const displayValue =
     value === null || value === undefined || value === '' ? '—' : value;
@@ -34,7 +37,7 @@ export function DataField({
         {label}
       </div>
       <div
-        className={`mt-0.5 font-mono text-xs font-semibold truncate ${TONE_CLASS[tone]}`}
+        className={`mt-0.5 font-mono text-xs font-semibold ${wrap ? 'break-words' : 'truncate'} ${TONE_CLASS[tone]}`}
       >
         {displayValue}
       </div>

@@ -4,10 +4,12 @@ import {
   BookOpen,
   ChevronLeft,
   ChevronRight,
+  ExternalLink,
   Eye,
   EyeOff,
   GraduationCap,
   Lightbulb,
+  MessageCircleQuestion,
   Plane,
   RotateCcw,
   Sparkles,
@@ -16,6 +18,7 @@ import { useState } from 'react';
 import { DataField } from '@/components/ui/DataField';
 import { Panel } from '@/components/ui/Panel';
 import { AIRCRAFT_IMAGES } from '@/data/aircraft-images';
+import type { KeyPoint } from '@/data/cadet-knowledge';
 import {
   getKnowledgeCardByIndex,
   getTodayKnowledgeCardIndex,
@@ -23,30 +26,76 @@ import {
 } from '@/lib/cadet';
 import { KnowledgeDiagram } from './KnowledgeDiagram';
 
+function KeyPointList({ points }: { points: KeyPoint[] }) {
+  return (
+    <ul className="space-y-1.5">
+      {points.map((p) => (
+        <li key={`${p.label}-${p.text}`} className="text-sm text-efb-text leading-relaxed">
+          <strong className="font-semibold text-efb-white">{p.label}: </strong>
+          {p.text}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function CommonMistake({ text }: { text: string }) {
+  return (
+    <div className="px-2.5 py-2 rounded bg-efb-amber/10 border border-efb-amber/30 flex items-start gap-2">
+      <Lightbulb className="w-3.5 h-3.5 text-efb-amber mt-1 shrink-0" aria-hidden="true" />
+      <p className="text-sm text-efb-text leading-relaxed">
+        <strong className="text-efb-amber font-semibold">Sık yapılan hata: </strong>
+        {text}
+      </p>
+    </div>
+  );
+}
+
+function RevealButton({
+  open,
+  onToggle,
+  showLabel,
+  hideLabel,
+}: {
+  open: boolean;
+  onToggle: () => void;
+  showLabel: string;
+  hideLabel: string;
+}) {
+  const Icon = open ? EyeOff : Eye;
+  return (
+    <button
+      type="button"
+      onClick={onToggle}
+      aria-expanded={open}
+      className="inline-flex items-center gap-1.5 px-3 py-2 rounded bg-efb-panel2 hover:bg-efb-line border border-efb-line font-mono text-xs text-efb-cyan font-semibold transition-colors"
+    >
+      <Icon className="w-3.5 h-3.5" aria-hidden="true" />
+      <span>{open ? hideLabel : showLabel}</span>
+    </button>
+  );
+}
+
 export function DailyKnowledgeCard() {
   const todayIdx = getTodayKnowledgeCardIndex();
   const [currentIndex, setCurrentIndex] = useState<number>(todayIdx);
   const [showAnswer, setShowAnswer] = useState<boolean>(false);
+  const [showFollowUp, setShowFollowUp] = useState<boolean>(false);
 
   const total = getTotalKnowledgeCardsCount();
   const card = getKnowledgeCardByIndex(currentIndex);
   const isToday = currentIndex === todayIdx;
   const aircraftImage = AIRCRAFT_IMAGES[card.id];
 
-  const handlePrev = () => {
+  const goTo = (index: number) => {
     setShowAnswer(false);
-    setCurrentIndex((prev) => (prev - 1 + total) % total);
+    setShowFollowUp(false);
+    setCurrentIndex((index + total) % total);
   };
 
-  const handleNext = () => {
-    setShowAnswer(false);
-    setCurrentIndex((prev) => (prev + 1) % total);
-  };
-
-  const handleResetToday = () => {
-    setShowAnswer(false);
-    setCurrentIndex(todayIdx);
-  };
+  const handlePrev = () => goTo(currentIndex - 1);
+  const handleNext = () => goTo(currentIndex + 1);
+  const handleResetToday = () => goTo(todayIdx);
 
   return (
     <Panel accent={card.badgeColor} className="p-4 space-y-3">
@@ -103,7 +152,7 @@ export function DailyKnowledgeCard() {
 
       {/* Kart Rozeti + Başlık */}
       <div className="space-y-1">
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
           <span
             className={`px-2 py-0.5 rounded border text-label font-mono font-bold uppercase tracking-wider ${
               card.badgeColor === 'cyan'
@@ -141,31 +190,33 @@ export function DailyKnowledgeCard() {
               </figcaption>
             </figure>
           )}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-            <DataField label="MOTOR MODELİ" value={card.aircraftSpec.engineModel} />
-            <DataField label="KOLTUK DÜZENİ" value={card.aircraftSpec.seatingCapacity} />
-            <DataField label="MAKS KALKIŞ (MTOW)" value={card.aircraftSpec.maxTakeoffWeightKg} tone="amber" />
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+            <DataField wrap label="Motor" value={card.aircraftSpec.engineModel} />
+            <DataField wrap label="İtki (motor başına)" value={card.aircraftSpec.engineThrust} />
+            <DataField wrap label="Koltuk (THY)" value={card.aircraftSpec.seatingCapacity} />
+            <DataField wrap label="Azami kalkış ağırlığı" value={card.aircraftSpec.maxTakeoffWeight} />
             <DataField
-              label="MENZİL / HIZ"
-              value={`${card.aircraftSpec.maxRangeNm} · ${card.aircraftSpec.typicalCruiseSpeed}`}
-              tone="green"
+              wrap
+              label="Menzil / hız"
+              value={`${card.aircraftSpec.range} · ${card.aircraftSpec.cruiseSpeed}`}
             />
+            <DataField wrap label="Kanat açıklığı" value={card.aircraftSpec.wingspan} />
           </div>
 
           <div className="bg-efb-bg/60 border border-efb-line rounded p-2.5 space-y-1">
             <div className="font-mono text-label uppercase tracking-wider text-efb-muted flex items-center gap-1.5">
               <Plane className="w-3 h-3 text-efb-muted" aria-hidden="true" />
-              <span>THY FİLOSUNDAKİ GÖREVİ</span>
+              <span>THY filosundaki görevi</span>
             </div>
-            <p className="text-xs text-efb-text leading-relaxed">{card.aircraftSpec.thyFleetRole}</p>
+            <p className="text-sm text-efb-text leading-relaxed">{card.aircraftSpec.thyFleetRole}</p>
           </div>
 
           <div className="bg-efb-panel2 border border-efb-line rounded p-2.5 space-y-1">
             <div className="font-mono text-label uppercase tracking-wider text-efb-muted font-bold flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5 text-efb-muted" aria-hidden="true" />
-              <span>MÜLAKAT TÜYOSU & TEKNİK ÖZELLİK</span>
+              <span>Mülakatta işine yarar</span>
             </div>
-            <p className="text-xs text-efb-white leading-relaxed">{card.aircraftSpec.interviewTip}</p>
+            <p className="text-sm text-efb-white leading-relaxed">{card.aircraftSpec.interviewTip}</p>
           </div>
         </div>
       )}
@@ -174,31 +225,26 @@ export function DailyKnowledgeCard() {
       {card.aviationTerm && (
         <div className="space-y-2.5">
           {card.diagram && <KnowledgeDiagram name={card.diagram} />}
-          <div className="bg-efb-bg/70 border border-efb-line rounded p-2.5 space-y-1">
+          <div className="bg-efb-bg/70 border border-efb-line rounded p-3 space-y-2">
             <div className="font-mono text-label uppercase tracking-wider text-efb-muted flex items-center gap-1.5">
               <BookOpen className="w-3 h-3 text-efb-green" aria-hidden="true" />
-              <span>TANIM</span>
+              <span>Tanım</span>
             </div>
-            <p className="text-xs text-efb-text leading-relaxed">{card.aviationTerm.shortDefinition}</p>
+            <p className="text-sm text-efb-text leading-relaxed">{card.aviationTerm.shortDefinition}</p>
+            <KeyPointList points={card.aviationTerm.keyPoints} />
           </div>
 
-          <div className="bg-efb-green/10 border border-efb-green/35 rounded p-2.5 space-y-1">
+          <div className="bg-efb-green/10 border border-efb-green/35 rounded p-3 space-y-1.5">
             <div className="font-mono text-label uppercase tracking-wider text-efb-green font-bold flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>KAPTAN PİLOTA VERİLECEK MÜLAKAT CEVABI</span>
+              <span>Mülakatta böyle anlat</span>
             </div>
-            <p className="text-xs text-efb-white leading-relaxed font-medium">
-              &quot;{card.aviationTerm.interviewAnswer}&quot;
+            <p className="text-sm text-efb-white leading-relaxed">
+              {card.aviationTerm.interviewAnswer}
             </p>
           </div>
 
-          <div className="px-2.5 py-1.5 rounded bg-efb-amber/10 border border-efb-amber/30 text-xs flex items-start gap-2">
-            <Lightbulb className="w-3.5 h-3.5 text-efb-amber mt-0.5 shrink-0" aria-hidden="true" />
-            <p className="text-label text-efb-muted leading-relaxed">
-              <strong className="text-efb-amber font-semibold">Sık Yapılan Hata: </strong>
-              {card.aviationTerm.commonMistake}
-            </p>
-          </div>
+          <CommonMistake text={card.aviationTerm.commonMistake} />
         </div>
       )}
 
@@ -208,48 +254,70 @@ export function DailyKnowledgeCard() {
           <div className="bg-efb-magenta/5 border border-efb-magenta/30 rounded p-3 space-y-2">
             <div className="font-mono text-label uppercase tracking-wider text-efb-magenta font-bold flex items-center gap-1.5">
               <Lightbulb className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>MÜLAKAT TEKNİK SORUSU ({card.technicalQa.category})</span>
+              <span>Soru // {card.technicalQa.category}</span>
             </div>
-            <p className="text-sm font-medium text-efb-white leading-relaxed">
+            <p className="text-body font-medium text-efb-white leading-relaxed">
               {card.technicalQa.question}
             </p>
-            <div className="text-label text-efb-muted font-mono italic">
-              İpucu: {card.technicalQa.hint}
-            </div>
+            <p className="text-sm text-efb-muted leading-relaxed">İpucu: {card.technicalQa.hint}</p>
           </div>
 
-          {/* Cevabı Gör / Gizle Butonu */}
-          <div>
-            <button
-              type="button"
-              onClick={() => setShowAnswer((prev) => !prev)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-efb-panel2 hover:bg-efb-line border border-efb-line font-mono text-xs text-efb-cyan font-semibold transition-colors"
-            >
-              {showAnswer ? (
-                <>
-                  <EyeOff className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Cevabı Gizle</span>
-                </>
-              ) : (
-                <>
-                  <Eye className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Cevabı Gör</span>
-                </>
-              )}
-            </button>
+          <RevealButton
+            open={showAnswer}
+            onToggle={() => setShowAnswer((prev) => !prev)}
+            showLabel="Cevabı Gör"
+            hideLabel="Cevabı Gizle"
+          />
 
-            {showAnswer && (
-              <div className="mt-2.5 p-3 rounded bg-efb-bg/80 border border-efb-magenta/40 text-xs text-efb-text leading-relaxed space-y-1.5 animate-fade-in">
+          {showAnswer && (
+            <div className="space-y-2.5 animate-fade-in">
+              <div className="p-3 rounded bg-efb-bg/80 border border-efb-magenta/40 space-y-2.5">
                 <div className="font-mono text-label uppercase tracking-wider text-efb-magenta font-bold">
-                  🎯 PROFESYONEL TEKNİK AÇIKLAMA
+                  Mülakatta böyle anlat
                 </div>
-                <p className="text-xs text-efb-white leading-relaxed">{card.technicalQa.detailedAnswer}</p>
+                <p className="text-sm text-efb-white leading-relaxed">{card.technicalQa.shortAnswer}</p>
+                <KeyPointList points={card.technicalQa.keyPoints} />
                 {card.diagram && <KnowledgeDiagram name={card.diagram} />}
               </div>
-            )}
-          </div>
+              <CommonMistake text={card.technicalQa.commonMistake} />
+            </div>
+          )}
         </div>
       )}
+
+      {/* Takip sorusu: soru kartında ancak ana cevap açıldıktan sonra gelir */}
+      {(!card.technicalQa || showAnswer) && (
+        <div className="border-t border-efb-line pt-3 space-y-2.5">
+          <div className="font-mono text-label uppercase tracking-wider text-efb-muted font-bold flex items-center gap-1.5">
+            <MessageCircleQuestion className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Kaptan bunu da sorabilir</span>
+          </div>
+          <p className="text-body font-medium text-efb-white leading-relaxed">
+            {card.followUp.question}
+          </p>
+          <RevealButton
+            open={showFollowUp}
+            onToggle={() => setShowFollowUp((prev) => !prev)}
+            showLabel="Bu Cevabı Gör"
+            hideLabel="Bu Cevabı Gizle"
+          />
+          {showFollowUp && (
+            <p className="p-3 rounded bg-efb-bg/80 border border-efb-line text-sm text-efb-white leading-relaxed animate-fade-in">
+              {card.followUp.answer}
+            </p>
+          )}
+        </div>
+      )}
+
+      <a
+        href={card.source.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-1 text-label text-efb-muted hover:text-efb-cyan underline underline-offset-2"
+      >
+        Kaynak: {card.source.label}
+        <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
+      </a>
     </Panel>
   );
 }
