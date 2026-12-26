@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T05:57:00.253Z",
-  "latest": "2026-12-25",
+  "updated_at": "2026-12-26T05:49:22.115Z",
+  "latest": "2026-12-26",
   "briefings": [
+    {
+      "date": "2026-12-26",
+      "path": "2026-12-26.json",
+      "headline": "EASA 2027 Emniyet Önceliklerini Açıkladı, Atlas Air B747-8 Basınç Kaybı Yaşadı",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 2,
+        "piloting_and_ops": 2,
+        "ai_developments": 1,
+        "tupras_energy": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-26T05:49:22.110Z"
+    },
     {
       "date": "2026-12-25",
       "path": "2026-12-25.json",

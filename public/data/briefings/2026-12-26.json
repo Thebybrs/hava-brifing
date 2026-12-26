@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:49:22.110Z",
+  "window": {
+    "from": "2026-12-25T05:48:21.371Z",
+    "to": "2026-12-26T05:48:21.371Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "EASA 2027 Emniyet Önceliklerini Açıkladı, Atlas Air B747-8 Basınç Kaybı Yaşadı",
+  "tldr": [
+    "Atlas Air Boeing 747-87UF Goose Bay yakınlarında bleed air ve kabin basınç kaybı yaşadı.",
+    "EASA, 2027 yılı için operasyonel riskleri hedefleyen ilk 10 havacılık emniyeti önceliğini yayınladı.",
+    "FAA, en büyük 737 MAX varyantının sertifikasyon sürecinde sona yaklaşıyor.",
+    "EPDK, rafinör ve dağıtıcı şirketlerin zorunlu petrol stoku tamamlama sürelerini 1 Nisan 2027'ye uzattı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "FAA, Yıllardır Beklenen En Büyük Boeing 737 MAX Modelini Sertifiye Ediyor",
+        "summary": "AP kaynaklarına dayandırılan bilgilere göre FAA, yıllar süren gecikmelerin ardından Boeing'in en büyük 737 MAX varyantının sertifikasyon sürecini ilerletiyor.",
+        "why_it_matters": "Boeing'in dar gövdeli pazar payı ve 737 MAX programının geleceği için dönüm noktasıdır.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "Boeing 737 MAX",
+          "FAA",
+          "Certification"
+        ],
+        "subcategory": "boeing",
+        "entities": [
+          "Boeing",
+          "FAA",
+          "Boeing 737 MAX"
+        ],
+        "id": "1f9d1a2eb0",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbU9UQ2lZalZQMF84TzQwcUMtbGlYVEhwTXVNM0U5MEl6TXF4TUsyYkNNU1llVXFqS3UzZ2tFMkNFWFVRMHpZRDc3RzJpdmtFZ0ZKMzZLRWhVUDNfdllSMklFQy1DWUFUekVrWkF0bWJxOTQ5bm51NDFMX1hWMUpBMlZuU0hra3lVZjAxVmxmSnBTQVZXT0xIX1JDcTNvVVJFaWY2WEtxcXNCNEt1UnhBM0FITU45LXgyLUtmZ1M1LVJLb0pJcnk1RzhLNFotT01hYTJ0WDFZcHBkTklfSTlCZDc3aW1mZmlUaEM2Ry1ETldncS1WQm1TQVJCWHhDdy1uN0E?oc=5",
+            "published_at": "2026-12-25T12:23:06.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Air India, Ocak 2027'de Airbus A350 ile Delhi-Toronto Seferlerini Başlatıyor",
+        "summary": "Air India, Ocak 2027'den itibaren Airbus A350 uçaklarıyla günlük non-stop Delhi-Toronto uçuşlarını başlatacağını duyurdu. Bu hamle, havayolunun geniş gövdeli filo kapasitesini uluslararası uzun menzilli hatlarda güçlendirme stratejisinin bir parçası.",
+        "why_it_matters": "Geniş gövdeli pazar dinamikleri ve uzun menzilli Airbus A350 operasyonları açısından kritik bir rota açılışıdır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Air India",
+          "Airbus A350",
+          "Route Network"
+        ],
+        "subcategory": "route_network",
+        "entities": [
+          "Air India",
+          "Airbus A350",
+          "Delhi",
+          "Toronto"
+        ],
+        "id": "25d6793937",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMHkyYmxfTkxUWjk0MjhIN1BqMlJHUjRmekhUSXI5R2x3eGpacmF0NEpBRGp5eUJMS211T3FBMGpGNFJ5aVpPemd6SWFGZ1B5WnhCUjUwSUEtUnpLeGhEd25rOUhSZHdHM0RtaTBxckxQR3hkVURRUDNqWXVTemVMNWoxNXdlNTc0QXR6dVZ1SWg4NUhhTnphNC1uQmRJZWg2b1hLQ2NSUU9WQzNSdFZnT19kVjhtM2IyQ1dDSThjQ3VIVFVmaXU3bmlOUDFJRkdlbEV3Y0ZiRXA2OHlrRUF2M3BhQmZIeHVzN2fSAe8BQVVfeXFMTXVnTFJ4SlhaTk9CRV95a2JybGJISC1qdTFCQlltZlF0LWdsVlZ2TWFNVXVmVE9LV0NQSE83Q2N5NW5XU3NpenVSQlAyXzQ5emIySV9BeVczYlpqWUJKNjd2aUtkdWtHYnJOalVITHhwMUxUeHJoc2VLMUp3bUJNWUx6UFJ3WVItdkpCV0MzODBzNXdtdXplY3lqS3UxSE9uTlVGN0xPaEFYbEM5QldXdEVQZG9LNU16RDNSM2UySUIwREEtWmpJYXhUdVZLanBLV2NMNmNEcGM5ZzJXcnB1Q09PaWJnM1F1aktiN1IxNmM?oc=5",
+            "published_at": "2026-12-26T04:48:11.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Yeni Avustralyalı Havayolu İlk Boeing 737 MAX Teslimatını Aldı",
+        "summary": "Qantas ve Virgin Australia ile rekabet etmeye hazırlanan yeni Avustralyalı havayolu, ilk Boeing 737 MAX uçağını teslim aldı. Teslimat, yeni kurulan operatörün bölgesel pazardaki rekabet gücünü artırmayı hedefliyor.",
+        "why_it_matters": "Yeni kurulan bir operatörün filosuna kattığı ilk Boeing 737 MAX ile pazar payı mücadelesini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing 737 MAX",
+          "Fleet"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Boeing 737 MAX",
+          "Qantas",
+          "Virgin Australia"
+        ],
+        "id": "9bd081965e",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92UjJxeUZYcHh3UWlRYmRqX0lRa1JXRFota2g1M0YzSFg2eFM3SnRfWjFyNFRUSGhnQlQ0UU5sSTJ3YjN5Y1BHU0JEMWw0MVoxcEMtYk1UNkp2bHpZMFVDRmt2U3pDOGhVMk1HQnBmcUFQZw?oc=5",
+            "published_at": "2026-12-26T04:23:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Atlas Air Boeing 747-8 Goose Bay Yakınlarında Basınç Kaybı Yaşadı",
+        "summary": "Atlas Air şirketine ait bir Boeing 747-87UF uçağı, 25 Aralık 2026 tarihinde Goose Bay yakınlarında uçuş sırasında bleed air arızası ve kabin basınç kaybı yaşadı. Olay sonrası uçuş emniyetli bir şekilde seyrini sürdürdü veya yönlendirildi.",
+        "why_it_matters": "Geniş gövdeli kargo uçaklarında meydana gelen sistem arızaları ve kabin basınç kaybı acil durum prosedürleri açısından önemlidir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing 747-8",
+          "Bleed Air",
+          "Cabin Pressure"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-25T00:00:00Z",
+        "location": "Goose Bay, Kanada",
+        "aircraft_type": "Boeing 747-87UF",
+        "registration": "N857GT",
+        "operator": "Atlas Air",
+        "flight_number": null,
+        "flight_phase": "cruise",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "bleed air problem",
+          "loss of cabin pressure"
+        ],
+        "operational_findings": [
+          "near Goose Bay"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "7429615408",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rdDJoMUlqRF9UVGdoZktTQzFrWERLdkkyQjNRWTlMcGNNNEpZanlFMjR6ZXQ3MFUzblNCVHVYRGFENFVjYWVlVUxTOGs1N3Y3N002WXp3?oc=5",
+            "published_at": "2026-12-26T03:13:56.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "The Aviation Herald",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hT2VRcnZ6US1uaWhPSFlKX2JzYkJramVwRlp0dmlzZE5iTmVxZTZjYXQ1VWlEcXpST2h0aHI1UVJ2SWw2cEg1QXN4YTQ5a3VqUXgyd1JvS3c?oc=5",
+            "published_at": "2026-12-25T20:13:01.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "United Airlines Airbus A321neo First Officer Medical Emergency Nedeniyle Denver'a İndi",
+        "summary": "Boston'dan Denver'a uçuş gerçekleştiren United Airlines'a ait Airbus A321neo uçağında First Officer uçuş sırasında medical emergency yaşadı. Uçak Denver'a güvenli bir şekilde iniş yaparken, yer personeli uçağı karşıladı.",
+        "why_it_matters": "Kokpitte pilot incapacitation durumunda CRM ve two-crew operasyon prosedürlerinin uygulanmasını gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus A321neo",
+          "Medical Emergency",
+          "CRM"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Denver, ABD",
+        "aircraft_type": "Airbus A321neo",
+        "registration": null,
+        "operator": "United Airlines",
+        "flight_number": "800",
+        "flight_phase": "cruise",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "in-flight medical emergency",
+          "safe landing in Denver"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "ad2b30e8eb",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/united-first-officer-incapacitated/",
+            "published_at": "2026-12-25T13:05:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "EASA 2027 Yılı İçin İlk 10 Havacılık Emniyeti Önceliğini Belirledi",
+        "summary": "EASA (European Union Aviation Safety Agency), 2027 yılına yönelik Avrupa Emniyet Planı'nı yayınlayarak havacılık operasyonlarında en yüksek riski oluşturan 10 emniyet önceliğini ilk kez açıkladı.",
+        "why_it_matters": "Gelecek dönem EASA regülasyonları ve emniyet odak noktaları açısından pilotlar ve operatörler için rehber niteliğindedir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "EASA",
+          "Safety",
+          "Regulation"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "EASA"
+        ],
+        "operational_takeaway": "EASA'nın belirlediği yeni emniyet öncelikleri doğrultusunda operasyonel risk değerlendirmeleri gözden geçirilmelidir.",
+        "id": "bee68586cb",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/easa-top-10-aviation-safety-priorities/",
+            "published_at": "2026-12-25T19:26:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "FAA, Güncellenmiş Aeronautical Information Manual (AIM) Yayınına Geçti",
+        "summary": "FAA tarafından revize edilen Aeronautical Information Manual (AIM) yürürlüğe girdi. Güncelleme, uçuş planlama kaynakları ile Instrument Approach Procedures ve bunlara eşlik eden irtifa kısıtlamalarında yeni rehberlikler içeriyor.",
+        "why_it_matters": "Instrument approach ve uçuş planlama prosedürlerinde yapılan güncellemeler doğrudan kokpit operasyonlarını etkiler.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "AIM",
+          "Procedures"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Instrument approach sırasındaki irtifa kısıtlamaları ve güncellenen AIM prosedürleri brifinglerde dikkate alınmalıdır.",
+        "id": "e65e5a7c51",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/revised-faa-aim-takes-effect/",
+            "published_at": "2026-12-25T16:17:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "AI Sektöründe Güvenlik Endişeleri Nedeniyle 'Pace-Quitting' Akımı Başladı",
+        "summary": "Yapay zeka araştırmacılarının, geliştirme hızının emniyeti geride bırakacağı korkusuyla projelerden ayrılması ('pace-quitting') 2026 yılında dikkat çekici bir trend haline geldi. Bu durum, 2027 ve sonrasında süper zeka yarışını şekillendirecek regülasyon baskılarını artırıyor.",
+        "why_it_matters": "Yapay zeka güvenlik regülasyonları ve sektörün genel gelişme hızı üzerinde belirleyici bir etkiye sahiptir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "AI Safety",
+          "Regulation",
+          "Research"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "AI Researchers"
+        ],
+        "developer_impact": "Güvenlik ve regülasyon odaklı yeni uyumluluk gereksinimleri yapay zeka geliştirme süreçlerini doğrudan etkileyebilir.",
+        "id": "6f0bc6f4b2",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+            "published_at": "2026-12-25T23:25:29.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "tupras_energy": [
+      {
+        "headline": "Akaryakıt Şirketlerine Zorunlu Petrol Stoku İçin Ek Süre Tanındı",
+        "summary": "Rafinerici ve dağıtıcı şirketlerin piyasaya sürdükleri zorunlu petrol stoklarını yeniden yerine koyma süreleri 3 ay uzatılarak 1 Nisan 2027 tarihine ertelendi.",
+        "why_it_matters": "Akaryakıt tedarik zinciri ve rafineri stok yönetimi operasyonları açısından planlama esnekliği sağlar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Rafineri",
+          "Stok",
+          "Enerji Regülasyonu"
+        ],
+        "subcategory": "regulation_carbon",
+        "entities": [
+          "EPDK",
+          "Rafineriler"
+        ],
+        "planning_impact": "Zorunlu stok tamamlama süresinin uzatılması, rafinerilerin dönemsel stok maliyeti ve operasyonel planlamasını 2027 ilk çeyreğine kadar esnetmektedir.",
+        "id": "68619a10c6",
+        "sources": [
+          {
+            "name": "Enerji Günlüğü",
+            "url": "https://www.enerjigunlugu.net/akaryakit-sirketlerine-stok-tamamlamada-ek-sure-71141h.htm",
+            "published_at": "2026-12-25T07:48:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 24,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 271,
+    "rss_items_used": 73,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 60741
+  }
+}
