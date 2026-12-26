@@ -64,7 +64,10 @@ export type KnowledgeDiagramKey =
   | 'altimetry'
   | 'takeoff_speeds'
   | 'stabilized_approach'
-  | 'swept_wing';
+  | 'swept_wing'
+  | 'microburst'
+  | 'crosswind'
+  | 'wake_turbulence';
 
 export interface CadetKnowledgeCard {
   id: string;
@@ -249,6 +252,7 @@ export const CADET_KNOWLEDGE_CARDS: CadetKnowledgeCard[] = [
   },
   {
     id: 'qa_windshear',
+    diagram: 'microburst',
     type: 'technical_qa',
     title: 'Microburst Neden Bu Kadar Tehlikeli?',
     subtitle: 'Alçak irtifada rüzgâr kesmesi (windshear)',
@@ -676,6 +680,7 @@ export const CADET_KNOWLEDGE_CARDS: CadetKnowledgeCard[] = [
   },
   {
     id: 'qa_wake_turbulence',
+    diagram: 'wake_turbulence',
     type: 'technical_qa',
     title: "A350'nin Arkasından İnerken",
     subtitle: 'Kuyruk türbülansı (wake turbulence)',
@@ -866,6 +871,7 @@ export const CADET_KNOWLEDGE_CARDS: CadetKnowledgeCard[] = [
   },
   {
     id: 'qa_crosswind',
+    diagram: 'crosswind',
     type: 'technical_qa',
     title: 'Yan Rüzgârda Nasıl İnilir?',
     subtitle: 'Crab ve de-crab',

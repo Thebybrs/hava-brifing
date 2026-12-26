@@ -296,11 +296,194 @@ function SweptWingDiagram() {
   );
 }
 
+/** Üstten görünen küçük uçak; burnu yukarı bakar, merkezi `x,y` */
+function PlaneTop({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) {
+  return (
+    <path
+      d="M0 -22C2 -20 3 -16 3 -12V-5L23 8V12L3 6V15L9 20V23L0 21L-9 23V20L-3 15V6L-23 12V8L-3 -5V-12C-3 -16 -2 -20 0 -22Z"
+      className="fill-efb-white"
+      transform={`translate(${x} ${y}) rotate(${rotate})`}
+    />
+  );
+}
+
+function MicroburstDiagram() {
+  const zones = [
+    { x: 56, no: '1', name: 'Karşı rüzgâr', note: 'hız artar', tone: 'fill-efb-green' },
+    { x: 160, no: '2', name: 'Aşağı akım', note: 'uçak çöker', tone: 'fill-efb-amber' },
+    { x: 264, no: '3', name: 'Arka rüzgâr', note: 'hız düşer', tone: 'fill-efb-red' },
+  ];
+  return (
+    <Frame
+      height={222}
+      label="Microburst içinden geçen uçak sırasıyla karşı rüzgâr, aşağı akım ve arka rüzgârla karşılaşır; hız önce artar, sonra hızla düşer."
+    >
+      {/* Fırtına bulutu */}
+      <path
+        d="M104 44C90 44 86 28 100 24C100 10 122 4 132 12C142 0 170 0 178 12C194 4 214 12 212 26C228 28 226 44 212 44Z"
+        className="fill-efb-panel2 stroke-efb-muted"
+      />
+      <text x="158" y="33" textAnchor="middle" fontSize="11" className="fill-efb-text">
+        Fırtına bulutu
+      </text>
+
+      {/* Aşağı akım ve yere çarpınca yanlara yayılan hava */}
+      {[136, 160, 184].map((x) => (
+        <Arrow key={x} x1={x} y1={50} x2={x} y2={78} className="text-efb-blue" />
+      ))}
+      <Arrow x1={160} y1={118} x2={160} y2={142} className="text-efb-blue" />
+      <Arrow x1={138} y1={126} x2={92} y2={146} className="text-efb-blue" />
+      <Arrow x1={182} y1={126} x2={228} y2={146} className="text-efb-blue" />
+      <Arrow x1={78} y1={150} x2={20} y2={150} className="text-efb-blue" />
+      <Arrow x1={242} y1={150} x2={300} y2={150} className="text-efb-blue" />
+      <line x1="12" y1="164" x2="308" y2="164" className="stroke-efb-muted" />
+
+      {/* Uçağın yolu */}
+      <path
+        d="M14 98C54 92 92 80 126 88C182 100 220 116 292 134"
+        fill="none"
+        strokeWidth="2"
+        strokeDasharray="6 3"
+        className="stroke-efb-cyan"
+      />
+      <PlaneSide x={50} y={90} rotate={-6} />
+
+      {zones.map((z) => (
+        <g key={z.no}>
+          <text x={z.x} y="184" textAnchor="middle" fontSize="11" className="fill-efb-text">
+            {z.no}. {z.name}
+          </text>
+          <text x={z.x} y="200" textAnchor="middle" fontSize="11" className={`${MONO} ${z.tone}`}>
+            {z.note}
+          </text>
+        </g>
+      ))}
+      <text x="160" y="216" textAnchor="middle" fontSize="10" className="fill-efb-muted">
+        Çizim ölçekli değildir
+      </text>
+    </Frame>
+  );
+}
+
+function CrosswindDiagram() {
+  return (
+    <Frame
+      height={250}
+      label="Yan rüzgârda uçak pist eksenini burnu rüzgâra dönük izler; teker koymadan hemen önce burun pist eksenine alınır."
+    >
+      {/* Pist (üstten) ve uzatılmış ekseni */}
+      <rect x="132" y="8" width="56" height="112" className="fill-efb-panel2 stroke-efb-line" />
+      {[140, 149, 158, 167, 176].map((x) => (
+        <rect key={x} x={x} y="104" width="4" height="12" className="fill-efb-muted" />
+      ))}
+      <line x1="160" y1="14" x2="160" y2="98" strokeDasharray="8 6" className="stroke-efb-muted" />
+      <line x1="160" y1="120" x2="160" y2="240" strokeDasharray="3 4" className="stroke-efb-cyan" />
+
+      <PlaneTop x={160} y={66} />
+      <PlaneTop x={160} y={196} rotate={-18} />
+      {/* Burnun baktığı yön */}
+      <line x1="152" y1="172" x2="142" y2="141" strokeDasharray="3 3" className="stroke-efb-amber" />
+
+      {/* Rüzgâr */}
+      {[44, 128, 212].map((y) => (
+        <Arrow key={y} x1={16} y1={y} x2={72} y2={y} className="text-efb-blue" />
+      ))}
+      <text x="16" y="32" fontSize="13" className={`${MONO} fill-efb-blue`}>
+        Rüzgâr
+      </text>
+
+      <text x="200" y="56" fontSize="13" className={`${MONO} fill-efb-green`}>
+        2. De-crab
+      </text>
+      <text x="200" y="72" fontSize="11" className="fill-efb-text">
+        Teker koymadan
+      </text>
+      <text x="200" y="86" fontSize="11" className="fill-efb-text">
+        önce burun eksende
+      </text>
+
+      <text x="200" y="186" fontSize="13" className={`${MONO} fill-efb-amber`}>
+        1. Crab
+      </text>
+      <text x="200" y="202" fontSize="11" className="fill-efb-text">
+        Burun rüzgâra dönük,
+      </text>
+      <text x="200" y="216" fontSize="11" className="fill-efb-text">
+        yol pist ekseninde
+      </text>
+      <text x="308" y="242" textAnchor="end" fontSize="10" className="fill-efb-muted">
+        Açı abartılı çizildi
+      </text>
+    </Frame>
+  );
+}
+
+function WakeTurbulenceDiagram() {
+  return (
+    <Frame
+      height={206}
+      label="Öndeki büyük uçağın girdapları kendi süzülüş yolunun altına çöker. Arkadaki uçak bu yolun üstünde kalır ve daha ileriye teker koyar."
+    >
+      {/* Pist */}
+      <line x1="12" y1="160" x2="308" y2="160" className="stroke-efb-line" />
+      <rect x="128" y="158" width="180" height="5" rx="1" className="fill-efb-white" />
+
+      {/* Öndeki uçağın yolu ve altına çöken girdaplar */}
+      <line x1="12" y1="76" x2="172" y2="156" strokeWidth="1.75" className="stroke-efb-muted" />
+      {[
+        [38, 104],
+        [72, 121],
+        [106, 138],
+      ].map(([x, y]) => (
+        <path
+          key={x}
+          d="M9 0A9 9 0 1 1 0 -9A6.5 6.5 0 1 1 -6.5 0A4 4 0 1 0 0 -3"
+          fill="none"
+          strokeWidth="1.75"
+          transform={`translate(${x} ${y})`}
+          className="stroke-efb-amber"
+        />
+      ))}
+      <text x="12" y="142" fontSize="11" className={`${MONO} fill-efb-amber`}>
+        Girdap
+      </text>
+      <text x="12" y="155" fontSize="11" className="fill-efb-text">
+        aşağı çöker
+      </text>
+
+      {/* Arkadaki uçağın yolu */}
+      <line x1="12" y1="26" x2="272" y2="156" strokeWidth="2" className="stroke-efb-green" />
+      <PlaneSide x={76} y={54} rotate={27} />
+      <text x="112" y="42" fontSize="13" className={`${MONO} fill-efb-green`}>
+        Sen: yolun üstünde kal
+      </text>
+      <text x="152" y="58" fontSize="11" className="fill-efb-text">
+        ve daha ileriye in
+      </text>
+
+      <circle cx="172" cy="158" r="4" className="fill-efb-amber" />
+      <text x="168" y="180" textAnchor="middle" fontSize="11" className="fill-efb-text">
+        Büyük uçak
+      </text>
+      <circle cx="274" cy="158" r="4" className="fill-efb-green" />
+      <text x="274" y="180" textAnchor="middle" fontSize="11" className="fill-efb-text">
+        Sen
+      </text>
+      <text x="221" y="198" textAnchor="middle" fontSize="10" className="fill-efb-muted">
+        Teker koyma noktaları (ölçekli değildir)
+      </text>
+    </Frame>
+  );
+}
+
 const DIAGRAMS: Record<KnowledgeDiagramKey, () => JSX.Element> = {
   altimetry: AltimetryDiagram,
   takeoff_speeds: TakeoffSpeedsDiagram,
   stabilized_approach: StabilizedApproachDiagram,
   swept_wing: SweptWingDiagram,
+  microburst: MicroburstDiagram,
+  crosswind: CrosswindDiagram,
+  wake_turbulence: WakeTurbulenceDiagram,
 };
 
 export function KnowledgeDiagram({ name }: { name: KnowledgeDiagramKey }) {
