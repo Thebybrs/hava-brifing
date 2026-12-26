@@ -1,6 +1,9 @@
-// src/components/academy/KnowledgeDiagram.tsx — Pilot Akademi kartlarının şemaları (satır içi SVG, çevrimdışı da çalışır)
+// src/components/academy/KnowledgeDiagram.tsx — Pilot Akademi kartlarının şemaları (SVG, çevrimdışı da çalışır)
 
 import type { ReactNode } from 'react';
+import wakeImg from '@/assets/academy/kuyruk-turbulansi.webp';
+import microburstImg from '@/assets/academy/microburst.webp';
+import crosswindImg from '@/assets/academy/yan-ruzgar.webp';
 import type { KnowledgeDiagramKey } from '@/data/cadet-knowledge';
 
 const MONO = 'font-mono font-bold';
@@ -296,11 +299,136 @@ function SweptWingDiagram() {
   );
 }
 
+/** Gemini ile üretilen yazısız çizim; Türkçe yazılar ve oklar üstüne kodla eklenir */
+function Illustration({ src, label, children }: { src: string; label: string; children: ReactNode }) {
+  return (
+    <Frame height={180} label={`${label} Temsili çizim.`}>
+      <image href={src} width="320" height="180" />
+      {children}
+      <text x="312" y="11" textAnchor="end" fontSize="8" className="fill-efb-muted">
+        Temsili çizim
+      </text>
+    </Frame>
+  );
+}
+
+function MicroburstDiagram() {
+  const zones = [
+    { x: 54, name: '1. Karşı rüzgâr', note: 'hız artar', tone: 'fill-efb-green' },
+    { x: 160, name: '2. Aşağı akım', note: 'uçak çöker', tone: 'fill-efb-amber' },
+    { x: 266, name: '3. Arka rüzgâr', note: 'hız düşer', tone: 'fill-efb-red' },
+  ];
+  return (
+    <Illustration
+      src={microburstImg}
+      label="Microburst içinden geçen uçak sırasıyla karşı rüzgâr, aşağı akım ve arka rüzgârla karşılaşır; hız önce artar, sonra hızla düşer."
+    >
+      <path
+        d="M106 87C136 82 160 84 190 94C224 105 256 111 300 114"
+        fill="none"
+        strokeWidth="1.75"
+        strokeDasharray="5 3"
+        className="stroke-efb-white"
+      />
+      <Arrow x1={50} y1={127} x2={12} y2={127} className="text-efb-blue" />
+      <Arrow x1={270} y1={127} x2={308} y2={127} className="text-efb-blue" />
+      {zones.map((z) => (
+        <g key={z.name} textAnchor="middle" fontSize="11">
+          <text x={z.x} y="153" className="fill-efb-text">
+            {z.name}
+          </text>
+          <text x={z.x} y="168" className={`${MONO} ${z.tone}`}>
+            {z.note}
+          </text>
+        </g>
+      ))}
+    </Illustration>
+  );
+}
+
+function CrosswindDiagram() {
+  return (
+    <Illustration
+      src={crosswindImg}
+      label="Soldan esen yan rüzgârda uçak pist eksenini burnu rüzgâra dönük izler; teker koymadan hemen önce burun pist eksenine alınır."
+    >
+      <g strokeWidth="1.25" strokeDasharray="2 3" className="stroke-efb-cyan">
+        <line x1="160" y1="102" x2="160" y2="113" />
+        <line x1="160" y1="167" x2="160" y2="180" />
+      </g>
+
+      <text x="12" y="34" fontSize="13" className={`${MONO} fill-efb-blue`}>
+        Rüzgâr
+      </text>
+      <Arrow x1={12} y1={43} x2={66} y2={43} className="text-efb-blue" />
+
+      <text x="198" y="42" fontSize="13" className={`${MONO} fill-efb-green`}>
+        2. De-crab
+      </text>
+      <g fontSize="11" className="fill-efb-text">
+        <text x="198" y="57">
+          Teker koymadan
+        </text>
+        <text x="198" y="71">
+          önce burun eksende
+        </text>
+      </g>
+
+      <text x="198" y="126" fontSize="13" className={`${MONO} fill-efb-amber`}>
+        1. Crab
+      </text>
+      <g fontSize="11" className="fill-efb-text">
+        <text x="198" y="141">
+          Burun rüzgâra dönük,
+        </text>
+        <text x="198" y="155">
+          yol pist ekseninde
+        </text>
+      </g>
+    </Illustration>
+  );
+}
+
+function WakeTurbulenceDiagram() {
+  return (
+    <Illustration
+      src={wakeImg}
+      label="Öndeki büyük uçağın girdapları kendi süzülüş yolunun altına çöker. Arkadaki uçak bu yolun üstünde kalır ve daha ileriye teker koyar."
+    >
+      <Arrow x1={108} y1={44} x2={150} y2={62} className="text-efb-green" />
+      <text x="116" y="32" fontSize="13" className={`${MONO} fill-efb-green`}>
+        Sen: yolun üstünde kal
+      </text>
+
+      <text x="10" y="134" fontSize="13" className={`${MONO} fill-efb-amber`}>
+        Girdap
+      </text>
+      <text x="10" y="148" fontSize="11" className="fill-efb-text">
+        aşağı çöker
+      </text>
+
+      <circle cx="176" cy="157" r="3.5" className="fill-efb-amber" />
+      <circle cx="292" cy="157" r="3.5" className="fill-efb-green" />
+      <g fontSize="11" className="fill-efb-text">
+        <text x="176" y="173" textAnchor="middle">
+          Onun teker noktası
+        </text>
+        <text x="312" y="173" textAnchor="end">
+          Seninki ileride
+        </text>
+      </g>
+    </Illustration>
+  );
+}
+
 const DIAGRAMS: Record<KnowledgeDiagramKey, () => JSX.Element> = {
   altimetry: AltimetryDiagram,
   takeoff_speeds: TakeoffSpeedsDiagram,
   stabilized_approach: StabilizedApproachDiagram,
   swept_wing: SweptWingDiagram,
+  microburst: MicroburstDiagram,
+  crosswind: CrosswindDiagram,
+  wake_turbulence: WakeTurbulenceDiagram,
 };
 
 export function KnowledgeDiagram({ name }: { name: KnowledgeDiagramKey }) {
