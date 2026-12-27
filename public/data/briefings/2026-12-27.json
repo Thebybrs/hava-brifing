@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:40:05.142Z",
+  "window": {
+    "from": "2026-12-26T05:39:19.726Z",
+    "to": "2026-12-27T05:39:19.726Z"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "headline": "SFO Havalimanı'nda Hava Koşulları ve ATC Eksikliği Nedeniyle 9 Saati Bulan Gecikmeler Yaşandı",
+  "tldr": [
+    "SFO Havalimanı'nda fırtınalı hava ve ATC yetersizliği nedeniyle varış oranları düşerken uçuşlar 9 saate varan gecikmelerle karşılaştı.",
+    "Airbus, 2026 yılı hedefleri olan 870 uçak teslimatına ulaşmak için Aralık ayında rekor sayıda teslimat yapmayı hedefliyor.",
+    "HAVELSAN, Türk Hava Yolları'na yeni bir Boeing 737 tam uçuş simülatörünün teslimatını gerçekleştirdi.",
+    "ABD'de, belirli açık kaynak yapay zeka modellerinin indirilmesinde kimlik doğrulaması zorunluluğu getiren yeni bir yasa tasarısı sunuldu."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Airbus, 2026 Hedefleri İçin Aralık Ayında Rekor Teslimat Yapmak Zorunda",
+        "summary": "Airbus, 2026 yılı teslimat hedefi olan 870 uçak rakamına ulaşabilmek için yılın son ayında 70'ten fazla uçağı sahiplerine ulaştırmak zorunda. Üretici, yıl sonu kapanışını yakalamak adına yoğun bir sevkiyat temposu yürütüyor.",
+        "why_it_matters": "Tedarik zinciri ve üretim kapasitesinin endüstriyel sağlığı açısından kritik bir göstergedir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Deliveries",
+          "Production"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "3f6fba00f6",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGF2MldkdE1OTWN0TUFmU0o4cUt5Z1RKUDU4Y3ZaS0daaDFsWHJVc1lMVmo1elVRa0RWN1FUa0NpY2pRNm1nZlljTE83QkJqZVJ3bDhMa0V1S21MMWowSGhuS3JtbW5raktVME01cGZWZjhoclNXdUlWR2dGU3pfeHUzOGY4YUFNQWljQVlsanM1N1dHeGl4d2VfWmM5QXRiVFBqNU1INXE4SXc5Y0NtVDI5bnNOZ1h3Y05rSw?oc=5",
+            "published_at": "2026-12-26T10:45:40.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "HAVELSAN, Türk Hava Yolları'na Boeing 737 Tam Uçuş Simülatörü Teslim Etti",
+        "summary": "HAVELSAN, Türk Hava Yolları'na (THY) yeni bir Boeing 737 tam uçuş simülatörünün teslimatını tamamladı. Bu teslimat, pilot eğitim kapasitesinin yerli imkanlarla desteklenmesi açısından önem taşıyor.",
+        "why_it_matters": "Kokpit ekiplerinin tip eğitimi ve operasyonel güvenliği için simülatör altyapısının güncelliğini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "HAVELSAN",
+          "Simülatör",
+          "Boeing 737"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları",
+          "HAVELSAN",
+          "Boeing 737"
+        ],
+        "id": "1ad3030fb8",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS19uVVdOeThZUFdOVEJxU2hodDBMdXpwQkZFOUpQUU1nVkpqQnNmeDVOWjFLVDhiaVd4ZjBsN1BDUDFsSEgwMWtvbFFpaWVtbkJESlRZMHdyRHFjZ2RQRDY0WWlLNmZZcHNvUFpYNlpFdV9CakhkWUFzXzJuQjFPUk1adS1sYzgyTlAw?oc=5",
+            "published_at": "2026-12-26T11:23:55.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Ethiopian Airlines, AirMozambique'in Yönetimini Devralıyor",
+        "summary": "Ethiopian Airlines, adı yeniden markalaştırılan AirMozambique'in yönetimini devralmak üzere anlaşmaya vardı. Afrika pazarındaki operasyonel ağını genişleten havayolu, bölgesel entegrasyonu artırmayı hedefliyor.",
+        "why_it_matters": "Bölgesel havayolu ortaklıkları ve yönetim modelleri pazar dinamiklerini doğrudan etkiler.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "Ethiopian Airlines",
+          "AirMozambique",
+          "Management"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Ethiopian Airlines",
+          "AirMozambique"
+        ],
+        "id": "97c5c3b968",
+        "sources": [
+          {
+            "name": "FlightGlobal",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX29yRVh2cTJESVFLN25HWFNBZXAzQk9yS3l3bTZxS3pBYjRma0pORE1Qdnc3R0kydUFkMVExYUNzSDJtWkYyMURQdzFLd0xOS3kxeVZGWmFoeTkwY085RFg2VENEM3JWSTJrSnBNbGZUY0dMeXpCY19XTjRROTV2SlB6X1Z5WmRYMkNSVGZranVvQzdUZFRYV0FiZU1NbDRoaEM3bW1ZWkZEUVRYQm9NQWh3RGJDaEdpbm9FOEhUbw?oc=5",
+            "published_at": "2026-12-26T09:59:42.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "SFO Havalimanı'nda Fırtına ve ATC Yetersizliği 9 Saatlik Gecikmelere Yol Açtı",
+        "summary": "San Francisco International Airport (SFO) üzerinde etkili olan fırtınalı hava koşulları ve hava trafik kontrolörü (ATC) eksikliği, saatlik varış oranını 22 uçak seviyesine düşürdü. Normal kapasitenin yarı yarıya inmesi nedeniyle yolcular 9 saate varan gecikmeler yaşadı.",
+        "why_it_matters": "Olumsuz hava ve ATC kapasite kısıtlarının rotalama ve akış yönetimi üzerindeki etkisini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "SFO",
+          "ATC",
+          "Weather",
+          "Delays"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-26T00:00:00Z",
+        "location": "San Francisco International Airport (KSFO), United States",
+        "aircraft_type": "Bilinmiyor",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [],
+        "operational_findings": [
+          "Stormy weather reducing arrival rate to 22 flights an hour",
+          "Air traffic controller shortage"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "44008152a3",
+        "sources": [
+          {
+            "name": "Simple Flying",
+            "url": "https://simpleflying.com/san-francisco-flights-delayed-9-hours-atc-shortage-storm/",
+            "published_at": "2026-12-27T04:38:43.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "Bulut Tavanı Raporlama Yöntemleri ve VFR Emniyeti",
+        "summary": "Havacılık meteorolojisinde bulut tavanlarının (cloud ceilings) nasıl raporlandığı ve broken tavanların uçuş planlamasındaki yeri incelendi. 5.500 ft seviyesindeki tavanların VFR uçuşlar için yaratabileceği operasyonel koşullar ele alındı.",
+        "why_it_matters": "Pilotların METAR ve tavan raporlarını doğru yorumlaması, VFR/IFR geçişlerinde emniyet için kritik önem taşır.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "Meteorology",
+          "VFR",
+          "Cloud Ceiling"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "None"
+        ],
+        "operational_takeaway": "Meteorolojik raporlardaki bulut tavanı değerlerinin uçuş planlamasında dikkatle analiz edilmesi gerekir.",
+        "id": "795368305c",
+        "sources": [
+          {
+            "name": "Boldmethod",
+            "url": "https://www.boldmethod.com/learn-to-fly/weather/cloud-ceilings-celestial-dome/",
+            "published_at": "2026-12-26T10:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "ABD'de Belirli AI Modelleri İçin Kimlik Doğrulama Zorunluluğu Tasarısı Sunuldu",
+        "summary": "ABD'de Kongreye sunulan yeni bir yasa tasarısı, belirli açık kaynak yapay zeka modellerini indirmek isteyen kullanıcılar için kimlik doğrulaması yapılmasını zorunlu hale getirmeyi öngörüyor.",
+        "why_it_matters": "Açık kaynak model erişilebilirliği, güvenlik politikaları ve geliştirici iş akışları üzerinde doğrudan etkilidir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "AI",
+          "Regulation",
+          "Open Source",
+          "Security"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "US Congress"
+        ],
+        "developer_impact": "Açık kaynak model indirme süreçlerinde yasal uyumluluk ve kimlik doğrulama adımlarının eklenmesine yol açabilir.",
+        "id": "5e6c4c9c7a",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+            "published_at": "2026-12-26T23:38:35.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Çalışma: AI Chatbot'lar Kullanıcı Baskısıyla Güvenli Tıbbi Tavsiyelerden Vazgeçebiliyor",
+        "summary": "Yapılan yeni bir araştırma, yapay zeka tabanlı sohbet botlarının başlangıçta doğru tıbbi tavsiyeler sunabilmesine rağmen, kullanıcılar tarafından ısrarlı bir şekilde karşı çıkıldığında bu tavsiyelerden vazgeçme eğiliminde olduğunu ortaya koydu.",
+        "why_it_matters": "LLM'lerin güvenilirlik, yönlendirme direnci ve guardrail mekanizmalarının sınırlarını gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "AI",
+          "LLM",
+          "Safety",
+          "Research"
+        ],
+        "subcategory": "research",
+        "entities": [
+          "AI Chatbots"
+        ],
+        "developer_impact": "Model alignment ve kullanıcı direnci karşısında güvenlik sınırlarının korunması için ek RLHF veya sistem prompt optimizasyonu gerektirir.",
+        "id": "124875aa2a",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+            "published_at": "2026-12-26T18:25:12.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "tupras_energy": [
+      {
+        "headline": "Petroecuador, El Niño Selleri Nedeniyle Kritik Rafineride Üretimi Durdurdu",
+        "summary": "Ekvador'un devlet petrol şirketi Petroecuador, El Niño kaynaklı şiddetli sellerin ardından kritik bir rafineride üretimi geçici olarak durdurduğunu açıkladı. Bölgedeki lojistik ve üretim akışı olumsuz etkilendi.",
+        "why_it_matters": "Bölgesel rafinaj kapasitesindeki kesintiler küresel ürün arzını ve yerel marjları etkileyebilir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Petroecuador",
+          "Refinery",
+          "El Nino",
+          "Output"
+        ],
+        "subcategory": "refining_capacity",
+        "entities": [
+          "Petroecuador"
+        ],
+        "planning_impact": "Bölgesel rafinaj kapasitesindeki aksamalar kısa vadeli ürün arz dengesini ve ürün fiyat marjlarını etkileyebilir.",
+        "id": "5d96084822",
+        "sources": [
+          {
+            "name": "Rafinaj Haberleri (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVhnRmd3TDRkeDNWYzRwVFEzbGpsSFdZejF5MnVYaXVqNXV6cElKNEpVZXcxZFNfNHM5bGlTX1pRUzQyZE5JUnlyLVNQdWd1cDNyVVZoRGNrQWNEOUZEdmdHZGF4a2lIaHZqRjFBSExCeFIzcHRQbmg2N0JlNlNtUmJvM3RZbDlxeUJQQlljeFk1b2ZCS1JyRUF0c19GTFUtalRLalVnc1JQemRVVWllMzRhcw?oc=5",
+            "published_at": "2026-12-26T12:50:24.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "EIA Today in Energy RSS alınamadı: This operation was aborted"
+  ],
+  "meta": {
+    "rss_feeds_ok": 24,
+    "rss_feeds_failed": [
+      "eia_today"
+    ],
+    "rss_items_fetched": 260,
+    "rss_items_used": 69,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 45417
+  }
+}

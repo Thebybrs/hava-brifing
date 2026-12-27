@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T05:49:22.115Z",
-  "latest": "2026-12-26",
+  "updated_at": "2026-12-27T05:40:05.146Z",
+  "latest": "2026-12-27",
   "briefings": [
+    {
+      "date": "2026-12-27",
+      "path": "2026-12-27.json",
+      "headline": "SFO Havalimanı'nda Hava Koşulları ve ATC Eksikliği Nedeniyle 9 Saati Bulan Gecikmeler Yaşandı",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 1,
+        "ai_developments": 2,
+        "tupras_energy": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-27T05:40:05.142Z"
+    },
     {
       "date": "2026-12-26",
       "path": "2026-12-26.json",
