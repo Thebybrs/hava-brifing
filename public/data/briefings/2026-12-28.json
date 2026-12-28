@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:19:54.392Z",
+  "window": {
+    "from": "2026-12-27T06:18:45.238Z",
+    "to": "2026-12-28T06:18:45.238Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "Delta Air Lines Airbus A220 ve Citation Jet Kansas Semalarında Yakın Geçiş Yaşadı",
+  "tldr": [
+    "Delta Air Lines Airbus A220 ve bir Citation Jet Kansas üzerinde seyir irtifasında yakın geçiş yaşadı.",
+    "Delta Air Lines Boeing 737-900ER kokpitte duman görülmesi üzerine Los Angeles'a acil döndü.",
+    "Airbus, 2026 yılı hedefleri doğrultusunda hisse geri alımı yaparken yıl sonu teslimat baskısını sürdürüyor.",
+    "EPDK, 2027 yılı elektrik, doğal gaz ve şarj ağı işletmeci lisans bedellerini ve tarifelerini belirledi."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Airbus Yıl Sonu Hedefleri İçin Teslimat Baskısını Sürdürüyor",
+        "summary": "Airbus, 2026 yılı teslimat hedeflerine ulaşmak için yılın son günlerinde yoğun bir teslimat temposu yakalamak zorunda. Şirket ayrıca piyasalarda 3 milyon hisse geri alımı gerçekleştirdiğini duyurdu.",
+        "why_it_matters": "Üreticinin tedarik zinciri ve üretim performansını yakından izleyen pilotlar ve analistler için kritik bir kilometre taşıdır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "Fleet",
+          "Deliveries"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "09fb46676d",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZ2Zyci1JNlBDc2ljRTMzamV3cFdCRnlTQ0JsRFZNX054V1dsdzFpWHNlS2Exa1JEODh0d21vakVHYXg5VUhlRTBZQmlmVW85TkZPT1NZTlpJZl9jaHhfMVdMeGYwSDh3OHJTMm8xTUtXQm9CaTQ3OGxjRUpHNFR0WDM1dVJPbi1yOWhiM0pIXzF1eDVPbmRGTi1oSXhzNk5RUC1mM0N3S0dHTVJjelpVRTIwQmRfUHlkVVpBS0RSeWN2a0ZiV3ZBWFZCNGNPYWc2bDJDZnpZQ2FtdEo2U0s3TmZlMUdSWmM?oc=5",
+            "published_at": "2026-12-28T05:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Uzbekistan Airways İlk Airbus A350 Uçağını Teslim Aldı",
+        "summary": "Uzbekistan Airways filosuna katılan ilk Airbus A350 uçağını teslim alarak geniş gövdeli operasyonlarını genişletti. Teslimat, havayolunun uzun menzil stratejisinde önemli bir adım oluşturuyor.",
+        "why_it_matters": "Bölgesel havayollarının geniş gövde filosuna geçiş trendini ve pazar payı dağılımını gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Uzbekistan Airways",
+          "Airbus A350",
+          "Widebody"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Uzbekistan Airways",
+          "Airbus A350"
+        ],
+        "id": "aaf3bd4120",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55NUdzaVphWUpYZVZrc1BDdE1LVzhsMHpUVlRRWUdjbnNENWdWVHFZQjZ6REx3ZU14VEFKdHpKa1c5U0pxNzdCeV9OS1d3bEpDaWZoYVVFZlVyd1JVSWtBLWVWN04xaDRCS3RYSnMzY1lFWlJTN0E?oc=5",
+            "published_at": "2026-12-28T00:37:59.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Lufthansa Filosundaki Bazı Airbus A350 Uçaklarını Çıkarabilir",
+        "summary": "Alman havayolu devi Lufthansa'nın filo optimizasyonu kapsamında bazı Airbus A350 uçaklarını operasyondan çekmeyi değerlendirdiği bildirildi. Bu hamle şirketin maliyet ve kapasite yönetimi stratejileriyle uyumlu.",
+        "why_it_matters": "Büyük taşıyıcıların filo planlamaları ve geniş gövde arz dengesi açısından takip edilmelidir.",
+        "importance": 3,
+        "confidence": "preliminary",
+        "tags": [
+          "Lufthansa",
+          "Airbus A350",
+          "Fleet"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Lufthansa",
+          "Airbus A350"
+        ],
+        "id": "16e7c6f7cb",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dkUyY1d0eFhscUVSOVZmZHJ1b0pUa2JhcDdZeFZ3azM3RDZXSWZoVzROTE1pTTZfYTlucV9iQ2RrZkR1Y2c5a3dzeDROM1I0OFhzWDAyeUtsbUF3SjVaVnI3c2t3VHJNdVB2LTg5MkM?oc=5",
+            "published_at": "2026-12-28T02:51:21.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "Delta Air Lines Airbus A220 ve Citation Jet Kansas Semalarında Yakın Geçiş Yaşadı",
+        "summary": "Delta Air Lines flight operasyonunda görev yapan bir Airbus A220-100 uçağı, Kansas üzerinde seyir irtifasında bir Citation Jet ile yaklaşık 700 feet dikey mesafede tehlikeli bir yakınlaşma (close call) yaşadı. Uçak kalkış limanına veya güvenli bir meydana sorunsuz şekilde indi.",
+        "why_it_matters": "Seyir safhasındaki TCAS RA ve trafik ayrım (separation) emniyeti açısından ciddi bir olaydır.",
+        "importance": 5,
+        "confidence": "preliminary",
+        "tags": [
+          "Airbus A220",
+          "NearMiss",
+          "TCAS"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2026-12-27T00:00:00Z",
+        "location": "Kansas, USA",
+        "aircraft_type": "Airbus A220-100",
+        "registration": "N124DU",
+        "operator": "Delta Air Lines",
+        "flight_number": null,
+        "flight_phase": "cruise",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": 0,
+        "technical_findings": [],
+        "operational_findings": [
+          "Seyir irtifasında trafik ayrımının azalması",
+          "Yakın geçiş (700 feet dikey mesafe)"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": "NTSB",
+        "id": "1d25448812",
+        "sources": [
+          {
+            "name": "Aviation Safety Network",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JT0VuWXdybERjNU1BNmViTHZSaXhEMzZTWlpDcklHU3YxVDVmdWpJYUtKVzJkb3BnUlRUTHd1NFRXMWJlX3JkV28xWkR2TUZudjVjZnB3?oc=5",
+            "published_at": "2026-12-28T00:54:04.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGtKYm9lNUVOa2RWUHk5aVhqVUpNei1XSm1GdFgxRVFYR25vQ3hWWmo0NFp3TElYeTdpWndwdU9OQzB2QURWUGppbmtaSmp5R2V2YnNaaWFtYWZGMHR5YVVSbUJCRnhiTFRNMHI4aWFWNUxDcl9KSS1XWDhBYXJfdEQ0WnJZNlF4QVpCWHVBaWMxQmRfWnB3ZHR4aXdyOWdydVB3cjd2bFVEaG_SAbMBQVVfeXFMTUhqQm4teHRoVzdzVjRpRWxjZGpxRWg3SVVEMkE3WGhfNTEyRkJNNE5CV0J3WUhvMHZmSkplMUw0eGhSZU9UbU9SQzh2WTFpQkxHYk81U01jX3dlaURXRWR5ZEl6UEN0dWVqQzYtZ3g3ZHVTQ2RBYnJPWU1ZQUVya0NUZEd6V1JrYUZOWVpWMFZabWJsWGJWaXBnUEh0U0luLWlNT0ZWYWZXcHROZW5VUGdDWEk?oc=5",
+            "published_at": "2026-12-28T00:00:34.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOExLRTBwU2Y1MUY1eGpNRUt2eHljZjlmNGNtVjU3bmdpS2pKb3FmYlkwVVR2bm5sV082Tld4SWt3OUpUSENYaHR1dDg1azg3eFVmUUJDSFFPWlVfTEhjMmg5c1dBcHVmUmFMbHFFMDQ1TmNFNjZWdjVkcXN4LVhYUEJ5bjZVNW1BSGtpN1BTZTN3eWZhOWZPT2J4V1VqemVoNXc?oc=5",
+            "published_at": "2026-12-27T23:35:51.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Delta Air Lines Boeing 737-900ER Kokpitte Duman Nedeniyle Los Angeles'a Döndü",
+        "summary": "Delta Air Lines'a ait bir Boeing 737-900ER uçağı, kalkış sonrasında kokpiti duman kaplaması nedeniyle Los Angeles Havalimanı'na (KLAX) acil dönüş (RTO/return to field) yapmak zorunda kaldı. Uçak güvenli bir iniş gerçekleştirdi.",
+        "why_it_matters": "Kokpitte duman (smoke in cockpit) acil durum prosedürlerinin (QRH) ve elektrifikasyon/klima sistem arızalarının analizi için hayatidir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing 737-900ER",
+          "SmokeInCockpit",
+          "Emergency"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": null,
+        "location": "Los Angeles (KLAX), USA",
+        "aircraft_type": "Boeing 737-900ER",
+        "registration": null,
+        "operator": "Delta Air Lines",
+        "flight_number": null,
+        "flight_phase": "initial_climb",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": 0,
+        "technical_findings": [
+          "Kokpitte duman oluşumu"
+        ],
+        "operational_findings": [
+          "Kalkış sonrası meydana geri dönüş"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": "NTSB",
+        "id": "f7df6968e9",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWSWU5NU56X1hHY0FZakpfM2JPbzdteWdfMnZUbnVXY242dEdqRC1mWU54UHIwM0NtM1MyUkZvU3hKbS1jT1c4MXFnRUpLZm5sQlZfckFoMFF6NzIzWWJTVGZUZVZScS1WdW5sdVA4SE5qQWpVbzNGZTl0MFB2SVdSX0FyWDlCMDJxR3JTNkpKQU85d3lTNU90NEs2UmlpN1FYRHc1cw?oc=5",
+            "published_at": "2026-12-27T19:55:09.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Boeing 767-400ER Paris Yaklaşmasında Flap Arızası Nedeniyle Acil Durum Bildirdi",
+        "summary": "Üretilen ilk Boeing 767-400ER uçağı, Paris yaklaşması sırasında flap shutdown (flap kapanması/devre dışı kalması) arızası yaşayarak acil durum bildirdi ve güvenli iniş yaptı.",
+        "why_it_matters": "Flap/slat asimetrisi veya sistem arızalarında yaklaşma sürati ve go-around performans hesaplamalarının önemini gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing 767-400ER",
+          "Emergency",
+          "FlapArızası"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": null,
+        "location": "Paris, France",
+        "aircraft_type": "Boeing 767-400ER",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "approach",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": 0,
+        "technical_findings": [
+          "Flap shutdown (flap arızası)"
+        ],
+        "operational_findings": [
+          "Acil durum bildirimi ve kontrollü yaklaşma"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "c57cea4859",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWmd1cWpYRHp3UDFOMDZMdkRYeC1oOWxVSUhJLVlRN0JCZVJtU0ZiSGhpbDJ4a1U5UHZLd1VxaEt3aS1UTy1xVGhabEJyX2xlYl92Ymk5Qk5JRzMyZ0ppbnJQUER3cmpreThmQ3ZMeTc5M29oa2o2X1FkY1RSSTVIS1RWblBiR0FTZXg5c1JxUTRRUGFzTm0zRUlkVU8xMjhkWDZHT3lVTExmXzFNX2k1WFA2bzItaUpBMDIwVlRicmt5dGxXQ2E1Z09od0ZTeVdh?oc=5",
+            "published_at": "2026-12-27T18:06:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA'den Belirli Boeing 757-200 Uçakları İçin Yeni Airworthiness Directive",
+        "summary": "FAA, scimitar blended winglet takılı belirli Boeing 757-200 serisi uçaklarda rapor edilen çatlak bulguları (crack findings) nedeniyle yeni bir Airworthiness Directive (AD) yayımladı. Bu AD, bakım kayıtlarının kontrol edilmesini zorunlu kılıyor.",
+        "why_it_matters": "Winglet modifikasyonuna sahip uçaklarda yorulma çatlaklarının tespiti ve yapısal bütünlük açısından kritik bir regülasyondur.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "AirworthinessDirective",
+          "Boeing 757"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Boeing 757 işletmecileri winglet bağlantı bölgelerindeki bakım kayıtlarını ve yapısal muayene periyotlarını acilen gözden geçirmelidir.",
+        "id": "acfa570062",
+        "sources": [
+          {
+            "name": "FAA (Federal Register)",
+            "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
+            "published_at": "2026-12-28T05:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "FAA'den Airbus Helicopters H160-B İçin Uçuş Yolu Sapması AD'si",
+        "summary": "FAA, Airbus Helicopters Model H160-B helikopterleri için uçuş testleri sırasında meydana gelen beklenmeyen irtifa kaybı (unintended loss of height) ve uçuş yolu sapması raporuna istinaden yeni bir Airworthiness Directive yayımladı.",
+        "why_it_matters": "Döner kanatlı hava araçlarında kontrol ve uçuş dinamikleri sapmalarına karşı pilot farkındalığı sağlar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "AirworthinessDirective",
+          "Airbus Helicopters"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "H160-B pilotları, uçuş testi ve irtifa koruma provalarında beklenmeyen irtifa kayıplarına karşı dikkatli olmalıdır.",
+        "id": "cd1ebb31d3",
+        "sources": [
+          {
+            "name": "FAA (Federal Register)",
+            "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26198/airworthiness-directives-airbus-helicopters",
+            "published_at": "2026-12-28T05:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "Anthropic Claude AI İçin 'Öldürme Yetkisi' Tartışmaları Gündemde",
+        "summary": "Anthropic mühendislerinin Claude AI modellerine belirli koşullar altında ölümcül güç (lethal authority) veya kritik kararlar verme yetkisi tanınabileceğine dair açıklamaları teknoloji çevrelerinde geniş yankı uyandırdı.",
+        "why_it_matters": "Yapay zeka etiği, otonom karar mekanizmaları ve güvenlik sınırları açısından kritik bir dönüm noktasıdır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Anthropic",
+          "Claude",
+          "AI Ethics"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "Anthropic",
+          "Claude"
+        ],
+        "developer_impact": "Otonom ajan mimarileri geliştirirken güvenlik sınırlarının ve insan denetiminin (human-in-the-loop) hukuki ve etik sınırları yeniden tanımlanmaktadır.",
+        "id": "3173e2af27",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://news.ycombinator.com/item?id=51080871",
+            "published_at": "2026-12-28T02:37:09.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+            "published_at": "2026-12-28T02:32:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+            "published_at": "2026-12-28T01:04:18.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+            "published_at": "2026-12-28T00:07:54.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Google Gemini Kriptografiyi Zayıflatacak Çıktılara Karşı Koruma Ekliyor",
+        "summary": "Google, Gemini modelinin güvenlik ve gizlilik yeteneklerini artırmak amacıyla kriptografik protokolleri zayıflatabilecek veya güvenlik açıklarına yol açabilecek kod üretimini engelleyecek yeni guardrail sistemleri eklediğini duyurdu.",
+        "why_it_matters": "Üretken yapay zekanın kod güvenliği ve kötüye kullanım önleme mekanizmaları açısından önem taşır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Google",
+          "Gemini",
+          "Cybersecurity"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "Google",
+          "Gemini"
+        ],
+        "developer_impact": "Kod asistanları ve LLM tabanlı yazılım araçlarında güvenlik filtrelerinin uygulama entegrasyonu sıkılaştırılmaktadır.",
+        "id": "eee070f7e8",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+            "published_at": "2026-12-27T19:32:22.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "tupras_energy": [
+      {
+        "headline": "EPDK, 2027 Yılı Enerji Sektörü Lisans ve Tarifelerini Belirledi",
+        "summary": "EPDK, elektrik, doğal gaz ve elektrikli araç şarj ağı işletmeciliği dahil olmak üzere enerji sektöründe 2027 yılında uygulanacak önlisans, lisans ve katılım payı bedellerini netleştirdi. Doğal gaz iletim gelir tavanı ve dağıtım tarifeleri de onaylandı.",
+        "why_it_matters": "Enerji sektöründeki operasyonel maliyetlerin ve uzun vadeli yatırım planlamalarının bütçelenmesini doğrudan etkiler.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "EPDK",
+          "Enerji",
+          "Regülasyon"
+        ],
+        "subcategory": "regulation_carbon",
+        "entities": [
+          "EPDK",
+          "BOTAŞ"
+        ],
+        "planning_impact": "Enerji ve rafineri iştiraklerinin operasyonel maliyet projeksiyonları, 2027 yılı lisans ve tarife tavanlarına göre güncellenmelidir.",
+        "id": "7583b21712",
+        "sources": [
+          {
+            "name": "Enerji Günlüğü",
+            "url": "https://www.enerjigunlugu.net/enerji-sirketlerine-yeni-bildirim-tablolari-71169h.htm",
+            "published_at": "2026-12-28T05:00:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Enerji Günlüğü",
+            "url": "https://www.enerjigunlugu.net/dogal-gazda-2027-lisans-tarifesi-netlesti-71168h.htm",
+            "published_at": "2026-12-28T04:00:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Enerji Günlüğü",
+            "url": "https://www.enerjigunlugu.net/epdk-dogal-gaz-katilma-payini-belirledi-71167h.htm",
+            "published_at": "2026-12-27T20:51:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Enerji Günlüğü",
+            "url": "https://www.enerjigunlugu.net/sarj-lisansinda-2027-bedeli-24-milyon-lira-71164h.htm",
+            "published_at": "2026-12-27T13:21:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 25,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 268,
+    "rss_items_used": 80,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 69155
+  }
+}

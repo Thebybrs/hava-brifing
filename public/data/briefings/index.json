@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T05:40:05.146Z",
-  "latest": "2026-12-27",
+  "updated_at": "2026-12-28T06:19:54.396Z",
+  "latest": "2026-12-28",
   "briefings": [
+    {
+      "date": "2026-12-28",
+      "path": "2026-12-28.json",
+      "headline": "Delta Air Lines Airbus A220 ve Citation Jet Kansas Semalarında Yakın Geçiş Yaşadı",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 3,
+        "piloting_and_ops": 2,
+        "ai_developments": 2,
+        "tupras_energy": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-28T06:19:54.392Z"
+    },
     {
       "date": "2026-12-27",
       "path": "2026-12-27.json",
