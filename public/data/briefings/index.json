@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T06:19:54.396Z",
-  "latest": "2026-12-28",
+  "updated_at": "2026-12-29T05:01:38.368Z",
+  "latest": "2026-12-29",
   "briefings": [
+    {
+      "date": "2026-12-29",
+      "path": "2026-12-29.json",
+      "headline": "American Airlines Boeing 737 Küba'da Mahsur Kalırken, Tüpraş İzmit Rafinerisi 45 Günlük Bakıma Giriyor",
+      "counts": {
+        "commercial_aviation": 4,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 3,
+        "ai_developments": 1,
+        "tupras_energy": 2
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2026-12-29T05:01:38.362Z"
+    },
     {
       "date": "2026-12-28",
       "path": "2026-12-28.json",

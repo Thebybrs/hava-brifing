@@ -1,0 +1,384 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:01:38.362Z",
+  "window": {
+    "from": "2026-12-28T05:00:57.495Z",
+    "to": "2026-12-29T05:00:57.495Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "American Airlines Boeing 737 Küba'da Mahsur Kalırken, Tüpraş İzmit Rafinerisi 45 Günlük Bakıma Giriyor",
+  "tldr": [
+    "American Airlines Boeing 737 uçağı, FAA yasağı nedeniyle kalkış saatine saatler kala Küba'da mahsur kaldı.",
+    "Tüpraş'ın İzmit Rafinerisi'ndeki 45 günlük bakım duruşunun FAVÖK etkisinin 230 milyon dolar olacağı açıklandı.",
+    "American Airlines Boeing 737, iniş takımının toplanmaması nedeniyle Dallas'a acil dönüş yaptı.",
+    "İngiltere'deki büyük havayolları son bir yılda 2.355 GPS spoofing olayı kaydetti.",
+    "Güney Kore, 2027 yılından itibaren SAF zorunluluğunu kademeli olarak devreye alacak."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "American Airlines Boeing 737 Uçağı FAA Yasağı Nedeniyle Küba'da Mahsur Kaldı",
+        "summary": "American Airlines'a ait bir Boeing 737 uçağı, dönüş uçuşuna saatler kala FAA yasağı nedeniyle Küba'da mahsur kaldı. Olay, operasyonel planlamalarda ve uçuş rotalarında aksamalara yol açtı.",
+        "why_it_matters": "FAA kısıtlamalarının uluslararası hatlardaki uçuş planlamasına ve rotalara doğrudan etkisini gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "American Airlines",
+          "Boeing 737",
+          "FAA"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "American Airlines",
+          "Boeing",
+          "FAA"
+        ],
+        "id": "0fe4819872",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGJhNEltOVlZaktEMFd1Y1FyaEd1dW16ZnY0RlFXNXVVUW00cjdGS2VyN0FDV2c3bk5sTEN3RDdNaGptUllKOU5YUzRxeHFhUjVRYi1rMjlkT0YzeXZONDg1bGQxY1BueHhHV3ZZZFE4T1Ezeld3OEtfenUzV2NXS0JmU2FMWVJLbDlzQ2dR?oc=5",
+            "published_at": "2026-12-29T03:56:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "China's COMAC Seeks EU Approval for C919 to Challenge Airbus and Boeing",
+        "summary": "Çinli üretici COMAC, Airbus ve Boeing ikilisine meydan okumak amacıyla C919 yolcu uçağı için Avrupa Havacılık Emniyeti Ajansı'ndan (EASA) tip onayı ve uçuş izni almayı hedefliyor. Bu hamle, küresel dar gövde pazarındaki rekabet dengesini değiştirebilir.",
+        "why_it_matters": "Pazardaki Airbus-Boeing düopolünün gelecekteki olası rakiplerini ve sertifikasyon süreçlerini takip etmek için önemlidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "COMAC",
+          "C919",
+          "EASA"
+        ],
+        "subcategory": "other_oem",
+        "entities": [
+          "COMAC",
+          "Airbus",
+          "Boeing"
+        ],
+        "id": "0903358593",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFFMVlJFd2tKd0xLUlpWUzNuOFNWOWVrTHJjWXRrXzg3UU5VVzBKcGhacS1XaDZ6ZGJyRUtUblFYTU9oRHBxTXFYVExPQjVwb3ptbTRFV0dOWW1Pai1jaXlmZXM5MEdXOG9JMWhaSldCbUxFdWc3bnl5SXFpVEVaWGZBQ1hRaTUtakVCdzlhbG1wempGWFpYX1hOeHBVUUh3N3JpbTd3b3A?oc=5",
+            "published_at": "2026-12-29T03:34:15.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnVGTE9DdkFYbWZNSjRSRUsxdW4yM2w0VG9zZXpNM051UzN4WFVGbk0xTTdKZ3hZcmFnLXppWGtwYVVTaEhENmJJMUNpTjY0UXp1NTRGN0IzVElHSFJaSEhaODNUdEx5cXA5dmFLNmdOeWpWUF9FSmp0NVNEb3Vka2RkTmE4a2pEOXJDamlDT2pOUmhDV3poSWpYb01wN0JVMm1oa1l6WFFnZDJ0?oc=5",
+            "published_at": "2026-12-29T03:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY'den KKTC Seferlerine Yıl Sonu İndirim Kampanyası",
+        "summary": "Türk Hava Yolları, İstanbul ve diğer merkezlerden KKTC'ye yapılacak uçuşlar için 1199 TL'den başlayan fiyatlarla avantajlı bilet kampanyası başlattığını duyurdu.",
+        "why_it_matters": "Türk Hava Yolları'nın bölgesel talebi canlı tutma stratejilerini ve dönemsel kampanyalarını gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "THY",
+          "KKTC",
+          "kampanya"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Türk Hava Yolları"
+        ],
+        "id": "3e175ac7b9",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWklRN1QwSFZBcnZ5VUZCNWtmdVZDdkY1bkdzQ0tPMDNsaFFVekhkSldnN3VJSl8zbDQtOG9VZ3JnQnVuS0UzY2ExcjlCQ0pYRV82UktQRk1xUVRGa09EenNLYm01UWpWSVlKVk0xYVRZQUhkLXVtaVktanJSQVgyWnJDR0VnNTI0dkg0SWt6YnN4eXhkTmFJSDAtYkpsRWpkTW1RYW1mZHduOHRieXFyQUQ4Qm9TWWZ4MDVrejlLYXNtbU93TUZtRUZfcmNHSnA1OXQzZ1lWTnhPRldJeTJ3S1Y3SHV2NGNwSGhBME5KaUtwZF8tc3hmZ2liWjE4VDdQam5r?oc=5",
+            "published_at": "2026-12-28T22:01:50.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWXBzbHVXUjJGZmIwdTZURjFBQmFDTlltcU5FOEZKb2VleWNuMFZuejVOM2prXzRWaUlxYzg1d3duZkVQem9wazVWMHNuY1h6WFo2bXNSSW4zYnFmZlNRX1A0c25HLW9MNlh6dkcwN1hiYTItak9xZHJwYzFmSnNueTE5Tk13bjY0OU9seHZfRVd3Y1ZoUFVxelRPY2FYR1NYSEtVaQ?oc=5",
+            "published_at": "2026-12-28T13:29:49.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSzVoenpwblZHRTRBUm82dDR1Mm5CZlA1am5PYktMcFViaXp4YXlpZXU0amFiNzRPVEhINTdzbFJKaDBzWDE3eGZjLUQyc1dyTGpNWFVQOFBRR3R6V0p3dVVKaDZOc19JM0ZfcE0yREtxUXRYWWQwYkVkSTRzUWl3LUtlUHMzZjZMcTIxaA?oc=5",
+            "published_at": "2026-12-28T12:35:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Airbus, 100'den Fazla SAP Sistemini Buluta Taşımak İçin Plan Hazırladı",
+        "summary": "Airbus, şirket genelindeki 100'den fazla farklı SAP sistemini birleştirerek bulut altyapısında yaklaşık 30 sisteme düşürmeyi hedefleyen 10 yıllık bir dijital dönüşüm planı açıkladı.",
+        "why_it_matters": "Büyük havacılık üreticilerinin kurumsal BT altyapılarını modernize etme stratejilerini ve operasyonel verimlilik hamlelerini gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Airbus",
+          "SAP",
+          "digital_transformation"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus",
+          "SAP"
+        ],
+        "id": "c0e110623b",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fdEtOdFZMZUM5bVZDN0lxV3lyaXJYcllrZVE4RGhJRVpKVG41MWViWWpURnJMOERPNzI1MDREdl9ORkFXaVV0WGFsa1ZIbGhCeHRmeDhlRTVWZ3JBMlowYlhjYXZ3YU1xc2VFWExkUVdBY0QzcGZxNndzWQ?oc=5",
+            "published_at": "2026-12-28T13:59:40.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd00xYTFoODVLR2xxWlBvUXpubWVHb043d0VVSUtBWGx5N195aG52b2lraTZkWHEwb0FTaDRJclpCMHdVTTVWOUREc2cyRm4xUmVBSVp2WV9XOTZJdlRva2VZTXVtU1dMbjA5Uk5sZkhkeURIRlBuMU5YdmVQN2pMMUVMckFXSFpfTU9ON0dYMWtDYzBPQVpFU1pyZmlaVHp6emFGZjBVS18zY2xIdF9kSFBFd25SR2hmd0didFQ5Y0U3aGpMdW8w?oc=5",
+            "published_at": "2026-12-28T11:42:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "American Airlines Boeing 737 İniş Takımı Arızası Nedeniyle Dallas'a Döndü",
+        "summary": "American Airlines'a ait bir Boeing 737, iniş takımının toplanmaması üzerine acil durum ilan ederek kalkış yaptığı Dallas Havalimanı'na geri döndü. Uçak güvenli bir şekilde iniş gerçekleştirdi.",
+        "why_it_matters": "Hidrolik veya mekanik iniş takımı sistem arızalarında SOP ve QRH prosedürlerinin uygulanması açısından kritik bir örnektir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "American Airlines",
+          "Boeing 737",
+          "emergency"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": null,
+        "location": "Dallas, USA",
+        "aircraft_type": "Boeing 737",
+        "registration": null,
+        "operator": "American Airlines",
+        "flight_number": null,
+        "flight_phase": "initial_climb",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": 0,
+        "technical_findings": [
+          "landing gear refuses to retract"
+        ],
+        "operational_findings": [
+          "returned to departure airport"
+        ],
+        "investigation_status": "not_started",
+        "investigating_authority": null,
+        "id": "6cfe2410e9",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR0RKY0R0b21CbWdSR1hNR2RQUEtuOFh1WVBKa25nbzA3aVFoYld4STV6bklCQmVKVWhVQ1ZRWUlOSGRMWDhGdkdDRWtIM1F4dGFocjdmbXRyR19JRUFDOHpGX3lKR1VKazZ5S0tjbmt1NWtrNUtCTWJqb1FyVFZkUzFuQWpZVzNoaWctWmxJMExYOFJReDRMX2p1QkpZbms4Rm5pUXdYWHJObWZRWUN3ckc0V240dVZBMVB0NjYxUERzR0FfV3hoTEctTVdiaTRIOTExSFhYbF9zVDdab1RQanVfNVBIMmg1?oc=5",
+            "published_at": "2026-12-28T14:40:59.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "İngiliz Havayolları Son Bir Yılda 2.355 GPS Spoofing Olayı Kaydetti",
+        "summary": "Havacılık analitik firması SkAI Data Services verilerine göre, İngiltere'nin en büyük altı havayolu şirketi son bir yılda toplam 2.355 GPS spoofing (konum aldatma) olayına maruz kaldı. Olayların önemli bir kısmı rota ve navigasyon güvenliğini tehdit ediyor.",
+        "why_it_matters": "GNSS sinyal kesilmesi veya manipülasyonunun kokpitte inertial navigation sistemlerine (ADIRU) ve RNAV/RNP yaklaşmalarına etkisini gösterir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "GPS spoofing",
+          "navigation",
+          "UK"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "UK_CAA"
+        ],
+        "operational_takeaway": "GPS sinyal kaybı veya spoofing durumunda ADIRU kaynaklı navigasyon drift takibi yapılmalı, IRS cross-check ihmal edilmemelidir.",
+        "id": "0073675e4d",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/uk-airlines-2300-gps-spoofing-incidents/",
+            "published_at": "2026-12-28T17:43:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Delta Pilotu Boston'da Yanlış Uçağa Bindi",
+        "summary": "Boston Logan Uluslararası Havalimanı'nda Delta Air Lines'a ait bir Atlanta uçuşu, pilotlardan birinin bitişik kapıdaki yanlış bir uçağa yanlışlıkla binmesi nedeniyle iki saatten fazla gecikti.",
+        "why_it_matters": "Pre-flight kontrollerinde ve kokpit ekibi koordinasyonunda human factors ve SOP disiplininin önemini vurgular.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Delta Air Lines",
+          "human_factors",
+          "SOP"
+        ],
+        "subcategory": "human_factors",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Kokpit ekibinin uçuş öncesi uçağın tescil ve kuyruk numarasını log defteri ve dispatch evraklarıyla doğrulaması şarttır.",
+        "id": "8af04f1dee",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/delta-pilot-wrong-aircraft-boston-logan/",
+            "published_at": "2026-12-28T18:52:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "ILS Kritik Alanlarında Bekleme Prosedürleri",
+        "summary": "Boldmethod tarafından yayımlanan emniyet bülteninde, düşük görüş şartlarında ILS critical area (kritik alan) sınırlarında bekleme kurallarının yer yer ihlal edildiğine dikkat çekildi.",
+        "why_it_matters": "ILS sinyal hassasiyetinin korunması ve yer hareketlerinde ATC talimatlarına harfiyen uyulması açısından kritiktir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "ILS",
+          "holding short",
+          "ATC"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Low visibility procedures (LVP) devredeyken hold short talimatlarına ve ILS critical area tabelalarına tam uyum sağlanmalıdır.",
+        "id": "8030b9ea4b",
+        "sources": [
+          {
+            "name": "Boldmethod",
+            "url": "https://www.boldmethod.com/shorts/shorts.ifr.0276/",
+            "published_at": "2026-12-28T23:26:01.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "OpenAI ve Teknoloji Geliştiricileri İçin 2027 Yol Haritası Dersleri",
+        "summary": "OpenAI ve Anthropic gibi öncü şirketlerin yeni pazarlara açılmasıyla birlikte, girişimcilerin 2027 yılında rekabetçi kalabilmesi için beş temel stratejik ders öne çıkarılıyor.",
+        "why_it_matters": "Yapay zeka ekosistemindeki hızlı pazar değişimlerinin geliştirici stratejilerine etkisini ortaya koyar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "OpenAI",
+          "Anthropic",
+          "AI startup"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "developer_impact": "Hızlı evrilen temel modeller karşısında ürün entegrasyon çevikliğinin artırılması gerekmektedir.",
+        "id": "904d10d473",
+        "sources": [
+          {
+            "name": "TechCrunch AI",
+            "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+            "published_at": "2026-12-28T20:33:01.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "tupras_energy": [
+      {
+        "headline": "Tüpraş'ın İzmit Rafinerisi'ndeki Bakım Duruşunun FAVÖK Etkisi 230 Milyon Dolar Olacak",
+        "summary": "Tüpraş, İzmit Rafinerisi'ndeki dönüşüm tesisinde üretime 45 günlük ara verileceğini açıkladı. Planlı bakım duruşunun şirketin FAVÖK'üne etkisinin 230 milyon dolar olacağı öngörülüyor.",
+        "why_it_matters": "Tüpraş'ın rafineri kapasite kullanım oranlarını, ürün arz dengesini ve finansal planlamasını doğrudan etkiler.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Tüpraş",
+          "İzmit Rafinerisi",
+          "bakım"
+        ],
+        "subcategory": "tupras",
+        "entities": [
+          "Tüpraş",
+          "İzmit Rafinerisi"
+        ],
+        "planning_impact": "45 günlük duruş süresince bölgedeki ürün arz dengesi ve rafineri kapasite planlaması optimize edilmelidir.",
+        "id": "aa3bfb57e0",
+        "sources": [
+          {
+            "name": "Tüpraş (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0htY2JPeW5sdXJSQzM5WmZPTjA0NW5Yb1pfMzAtbGM5YlJrUk1WeURNaklMaVNKV2EtQ2tPck1YcFZZY1JLTHBrUkVwNDM1VDBzZWFWcGcwZUVFYWtwLTJFdmUtNklVTWRpNklQZkl5TVpYWEhxYVZpYkVlQ2thVlhwREJTUHVxTDlXdlk1UFMzT3ZwTmplb0RHWGpiTFJOdTREWVExMFd5UW1sZVRMeXJQTWZoT0lYTG5sRHEtMGpjQQ?oc=5",
+            "published_at": "2026-12-29T03:20:03.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Tüpraş (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnlkZFZ6OFJ5cDBILWVwMXU2X29Zak5RZHlHR19yb0hLWDJ4bTdXRkQtb1hqelkzbW9hUlVjMlZfZmZvQ3JwUGZqbTExay1yaFBhTVFZOE5jcWV4bkNrRkxJZm5UT0ZsQ2VtR3M4UEtxOTlheURzS0FlbmQ0cXFCaGw1Y3VVN2ZOakFrMTh4dHVYZmFWa1N1bXpVVHlNTnFJMHZJUzhQNGlXTUxu0gG0AUFVX3lxTFAtandudEdZVHZvUXR2LW5HeUFERkhWYVpEamU1ZWZ1UWlEWndJYUxfUUhPd25nR1BCSWhUdk1rLW4zXzlqNVE4bHRKZUNXSnp3NEVTRW9WdkhwSFFiUGVjUWw5Tmc3eVpTbXZIbXdxQU5OTVhaSGJ4TWQ5REUzN0hWbzlrcUIzTkpYdGpCMGRHTFVuR3lqQWxCS080RTFwWnR1R2dKMVplNzRtOUhzMGJQTlFZZw?oc=5",
+            "published_at": "2026-12-28T17:09:33.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Tüpraş (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTcteWJmcF9DNUdIYlRGRmlHSGpMVjk2Z2RwMUtnM0FUTkI2Y1hDWUNpT2J5UFJRS2ZIRndwakhGZUduYlpCQTduYTRpeVBKVEhCTTVsYUtBcHJMb3hnNVlwVFNHb1g5MzhLaXB0Qks2X1N1OFFfQzVSVTladlNQR2I4cTM2R0RVWmpQVEx0ancyclBpcFo1MG5CTHc?oc=5",
+            "published_at": "2026-12-28T16:22:56.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Güney Kore 2027'den İtibaren SAF Zorunluluğunu Kademeli Olarak Başlatıyor",
+        "summary": "Güney Kore hükümeti, havacılık sektöründe karbon emisyonlarını azaltmak amacıyla 2027 yılından itibaren sürdürülebilir havacılık yakıtı (SAF) kullanım zorunluluğunu kademeli olarak devreye alacağını duyurdu.",
+        "why_it_matters": "Küresel ölçekte SAF talebini ve yakıt tedarik zincirlerini dönüştürecek önemli bir regülasyon adımıdır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "SAF",
+          "South Korea",
+          "aviation fuel"
+        ],
+        "subcategory": "saf_biofuels",
+        "entities": [
+          "South Korea"
+        ],
+        "planning_impact": "Küresel SAF mandater regülasyonlarının yaygınlaşması, rafinerilerin biyoyakıt ve co-processing yatırımlarını hızlandırmasını gerektirecektir.",
+        "id": "29aa0cb98b",
+        "sources": [
+          {
+            "name": "SAF & Biyoyakıt (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzZDBSSkpZRHVic0VQUEoydm9WRll1NjZpSk94MzRJdWpQU054YlFPSFYxT2k1YUs3RDlDX3EzWWpyNHJSZVlQSURVREUzN19xWDJYQWFXTlpHd0oySDRyeFExbEdGaVl0ZU5v?oc=5",
+            "published_at": "2026-12-29T01:08:07.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: fetch failed"
+  ],
+  "meta": {
+    "rss_feeds_ok": 24,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 275,
+    "rss_items_used": 80,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 40869
+  }
+}
