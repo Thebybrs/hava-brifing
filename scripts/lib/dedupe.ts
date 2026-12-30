@@ -180,8 +180,30 @@ function compareByPriorityAndRecency(
 }
 
 /**
+ * Kaynaklardan sırayla birer öğe alır: tek bir olayın çok sayıda kopyası (ör. aynı
+ * Tüpraş duyurusu) kotayı doldurup diğer enerji konularını dışarıda bırakmasın.
+ */
+function interleaveByFeed(items: NormalizedItem[]): NormalizedItem[] {
+  const byFeed = new Map<string, NormalizedItem[]>();
+  for (const item of items) {
+    const list = byFeed.get(item.feedId);
+    if (list) list.push(item);
+    else byFeed.set(item.feedId, [item]);
+  }
+  const queues = [...byFeed.values()];
+  const out: NormalizedItem[] = [];
+  for (let round = 0; out.length < items.length; round += 1) {
+    for (const queue of queues) {
+      const item = queue[round];
+      if (item) out.push(item);
+    }
+  }
+  return out;
+}
+
+/**
  * Priority artan, ardından publishedAt azalan sıralar.
- * Grup başına minimum kota (≥ 10 öğe, enerjide ≥ 16, varsa) uygular.
+ * Grup başına minimum kota (≥ 10 öğe, enerjide ≥ 20, varsa) uygular.
  */
 export function selectWithinBudget(
   items: NormalizedItem[],
@@ -209,9 +231,12 @@ export function selectWithinBudget(
         : PIPELINE_LIMITS.MIN_QUOTA_PER_GROUP,
       evenShare,
     );
+    const groupItems = sorted.filter((item) => item.group === grp);
+    const candidates =
+      grp === 'energy' ? interleaveByFeed(groupItems) : groupItems;
     let count = 0;
-    for (const item of sorted) {
-      if (item.group === grp && !selected.has(item)) {
+    for (const item of candidates) {
+      if (!selected.has(item)) {
         selected.add(item);
         count += 1;
         if (count >= minQuota || selected.size >= maxItems) {

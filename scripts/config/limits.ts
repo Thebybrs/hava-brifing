@@ -6,11 +6,11 @@ export const PIPELINE_LIMITS = {
   /** Zaman penceresi uzunluğu (saat) */
   WINDOW_HOURS: 24,
   /** RSS filtreleme sonrası Gemini promptuna girecek maksimum öğe sayısı */
-  MAX_RSS_ITEMS: 80,
+  MAX_RSS_ITEMS: 100,
   /** selectWithinBudget sırasında her feed grubuna ayrılan minimum kota */
   MIN_QUOTA_PER_GROUP: 10,
   /** Tek sekmede birçok alt konu taşıdığı için enerji grubunun kotası daha yüksektir */
-  MIN_QUOTA_ENERGY: 16,
+  MIN_QUOTA_ENERGY: 20,
   /** Normalize başlık maksimum karakter uzunluğu */
   MAX_TITLE_CHARS: 200,
   /** Normalize özet (snippet) maksimum karakter uzunluğu */

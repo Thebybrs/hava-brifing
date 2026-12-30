@@ -100,6 +100,26 @@ describe('Tüpraş & enerji kategorisi', () => {
     expect(count('accidents')).toBeGreaterThanOrEqual(10);
   });
 
+  it('aynı Tüpraş duyurusunun kopyaları diğer enerji kaynaklarını dışarıda bırakmaz', () => {
+    const many = (group: NormalizedItem['group'], feedId: string, n: number) =>
+      Array.from({ length: n }, (_, i) =>
+        item({ group, feedId, url: `https://example.com/${feedId}/${i}` }),
+      );
+    const selected = selectWithinBudget(
+      [
+        ...many('aviation', 'boeing_gnews', 80),
+        ...many('energy', 'tupras_gnews', 10),
+        ...many('energy', 'oilprice', 10),
+        ...many('energy', 'saf_gnews', 2),
+        ...many('energy', 'eia_today', 1),
+      ],
+      80,
+    );
+    const feeds = selected.map((i) => i.feedId);
+    expect(feeds.filter((f) => f === 'saf_gnews')).toHaveLength(2);
+    expect(feeds).toContain('eia_today');
+  });
+
   it('model kategoriyi atlarsa rapor geçerli kalır; doldurursa kaynaklarıyla yayımlanır', () => {
     const root = { headline: 'Manşet', tldr: ['a', 'b', 'c'] };
     const without = llmBriefingZod.parse({ ...root, categories: emptyCategories });
