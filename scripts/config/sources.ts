@@ -246,10 +246,10 @@ export const FEEDS: FeedSource[] = [
   },
   {
     // Google News sonuçları tarihe göre sıralı gelmez; when:1d pencere dışını baştan eler.
-    // energynow.com eski haberleri yeni tarihle yayımladığı için dışarıda bırakılır.
+    // oilprice.com doğrudan kendi RSS'inden alınır; energynow.com eski haberleri yeni tarihle yayımladığı için dışarıda bırakılır.
     id: 'refining_gnews',
     name: 'Rafinaj Haberleri (GNews)',
-    url: 'https://news.google.com/rss/search?q=(intitle:refinery+OR+intitle:refineries+OR+intitle:refiners+OR+%22refining+margins%22)+-gold+-lithium+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
+    url: 'https://news.google.com/rss/search?q=(intitle:refinery+OR+intitle:refineries+OR+intitle:refiners+OR+%22refining+margins%22)+-gold+-lithium+-site:energynow.com+-site:oilprice.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
     group: 'energy',
     priority: 2,
     maxItems: 20,
@@ -258,7 +258,7 @@ export const FEEDS: FeedSource[] = [
   {
     id: 'oil_outlook_gnews',
     name: 'Petrol Arz-Talep (GNews)',
-    url: 'https://news.google.com/rss/search?q=(OPEC+OR+IEA+OR+EIA)+(intitle:%22oil+demand%22+OR+intitle:%22oil+supply%22+OR+intitle:%22oil+market%22+OR+intitle:diesel+OR+intitle:crude)+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
+    url: 'https://news.google.com/rss/search?q=(OPEC+OR+IEA+OR+EIA)+(intitle:%22oil+demand%22+OR+intitle:%22oil+supply%22+OR+intitle:%22oil+market%22+OR+intitle:diesel+OR+intitle:crude)+-site:energynow.com+-site:oilprice.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
     group: 'energy',
     priority: 2,
     maxItems: 20,
@@ -267,7 +267,7 @@ export const FEEDS: FeedSource[] = [
   {
     id: 'saf_gnews',
     name: 'SAF & Biyoyakıt (GNews)',
-    url: 'https://news.google.com/rss/search?q=(intitle:%22aviation+fuel%22+OR+intitle:SAF+OR+ReFuelEU+OR+intitle:biofuel+OR+intitle:%22renewable+diesel%22)+(fuel+OR+refinery)+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
+    url: 'https://news.google.com/rss/search?q=(intitle:%22aviation+fuel%22+OR+intitle:SAF+OR+ReFuelEU+OR+intitle:biofuel+OR+intitle:%22renewable+diesel%22)+(fuel+OR+refinery)+-site:energynow.com+-site:oilprice.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en',
     group: 'energy',
     priority: 2,
     maxItems: 15,

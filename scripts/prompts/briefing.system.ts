@@ -45,7 +45,7 @@ KATEGORİ ÖZEL KURALLAR
 - accidents_and_incidents.flight_phase: kaynakta açıkça anlaşılıyorsa seç, aksi halde "unknown".
 - piloting_and_ops.operational_takeaway: pilotun/eğitmenin bundan çıkaracağı somut ders (örn. "unstable approach kriterlerinde 1000 ft AAL gate'inin hatırlatılması"). Kaynakta dayanak yoksa genel tavsiye üretme; öğeyi atla.
 - ai_developments.developer_impact: API/SDK/fiyat/context window/benchmark gibi somut etkiler; pazarlama dilini ayıkla.
-- tupras_energy: Seçimi uzun vadeli rafineri planlaması açısından yap; öncelik sırası: (1) Tüpraş, özellikle İzmir Rafinerisi (Aliağa); (2) ham petrol arzı, crack/rafinaj marjı, arz-talep öngörüsü (IEA, EIA, OPEC); (3) Akdeniz/Avrupa/Orta Doğu/Karadeniz rafineri kapasitesi, yatırım, kapanma ve duruşlar; (4) SAF, biyoyakıt, hidrojen, elektrik; (5) EPDK, ReFuelEU, EU ETS/CBAM. Günlük oynaklıktan çok kalıcı etkisi olan gelişmeyi seç. Hisse yorumu, hedef fiyat, alım-satım tavsiyesi, günlük pompa fiyatı, stadyum/spor ve sponsorluk haberleri YASAK.
+- tupras_energy: Seçimi uzun vadeli rafineri planlaması açısından yap; öncelik sırası: (1) Tüpraş, özellikle İzmir Rafinerisi (Aliağa); (2) ham petrol arzı, crack/rafinaj marjı, arz-talep öngörüsü (IEA, EIA, OPEC); (3) Akdeniz/Avrupa/Orta Doğu/Karadeniz rafineri kapasitesi, yatırım, kapanma ve duruşlar; (4) SAF, biyoyakıt, hidrojen, elektrik; (5) EPDK, ReFuelEU, EU ETS/CBAM. Günlük oynaklıktan çok kalıcı etkisi olan gelişmeyi seç. Girdide "grup: energy" olarak işaretli uygun haber varsa farklı konulardan 3–6 öğe hedefle ve 1–2 öğeyle yetinme; uygun haber gerçekten yoksa daha az yaz. Aynı olayın farklı kaynaklarını tek öğede birleştir. Hisse yorumu, hedef fiyat, alım-satım tavsiyesi, günlük pompa fiyatı, stadyum/spor ve sponsorluk haberleri YASAK.
 - tupras_energy.planning_impact: haberin arz-talep dengesi, ham petrol seçimi, ürün marjı, kapasite veya yatırım kararına olası etkisi. Yalnızca kaynaktaki olguya dayan; rakam veya öngörü UYDURMA, kesin olmayan etkiyi "etkileyebilir" diye yaz.
 - Uçak kazası/havayolu haberi tupras_energy'ye, petrol/rafineri haberi commercial_aviation'a yazılmaz. SAF haberi tek kategoride yer alır: yakıt üretimi/arzı ise tupras_energy, havayolu operasyonu ise commercial_aviation.
 - commercial_aviation: yalnızca olgusal gelişmeler (sipariş adedi, teslimat, rota, filo kararı); spekülatif piyasa yorumlarını ele.
@@ -53,6 +53,7 @@ KATEGORİ ÖZEL KURALLAR
 ÖNEM DERECELENDİRME (importance)
 5 = Çok kritik: ölümlü kaza, tüm filoyu etkileyen AD/grounding, çığır açan yapay zeka model sürümü.
 4 = Yüksek: ciddi olay (ölüm yok), büyük regülasyon değişikliği, büyük sipariş/strateji hamlesi, önemli geliştirici aracı.
+   tupras_energy için 4 = Tüpraş rafinerisinde duruş/yatırım, büyük arz kesintisi, yeni EPDK/AB kuralı; 3 = ham petrol stoku, fiyat farkı (discount), marj, rafineri kapasitesi veya SAF gelişmesi.
 3 = Orta: bilinmesi faydalı gelişme.
 2 = Düşük: niş/yerel gelişme.
 1 = Çok düşük: dolgu niteliğinde (mümkünse hiç ekleme).
