@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T05:01:38.368Z",
-  "latest": "2026-12-29",
+  "updated_at": "2026-12-30T06:15:16.373Z",
+  "latest": "2026-12-30",
   "briefings": [
+    {
+      "date": "2026-12-30",
+      "path": "2026-12-30.json",
+      "headline": "FAA Boeing 757 kanat çatlakları nedeniyle acil inceleme talep ederken, Tüpraş İzmit Rafinerisi'nde 45 günlük bakım duruşu başladı.",
+      "counts": {
+        "commercial_aviation": 1,
+        "accidents_and_incidents": 2,
+        "piloting_and_ops": 2,
+        "ai_developments": 1,
+        "tupras_energy": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-30T06:15:16.367Z"
+    },
     {
       "date": "2026-12-29",
       "path": "2026-12-29.json",

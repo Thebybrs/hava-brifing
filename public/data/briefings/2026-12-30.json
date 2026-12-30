@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:15:16.367Z",
+  "window": {
+    "from": "2026-12-29T06:14:49.553Z",
+    "to": "2026-12-30T06:14:49.553Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "FAA Boeing 757 kanat çatlakları nedeniyle acil inceleme talep ederken, Tüpraş İzmit Rafinerisi'nde 45 günlük bakım duruşu başladı.",
+  "tldr": [
+    "FAA, artan çatlak raporları üzerine Boeing 757 uçakları için kanat denetimleri talep etti.",
+    "Tüpraş İzmit Rafinerisi, 45 günlük büyük bir bakım duruşuna girdi ve 230 milyon dolar FAVÖK etkisi bekleniyor.",
+    "ABD askeri saldırıları ve FAA'in Havana FIR sahasını kapatması nedeniyle Küba hava sahasında uçuş kısıtlamaları yaşandı."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Boeing, F/A-18 ve EA-18G flap onarımları için 9.7 milyon dolarlık Donanma siparişi aldı",
+        "summary": "Boeing, ABD Donanması'ndan F/A-18 ve EA-18G uçaklarının flap onarımlarını kapsayan 9.7 milyon dolarlık yeni bir teslimat siparişi aldı. Şirket savunma operasyonlarını bu tip bakım ve modernizasyon projeleriyle desteklemeye devam ediyor.",
+        "why_it_matters": "Askeri uçak bakım ve onarım tedarik zincirindeki gelişmeler savunma havacılığı kapasitesi açısından izlenmelidir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Boeing",
+          "US_Navy",
+          "MRO",
+          "Defense"
+        ],
+        "subcategory": "cargo_mro",
+        "entities": [
+          "Boeing",
+          "US Navy"
+        ],
+        "id": "0e341e46f7",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSm1pLVBVWHdVQzBBOV82clc1NUlraW41UjRFcEJWbDUtSDR0bmozb3NMM2JuOU5yVFVYLWlRNHVXdGpJUEFaYXJYWWtBRUluUVFlZkRwUGtXTDJ1ZFJ2U3JpSk9VZEMzeDNvQU9GSUpqcV83NnEyd0tFa1RBN3lPNEQwVW1zQTN4ZWNCVWVfclF5b0RYNS1jaW1FY1hFSWxCZk9XT2VibjMta1Byb1JR?oc=5",
+            "published_at": "2026-12-30T05:13:40.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "FAA, Boeing 757 Uçakları İçin Kanat Yapısal İncelemesi Mandate Etti",
+        "summary": "FAA, gelen çok sayıda kanat çatlağı raporu üzerine Boeing 757 uçakları için acil kanat yapısal denetimleri talep eden bir direktif yayımladı. Havayolları belirtilen uçuş döngüleri ve süreler içinde ilgili yapısal incelemeleri gerçekleştirmek zorunda.",
+        "why_it_matters": "Yapısal yorgunluk ve çatlak bulguları, ilgili filo için operasyonel kısıtlama getirebilecek kritik bir Airworthiness Directives (AD) sürecini tetikler.",
+        "importance": 5,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "Boeing_757",
+          "AD",
+          "Structure"
+        ],
+        "occurrence_class": "incident",
+        "occurred_at_utc": "2026-12-30T04:10:49.000Z",
+        "location": "ABD",
+        "aircraft_type": "Boeing 757",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "Kanat yapısında çatlak raporları"
+        ],
+        "operational_findings": [
+          "FAA tarafından zorunlu yapısal denetim emri yayınlandı"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": "FAA",
+        "id": "83dd6b824f",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOazF6TFl5RUF5TjJGQTdTX1BzRTFxU2ZUcFRtOUN5cjBDV0dkRWpSUjJNei03ODh3VnlnamV4cENfbnpaYWRWR3RiM0hjd3dOV0h6N29uMi02cTRCYTdHdm1xcXB1ckZ5eGJBYkxYVTZZVTZsR1kyeXAtSFIyclFtY2l0N1hjSmg5d3fSAY8BQVVfeXFMTlFWM0tBZW5BYUEtelRNNnBWUFk1dFBUb3pMc3drZXByYnJ1X19MeGsyMlRBR3VhbDEyclM5X1VPVllrbl9uWlpyQ3FYNUZtUzhRclBHTEU3cE85V1d4R05JYW14Uk5pQkNnZVE5TnE5Q0pyczREVC0zVkk2WWNfUnhsRjRySE9kZVZEakpCQ2c?oc=5",
+            "published_at": "2026-12-30T04:10:49.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEV3TUZ4UDJmbjREZTZFMDVyWFpnV2d5UFBvWExOX05mblV3aUhEUTRYb1ZwYllTQ1N5NmU3RndFUlRkUEs2OWJZTGdLek1oZTJWMjc0Y2N4VW15SlFULWtxaUEzSW05TWFWSHhGV2tDbHRjdWk3WlpnWW1ZZjUtSmFpNTlveUk1aGd5SHZrcktNNEYwcTRLRkNBUENGUU1tVlgxZ0NnRnNNN2hNNHc?oc=5",
+            "published_at": "2026-12-29T21:43:33.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qeUdqdmd6T1VfRnViQ3ZDeW9MMFh6TzFGWUZVblFxa0hIR2s2YlNYSkZwN0NLcEtBWkk5b3RrY3dOV3JsQmo5eEhsLVBZdlZGVWZYQmxfeUZCMkluZjV6aWh6ZER2QUNLeTRxV2xXQ01YQQ?oc=5",
+            "published_at": "2026-12-29T17:29:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Cessna 152 Kaliforniya Sahiline Acil İniş Yaptı",
+        "summary": "Torrance Municipal Airport (KTOA) kalkışından kısa süre sonra motor güç kaybı yaşayan bir Cessna 152, Kaliforniya Long Beach'te sahile acil iniş gerçekleştirdi. Olayda uçaktakiler ve yerde yaralanan olmadı.",
+        "why_it_matters": "Tek motorlu uçaklarda kalkış safhasında yaşanan güç kayıplarında glider performansı ve uygun alan seçimi hayati önem taşır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Cessna_152",
+          "Engine_Failure",
+          "Emergency_Landing"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": null,
+        "location": "Long Beach, CA, USA",
+        "aircraft_type": "Cessna 152",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "initial_climb",
+        "occupants": 2,
+        "fatalities": 0,
+        "injuries": 0,
+        "technical_findings": [
+          "Motor güç kaybı (loss of engine power)"
+        ],
+        "operational_findings": [
+          "Sahile başarılı acil iniş (forced landing)"
+        ],
+        "investigation_status": "unknown",
+        "investigating_authority": null,
+        "id": "530fe4fbb7",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/cessna-152-emergency-landing-california/",
+            "published_at": "2026-12-29T15:22:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA, Küba'daki Askeri Operasyonlar Sonrası Havana FIR Sahasını Kapattı",
+        "summary": "ABD askeri saldırıları ve bölgedeki güvenlik riskleri nedeniyle FAA, ABD tescilli uçakların Havana Flight Information Region (FIR) sahasında operasyon yapmasını yasakladı. Yasak süresi güncellenerek uzatıldı.",
+        "why_it_matters": "FIR sahası kapatmaları ve kriz bölgeleri rota planlamasında ETOPS ve acil durum yakıt hesaplamalarını doğrudan etkiler.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "Cuba",
+          "Airspace",
+          "NOTAM"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Kriz bölgelerinde ve FIR kapatmalarında alternatif rota ve diversion planlaması operasyonel emniyet için önceliklidir.",
+        "id": "664224dd27",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/faa-bars-us-aircraft-cuban-airspace/",
+            "published_at": "2026-12-29T12:34:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Kalkış ve İnişte Yanal Rüzgar ve Tailwind Tehlikeleri",
+        "summary": "Kalkış ve inişlerde tailwind (arkadan esen rüzgar) kullanımı kalkış mesafesini uzatır, tırmanış gradientini düşürür ve pist sonu marjlarını tehlikeye atar. Operasyonlarda yanal ve kuyruk rüzgarı limitlerine sıkı uyum gereklidir.",
+        "why_it_matters": "Tailwind ile kalkış ve iniş performans hesaplamaları, runway excursion riskini doğrudan artırır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Tailwind",
+          "Performance",
+          "Takeoff_Landing"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "None"
+        ],
+        "operational_takeaway": "Kalkış ve iniş performans planlamasında rüzgar bileşenleri (headwind/tailwind) FCOM limitleri doğrultusunda titizlikle hesaplanmalıdır.",
+        "id": "61b4b86a48",
+        "sources": [
+          {
+            "name": "Boldmethod",
+            "url": "https://www.boldmethod.com/blog/lists/2026/01/six-hazards-of-tailwinds-during-takeoff-and-landing/",
+            "published_at": "2026-12-29T09:59:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "Google AI 2026 Gelişmeleri ve Gemini 4 Lansmanları",
+        "summary": "Google DeepMind, 2026 yılı boyunca Gemini 4, Gemini Omni ve Pixel 11 dahil olmak üzere 60 büyük yapay zeka lansmanı gerçekleştirdiğini duyurdu. Multimodal yapay zeka modelleri ve altyapı entegrasyonları yıl boyunca hız kazandı.",
+        "why_it_matters": "Gelişen multimodal modeller yazılım geliştirme süreçlerinde otomasyon ve agent entegrasyonlarını dönüştürüyor.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Google",
+          "Gemini",
+          "AI_Models"
+        ],
+        "subcategory": "foundation_model",
+        "entities": [
+          "Google",
+          "DeepMind",
+          "Gemini"
+        ],
+        "developer_impact": "Yeni nesil multimodal API'ler uygulama geliştiricilere daha geniş context window ve güçlü reasoning yetenekleri sunmaktadır.",
+        "id": "700ca3aa81",
+        "sources": [
+          {
+            "name": "Google AI / DeepMind",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+            "published_at": "2026-12-29T15:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "tupras_energy": [
+      {
+        "headline": "Tüpraş İzmit Rafinerisi'nde 45 Günlük Büyük Bakım Duruşu Başladı",
+        "summary": "Tüpraş İzmit Rafinerisi'nde planlı periyodik bakım kapsamında 45 günlük üretim duruşu resmi olarak başladı. Şirket, bu dönemin operasyonel ve finansal etkisine yönelik olarak 230 milyon dolar FAVÖK kaybı beklendiğini duyurdu.",
+        "why_it_matters": "Planlı rafineri duruşları iç piyasa ürün arzını ve bölgesel crack spread dengelerini geçici olarak etkileyebilir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Tupras",
+          "Izmit",
+          "Refining",
+          "Maintenance"
+        ],
+        "subcategory": "tupras",
+        "entities": [
+          "Tüpraş",
+          "İzmit Rafinerisi"
+        ],
+        "planning_impact": "İzmit Rafinerisi'ndeki 45 günlük kapasite düşüşü, ara ürün stok yönetimi ve ithalat/ihracat planlamasında esneklik gerektirmektedir.",
+        "id": "8a63eebb1c",
+        "sources": [
+          {
+            "name": "Tüpraş (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1dUMGM1RVcwc09FR1A3TU5tSzB1ZmhaQ09nbGN2Z3B4TnktTmRCSEQ5aVBmWk9NWURSMkVWaEdsZ25NaDFpLXdDNWpOb1B4RGV1Tzc3eWFINC1vM2tidUVnX2tQRnNYWXdkUnNJR0hCQU42WGNkNThtTWhlWnllbk9HX2lmNUZtWjNMMTdVZ0FZd9IBlwFBVV95cUxNMW1WOFEtUFhmM2QtNnEyV1M1djhQWFlNSXRLUHJXYVZNWlNKR3BlRUF1Skg2cjhxQWVPcXRsUVFvQnEyX3hDSU5GUVNfaDdTN2NGQklmWnMtT3JIX0xxNm02SHZzbHhhYl93T3R3Q1haWHBiT3pxTy1lazBFcDNhSkxwYmgzMDlQMDRYX21hSHVsQnFlc2gw?oc=5",
+            "published_at": "2026-12-29T12:47:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Tüpraş (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbjh6bDhiX3ctdzRId1B4SVp3ekg1ajlzN0hRS3V2aWUxM0V1ZWZCMEg5bkp4eUlVbHRkTHMzUlhMRFRxMUVZdmJEem5UN3A4cDFNM2sxQ004NDlKSjJ0MFQ5WXRvc3c4b2FUSE1vSV9xMnNNcGRxMGVOU0hHdmxpU09ueHZkUFdFcWNGczU5OFl4c2lsbXc?oc=5",
+            "published_at": "2026-12-29T10:40:27.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Tüpraş (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYmxhbHRZMDJweEVYNklsNmZGNFgzaVl2YkE1TVF3b1hpUEN5NGFnbnFPRkxLakIzTlhmWjVuMlpveXRJc1M2OTg5UzB1c2pGcjJoX3lPdXI2enUtU21pd09VZUlvc0hxLXFhMEdtMDhlYkVmS0VHVFphdUMxU1VabGNGN3NxakpGLUxkbnBIZXlKby04ZzBlZy10UzJmM0xhUnMyQXlSWHY1ZV9RNWJjYzNrZjBRUlR3eGdvRFMzY0pSLWFvWEE?oc=5",
+            "published_at": "2026-12-29T08:20:17.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: HTTP 502 (Bad Gateway) — https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude+OR+Gemini&points=80"
+  ],
+  "meta": {
+    "rss_feeds_ok": 24,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 279,
+    "rss_items_used": 80,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 26816
+  }
+}
