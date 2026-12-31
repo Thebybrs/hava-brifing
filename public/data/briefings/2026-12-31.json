@@ -1,100 +1,150 @@
 {
   "schema_version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T06:17:20.320Z",
+  "generated_at": "2026-12-31T12:41:01.549Z",
   "window": {
     "from": "2026-12-30T06:13:30.936Z",
-    "to": "2026-12-31T06:13:30.936Z"
+    "to": "2026-12-31T12:39:52.400Z"
   },
-  "model": "gemini-flash-lite-latest",
-  "headline": "Pentagon raporu Çin'in altıncı nesil savaş uçağını değerlendirdiğini açıkladı",
+  "model": "gemini-3.5-flash-lite",
+  "headline": "FAA, Boeing 757 Uçakları İçin Acil Kanat Denetimi Emri Yayınladı; THY Airbus Siparişlerini Güncelledi",
   "tldr": [
-    "Pentagon raporu, Çin donanmasının altıncı nesil savaş uçağı ve Xian H-6N bombardıman uçağını değerlendirdiğini ortaya koydu.",
-    "Icelandair, uzun vadeli filo yenileme stratejisi kapsamında 4 adet ek Airbus A321XLR siparişi vererek siparişini 17'ye çıkardı.",
-    "ABD Donanması, öğrenci pilotların ilk uçak gemisi inişini F/A-18 veya F-35 ile yapacağını duyurarak on yıllık geleneği değiştirdi.",
-    "JCR Eurasia Rating, Opet'in AA+ (tr) uzun vadeli ulusal kurum kredi notunu teyit etti.",
-    "ABD'de ham petrol stokları 5 milyon varil artış gösterdi."
+    "FAA, kanat çatlağı endişeleri nedeniyle Boeing 757-200 uçakları için acil denetim talimatı yayınladı.",
+    "THY, 2023 tarihli Airbus siparişlerinde değişikliğe giderek A350-1000 sayısını 40'a çıkardı ve 10 kargo uçağı ekledi.",
+    "Boston Logan Havalimanı'nda yolcu biniş köprüsünün JetBlue Airbus A320 üzerine çöktüğü bildirildi; yaralı yok.",
+    "Jeju Air Flight 2216 kazasının ikinci yılında Güney Kore ARAIB ara raporunu yayımladı.",
+    "ABD'de İran'a yönelik olası askeri adımlar ve Orta Doğu gelişmeleriyle petrol fiyatları %5'in üzerinde yükseldi."
   ],
   "categories": {
     "commercial_aviation": [
       {
-        "headline": "Icelandair, A321XLR siparişlerini 17'ye yükseltti",
-        "summary": "Icelandair, ağırlıklı olarak Boeing filosunu modernize etme ve ağını genişletme stratejisi kapsamında 4 adet ek Airbus A321XLR siparişi verdi. Alınan bu kararla birlikte havayolunun kesin A321XLR sipariş adedi 17'ye ulaştı.",
-        "why_it_matters": "Boeing ağırlıklı bir operatörün dar gövdeli uzun menzil için Airbus seçimi, filo planlamasındaki stratejik değişimi gösterir.",
-        "importance": 4,
+        "headline": "THY, Airbus Siparişlerini Güncelledi ve Kargo Uçağı Ekledi",
+        "summary": "Türk Hava Yolları, 2023 yılında duyurduğu Airbus sipariş planlarında güncellemeye gitti. Alınan kararla bazı opsiyonel satın alma hakları kesin siparişe dönüştürüldü, A350-1000 sipariş sayısı 40'a yükseltildi ve 10 yeni kargo uçağı siparişe dahil edildi.",
+        "why_it_matters": "THY'nin geniş gövde ve kargo filosunun uzun vadeli kapasite planlamasını doğrudan etkileyen stratejik bir hamledir.",
+        "importance": 5,
         "confidence": "confirmed",
         "tags": [
+          "THY",
           "Airbus",
-          "A321XLR",
-          "Fleet",
-          "Icelandair"
+          "A350",
+          "fleet"
         ],
-        "subcategory": "airbus",
+        "subcategory": "airline_fleet",
         "entities": [
-          "Icelandair",
-          "Airbus",
-          "Boeing"
+          "Türk Hava Yolları",
+          "Airbus"
         ],
-        "id": "6da9da29d8",
+        "id": "21892addb4",
         "sources": [
           {
-            "name": "FlightGlobal",
-            "url": "https://www.flightglobal.com/airlines/2026/12/icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet/",
-            "published_at": "2026-12-30T18:55:14.000Z",
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Vc1VsbEw3eWo4NmhHZWpQMUx6MlY3Tl9QSnpLU3dkTXVpRFVaSGY0a3ZKdExOOGY5Q25QejFYVkV0VHFLdnV5QXBiZm5sNkJhLW4tZ0hScVRuSUdqcHoxbVc3SzB4bmNicmdUNmNxYkFrLUowTU1NRnRnS0M3dw?oc=5",
+            "published_at": "2026-12-31T07:30:28.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPcjM0THdncElBaTFYWC1uSUp2Y3Vkc0EtVnpLY1FfU2ZPMl9jbnZFS0ljX2V0dndGby1zMms3SDlWQlBmQmpsZXZ6ZFRMOFF6T2FqeUgwUVBmVmkwWmZJS3pPOVB1cG92WGlUWHZkWjBpVlFScWp1T1BZQlc5RHpzSUpUSk9FRkhsVEFpTVBfNlhuTWIteUhwWTJfRTNfenFUeVduTk85d2dBemNnUFlEVkRxbzQ4endReXpIQnJVLUVDbmk0MFluWi0wN3c0aTAyRDdLV0FOLUQ0cWJUZnNjLVZUOHRiVTM2ZlFDWnhpd1laNEJXbzZZYXUzUXp4Z2lBNTF5Z09pMjd1T3BQVEJBR0xZQ0JJV0l0VWZjRDBR?oc=5",
+            "published_at": "2026-12-31T06:21:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMWR5Y2x3d0FSVmhnb01XcWJSajdIZVgzZklBSDlBbThMOGhfMkpVdjJubTFMN0FOTGdZSl9DaVFEZ1dCX3BkaG9XVFNiZ3hEYkR5MS0zN3FrVkRHYmx0M3dzajV0MVlnaF9wRDRuOW5OZEN4eDM0dUFfVHF6NVJ2Tmt4M2EtMEcxT3N6eXp4WG1FRHI2OVZhSHd3WUhlYTdjTmpqeGdfd0JYSjRoQ2s2ZHJDNXJGVXplQmFkX2lBVm03X3VYd0N3UjY5blhHRzJTTHRFV2dWdG1WMjJBeGNIY3EtbW9tcWU1NjNoZHNmWQ?oc=5",
+            "published_at": "2026-12-31T05:43:26.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMFJhbnhtR2g5SnkzUmVkRldyekFrMmhscGZxa1RaM1ZGcWgxcC1qNlhRejJxbUdOb3hlNWtCNDh4RGRJc3Q2b1RCMlRQYVF3Q0RxSWRFVnBJNHVweXdCXzdobVZPcDdCM05KN2g1VkMybk15dmxMTFdkaWxYcFo5bGk0UW5vT0J0N2k2MFdyY3ZKRjVGd1BVM041MkVzMFJqbEhzWm5ycW9ndmJBLUdFWVVFTkpBNDhwenMw?oc=5",
+            "published_at": "2026-12-30T22:48:13.000Z",
             "origin": "rss"
           }
         ]
       },
       {
-        "headline": "Uzbekistan Airways, ilk Airbus A350-900 uçağını teslim aldı",
-        "summary": "Taşkent merkezli Uzbekistan Airways, popüler hatlarında kullanmak üzere UK35000 tescilli ilk Airbus A350-900 twinjet uçağını teslim aldı. Bu teslimat, söz konusu uçak tipinin Orta Asya'daki ilk kullanımı olma özelliğini taşıyor.",
-        "why_it_matters": "Orta Asya pazarında geniş gövdeli modern uçak operasyonlarının yaygınlaşması açısından bölgesel bir kilometre taşıdır.",
+        "headline": "Uzbekistan Airways, Air Mauritius İçin Üretilen İlk Airbus A350'yi Teslim Aldı",
+        "summary": "Uzbekistan Airways, başlangıçta Air Mauritius için üretilmiş olan ilk Airbus A350 model uçağı filosuna katarak teslim aldı. Teslimat süreci havayolunun geniş gövde operasyonlarına yeni bir katman ekledi.",
+        "why_it_matters": "Filo planlamasında havayolları arası kapasite ve transfer dinamiklerini gösterir.",
         "importance": 3,
         "confidence": "confirmed",
         "tags": [
+          "Airbus",
           "A350",
-          "Uzbekistan Airways",
-          "Fleet",
-          "Delivery"
+          "Uzbekistan Airways"
         ],
         "subcategory": "airline_fleet",
         "entities": [
           "Uzbekistan Airways",
           "Airbus",
-          "UK35000"
+          "Air Mauritius"
         ],
-        "id": "755c03f09c",
+        "id": "4b6599c8cf",
         "sources": [
           {
-            "name": "FlightGlobal",
-            "url": "https://www.flightglobal.com/fleets/2026/12/uzbekistan-airways-enhances-long-haul-fleet-with-a350-900-delivery/",
-            "published_at": "2026-12-30T18:48:17.000Z",
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFZaeHV3cEw1MFBhUDQwNHBvc29aVWk4Y01FOTYtaTYzaC1NSlJkX1dmNG9KTUVndDJ6cXRXcVBRZTg2dXdlRnpBMmxDX3NRVS1YX3RPd3Q1NjlNSUw5dnZXOHNBSnFUbWlHeFhid2pEeGpSdUg3QUxVQWZzZ3pCdDJPc3VoZ3RJQmF0RklpYmJNQ0tZSFI2U25fZFowQmliMlhxNUJIQjVtNDRhMUw1dDlweElpeGdDclE?oc=5",
+            "published_at": "2026-12-31T11:48:28.000Z",
             "origin": "rss"
           }
         ]
       },
       {
-        "headline": "Pentagon raporu Çin'in altıncı nesil savaş uçağını inceliyor",
-        "summary": "Pentagon'un yayınladığı son rapor, Çin donanmasının altıncı nesil savaş uçağı programlarını ve Xian H-6N bombardıman uçağını değerlendirdiğini ortaya koydu. Rapor, Çin'in havacılık ve askeri havacılık yeteneklerindeki gelişmelere dikkat çekti.",
-        "why_it_matters": "Küresel havacılık ve savunma teknolojilerindeki güç dengesi ve yeni nesil platform gelişmelerini izlemek için kritiktir.",
+        "headline": "Air Europa, 17 Adet Airbus A350-900 Finansmanı İçin AerCap ile Anlaştı",
+        "summary": "Air Europa, AerCap ile iş birliği yaparak 17 yeni Airbus A350-900 uçağının finansmanı konusunda anlaştı. Bu anlaşma havayolunun uzun menzilli uçak filosunu modernize etme stratejisinin bir parçasıdır.",
+        "why_it_matters": "Geniş gövde pazarındaki finansman ve kiralama eğilimlerini yansıtır.",
         "importance": 3,
         "confidence": "confirmed",
         "tags": [
-          "Military",
-          "Pentagon",
-          "China"
+          "Air Europa",
+          "Airbus",
+          "A350",
+          "AerCap"
         ],
         "subcategory": "market_finance",
         "entities": [
-          "Pentagon",
-          "Xian H-6N"
+          "Air Europa",
+          "AerCap",
+          "Airbus"
         ],
-        "id": "c9e2c087e8",
+        "id": "a210013ff8",
         "sources": [
           {
-            "name": "FlightGlobal",
-            "url": "https://www.flightglobal.com/fixed-wing/2026/12/pentagon-says-chinese-navy-assessing-sixth-generation-fighter/",
-            "published_at": "2026-12-31T03:59:12.000Z",
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFgzd3EwcUNlR3JtRGJydE9NTFNkZm1rOFU3REstZDhQTlhpMlhqdTRXZXdoRjhWN1gzbjUzUHY1bkNBNWxtX1EyeV9ySGYzWkV2U2tfWWlNNUpHVTJKVUMxQU01ZFR4SWQ3c1h0R3N6Q1otM081M2FsSXpkeXk5Y25FOUFBcmlPOThkSDdjM3ZPaDNlenk5LUp5YWNuMlhYMW5J?oc=5",
+            "published_at": "2026-12-31T08:36:41.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdzczNGFTeFRDUTNtNU1vRDB0dXlOQjNxS2s1VTZTTGtENFp3VjV0TUtLSHhnZDQ2dEpnQXE4REE4XzJVc2xORHY5U1g2cDROM2ZKM0ltaDY0d0ZiTUhLQWduZG1FTnJiN1phNGNuNGRjSkR0aUtScXlkRGdSSGRyOEFxYURVQ2JJNXJlcW1QSW5Dd29XTm5NaWh2SzNkajkxLWttMjc0elUwXzdZdzhkMzZQRXNuR0Q1a3VCbGllME5pNThfVHI0UXcyZHhrWndyaTRR?oc=5",
+            "published_at": "2026-12-31T08:33:44.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Air France, Airbus A318 Emekliliğini Ağustos 2027'ye Erteledi",
+        "summary": "Air France, 'Baby Bus' olarak bilinen Airbus A318 uçaklarının emekliye ayrılma tarihini uzattı. Uçaklar Ağustos 2027'ye kadar uçuş operasyonlarında kalmaya devam edecek.",
+        "why_it_matters": "Dar gövde filo operasyonlarının ve yaşlanan uçak bakım planlamasının sürekliliğini gösterir.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "Air France",
+          "A318",
+          "fleet"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Air France",
+          "Airbus"
+        ],
+        "id": "bf2604eb42",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRm5YajhCWS1qakYzT2NfX3FDbU93dHMzMjBYM1lhcWkwZUFxc0U2WVdROXBHWnNNQTk3Y2pwRmJxWUl3dmlKN0JicllHSkYzUkNTZ052S2lDbWtGY0ozWUZEQUp2S3JRY2JuLWJ6Yy1qVFRQclNUQ2UzemM0Zmk5bWNLSWZJd3RLaUU1Wk5SMVdtc1UyQk5nTmt0QmpIYk9xZ2FuMUZONUtsXy1oNkJjbE0xZDJ0NzJ4bjZ6U2RNMGxqdw?oc=5",
+            "published_at": "2026-12-31T08:40:20.000Z",
             "origin": "rss"
           }
         ]
@@ -102,77 +152,160 @@
     ],
     "accidents_and_incidents": [
       {
-        "headline": "Tucson Havalimanı'nda iki F-16 yer çarpışması yaşandı",
-        "summary": "Arizona Tucson Uluslararası Havalimanı'nda taksi yaparken Arizona Air National Guard ve Tayvan silahlı kuvvetlerine ait iki Lockheed Martin F-16 savaş uçağı yer kırıma uğrayarak çarpıştı ve yangın çıktı. Üç hava mürettebatı olaydan yara almadan kurtuldu.",
-        "why_it_matters": "Yer operasyonları ve taksi emniyeti sırasında CRM ve ATC talimatlarının kritik önemini bir kez daha gösterir.",
+        "headline": "FAA'dan Boeing 757-200 Uçakları İçin Acil Kanat Çatlağı Denetim Emri",
+        "summary": "FAA, kanat yapısında tespit edilen çatlak raporları ve potansiyel tehlikeler üzerine Boeing 757-200 uçakları için acil denetim talimatı yayınladı. Rapor edilen 13 çatlak bulgusunun ardından operasyonel emniyet için sıkı kontroller zorunlu kılındı.",
+        "why_it_matters": "Yorulma çatlaklarının tespiti ve yapısal bütünlüğün korunması açısından 757 filoları için kritik bir AD/SIB sürecidir.",
+        "importance": 5,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "Boeing",
+          "757",
+          "safety_order"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": null,
+        "location": "Bilinmiyor",
+        "aircraft_type": "Boeing 757-200",
+        "registration": null,
+        "operator": null,
+        "flight_number": null,
+        "flight_phase": "unknown",
+        "occupants": null,
+        "fatalities": null,
+        "injuries": null,
+        "technical_findings": [
+          "13 crack findings on wings",
+          "potential structural wing cracks"
+        ],
+        "operational_findings": [],
+        "investigation_status": "ongoing",
+        "investigating_authority": "FAA",
+        "id": "5bb9bdcf37",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlhDOUxWOUJWYTVjdHBRbGZNNUhwckVnQzcwRWV5TENSc0huZVNRUU40R1FGd0xEcTNHbDBWeXVlZGkyenc5TF9OS2lqQzdpTFdkNTd1cmowaXpMdGR1Nkg1QXIxRV9LVkxIOWo4SC1wU2N5b3BNNml3S2ppTGhRdlN3VFoxOUdxaFB3U0NZLTF4a21jd2thSDk5VmpxQWFFRDkycg?oc=5",
+            "published_at": "2026-12-31T11:35:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlN3ZTN6WFVHUEszYWo5Y0pCcXpreFAyN1lsRnBLb0YyYnl6LXhDc21seWFQTk5xdUV5OXY5aDhLc0JQeDRrTjVyVHQ2V3QwUDVqdU9KVDl4T1kzMEF2T05HaUxoQnlXdWhKUHJyaEVqWE9iY3JMaXEzenZCRUlwYUZB?oc=5",
+            "published_at": "2026-12-31T10:01:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUZzb2dZYV9KbmVsUGYzZkYzNV83VjF3Wk4xbFZTaFZ1LVJ3UndiN2ZnbnhBekJNUGtnQkVibEVabWdRTWFsZlpkTG83M2lnRVVsYndxblNHS0Vta3lwcGNlOE82UTZKYkx4bTR0M0pfWjAyRUxtdHdibXg1a2hRZXl5a29HWHJqNXVscnlfTG5ISnRBc3Ftcl9wbw?oc=5",
+            "published_at": "2026-12-31T09:32:19.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTUtRDFLc2FEdjByelY0N2hPd2taU1MyM0s4RUd1XzlrT09QR3FMZVJHNGJ2TXhYVDZfM1EtakFialdlTXdsMmZaZ0xmNEljRDZRUzhvdVhCaDlVQk1lRllOaTVrcUJiU0pXTGdpRFFZbHRMWTNPeDltYnRNY0JQRzU5R2R4cmNMQzJOQjAzVE9oUTZCRzlJUVNXOTZ6V2NjX29abWI2azNlQQ?oc=5",
+            "published_at": "2026-12-31T04:27:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Tucson Havalimanı'nda İki F-16 Taksi Sırasında Çarpıştı",
+        "summary": "Tucson Uluslararası Havalimanı'nda, Arizona Air National Guard'a ait iki F-16 savaş uçağı taksi yaparken çarpıştı ve her iki uçakta da yangın çıktı. ATC yönlendirmesiyle gerçekleşen olayda can kaybı rapor edilmedi.",
+        "why_it_matters": "Yer manevraları sırasında situational awareness ve ATC-kokpit koordinasyonunun kritik olduğunu gösterir.",
         "importance": 4,
         "confidence": "confirmed",
         "tags": [
           "F-16",
-          "Ground Collision",
-          "Tucson"
+          "ground_collision",
+          "military"
         ],
-        "occurrence_class": "serious_incident",
-        "occurred_at_utc": "2026-12-29T00:00:00Z",
+        "occurrence_class": "ground_event",
+        "occurred_at_utc": null,
         "location": "Tucson International Airport (KTUS), USA",
-        "aircraft_type": "Lockheed Martin F-16",
+        "aircraft_type": "F-16",
         "registration": null,
-        "operator": "Air National Guard / Taiwanese Air Force",
+        "operator": "Arizona Air National Guard",
         "flight_number": null,
         "flight_phase": "pushback_taxi",
-        "occupants": 3,
+        "occupants": null,
         "fatalities": 0,
-        "injuries": 0,
+        "injuries": null,
         "technical_findings": [],
         "operational_findings": [
-          "Taksi sırasında iki uçak çarpıştı",
-          "Her iki uçakta yangın çıktı"
+          "Air traffic controller instruction during taxi",
+          "Ground collision resulting in fire"
         ],
         "investigation_status": "ongoing",
         "investigating_authority": "FAA",
-        "id": "443b48c261",
+        "id": "1bcc47b0a5",
         "sources": [
           {
             "name": "AVweb",
             "url": "https://avweb.com/aviation-news/f-16-collision-tucson-airport/",
             "published_at": "2026-12-30T16:46:50.000Z",
             "origin": "rss"
-          },
-          {
-            "name": "FlightGlobal",
-            "url": "https://www.flightglobal.com/defence/2026/12/taiwanese-f-16s-damaged-in-taxi-collision-at-arizonas-tucson-international-airport/",
-            "published_at": "2026-12-30T15:27:09.000Z",
-            "origin": "rss"
           }
         ]
       },
       {
-        "headline": "Güney Kore ARAIB, Jeju Air Flight 2216 kazası ara raporunu yayınladı",
-        "summary": "Güney Kore Havacılık ve Demiryolu Kaza Araştırma Kurulu (ARAIB), 179 kişinin hayatını kaybettiği Jeju Air Flight 2216 kazasının ikinci yıl dönümünde 6 sayfalık bir ara rapor yayınladı. Araştırmacılar taslak final raporunu tamamlamaya hazırlanıyor.",
-        "why_it_matters": "Kaza kök neden analizi, insan faktörleri ve operasyonel emniyet dersleri açısından pilotaj için hayatidir.",
+        "headline": "Boston Logan Havalimanı'nda Biniş Köprüsü JetBlue A320 Üzerine Çöktü",
+        "summary": "Boston Logan Havalimanı'nda körük (boarding bridge) bir JetBlue Airbus A320 uçağının üzerine çöktü. Olayda herhangi bir yaralanma bildirilmediği ve uçakta maddi hasar incelemesi başlatıldığı açıklandı.",
+        "why_it_matters": "Yer operasyonları ve ground handling ekipman güvenliğinin önemini gösteren bir ramp olaydır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "JetBlue",
+          "Airbus",
+          "A320",
+          "ground_event"
+        ],
+        "occurrence_class": "ground_event",
+        "occurred_at_utc": null,
+        "location": "Boston Logan Airport (KBOS), USA",
+        "aircraft_type": "Airbus A320",
+        "registration": null,
+        "operator": "JetBlue",
+        "flight_number": null,
+        "flight_phase": "standing",
+        "occupants": null,
+        "fatalities": 0,
+        "injuries": 0,
+        "technical_findings": [],
+        "operational_findings": [
+          "Boarding bridge collapse onto parked aircraft"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": null,
+        "id": "7d4ad7a6f1",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNREV1SEJhRzJfcHZPR1V5UEpLSjNHbTBUemdtLTh4MXlJMmF4akxONXpJdzFZOFRyQ0p4c2RfbEVoMEpkSExQN1ZJM3lSX09vOWgzaTdON041eGdGMXFFMlRwRm5YS1VpSnhCZHdzMWttVm9qdzBxbjJrNkVPRjJmODcyOS1wUWVlRTVMWjJwZllsNXRFdlAtMW9TbDF3OFRmNFJGUnVfckpHUEtDdk1uaFU5SmFySDIxOHEzU2l0SEhIb1VZOVFRbXN2b21Ed010Zl9CbU9DcnI1Vl9XY3MzUjlwYmtWQW9vVkZB?oc=5",
+            "published_at": "2026-12-31T09:00:28.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "Güney Kore ARAIB, Jeju Air Flight 2216 Kazası İçin Ara Rapor Yayımladı",
+        "summary": "Güney Kore Havacılık ve Demiryolu Kaza Soruşturma Kurulu (ARAIB), 179 kişinin hayatını kaybettiği Jeju Air Flight 2216 kazasının ikinci yıl dönümünde 6 sayfalık bir ara rapor yayımladı. Soruşturma ekibi nihai taslak raporu tamamlama aşamasına yaklaşıyor.",
+        "why_it_matters": "Kaza kırım süreçleri, insan faktörleri ve operasyonel emniyet çıkarımları açısından resmi bulguların takibi esastır.",
         "importance": 4,
         "confidence": "confirmed",
         "tags": [
           "ARAIB",
-          "Jeju Air",
-          "Interim Report"
+          "accident_investigation",
+          "safety"
         ],
-        "occurrence_class": "accident",
-        "occurred_at_utc": null,
-        "location": "South Korea",
-        "aircraft_type": "Bilinmiyor",
-        "registration": null,
-        "operator": "Jeju Air",
-        "flight_number": "2216",
-        "flight_phase": "unknown",
-        "occupants": null,
-        "fatalities": 179,
-        "injuries": null,
-        "technical_findings": [],
-        "operational_findings": [],
-        "investigation_status": "ongoing",
-        "investigating_authority": "ARAIB",
-        "id": "e9aa16e0e3",
+        "subcategory": "safety_alert",
+        "regulators": [
+          "Other"
+        ],
+        "operational_takeaway": "Kaza soruşturma raporlarının bulgularından CRM ve acil durum prosedürleri için dersler çıkarılmalıdır.",
+        "id": "969f3c8533",
         "sources": [
           {
             "name": "AVweb",
@@ -183,101 +316,53 @@
         ]
       },
       {
-        "headline": "XE Jet, ölümcül ERJ-145 kazası sonrası bölgesel operasyonları askıya aldı",
-        "summary": "Nijeryalı havayolu XE Jet, Owerri'deki ölümcül Embraer ERJ-145 yaklaşma kazasında beş kişinin yaşamını yitirmesinin ardından tüm Embraer ERJ-145 ve MHIRJ CRJ200 uçuş operasyonlarını askıya aldı. Kazada kurtulan olmadı.",
-        "why_it_matters": "Yaklaşma emniyeti, prosedür uyumu ve filo operasyonlarının askıya alınması karar sürecini gösterir.",
-        "importance": 4,
-        "confidence": "confirmed",
-        "tags": [
-          "ERJ-145",
-          "XE Jet",
-          "Accident"
-        ],
-        "occurrence_class": "accident",
-        "occurred_at_utc": null,
-        "location": "Owerri, Nigeria",
-        "aircraft_type": "Embraer ERJ-145",
-        "registration": null,
-        "operator": "XE Jet",
-        "flight_number": null,
-        "flight_phase": "approach",
-        "occupants": 5,
-        "fatalities": 5,
-        "injuries": 0,
-        "technical_findings": [],
-        "operational_findings": [
-          "Yaklaşma sırasında kaza meydana geldi"
-        ],
-        "investigation_status": "ongoing",
-        "investigating_authority": null,
-        "id": "5ce50fbaff",
-        "sources": [
-          {
-            "name": "FlightGlobal",
-            "url": "https://www.flightglobal.com/ops-safety/2026/12/xe-jet-suspends-regional-aircraft-operations-after-fatal-erj-145-crash/",
-            "published_at": "2026-12-30T12:07:50.000Z",
-            "origin": "rss"
-          }
-        ]
-      }
-    ],
-    "piloting_and_ops": [
-      {
-        "headline": "ABD Donanması pilot eğitiminde taşıyıcı gemi iniş kuralını değiştirdi",
-        "summary": "ABD Donanması, on yıllardır süren geleneği değiştirerek öğrenci pilotların ilk uçak gemisi inişini geleneksel trainer uçaklar yerine doğrudan F/A-18 veya F-35 ile yapacağını duyurdu.",
-        "why_it_matters": "Askeri pilotaj eğitim metodolojisindeki bu evrim, modern 5. nesil aviyoniklere geçiş sürecini hızlandırmaktadır.",
+        "headline": "Yüksek İniş Süratinin Wheelbarrowing ve Burun Dikmesi Tehlikeleri",
+        "summary": "Kalkış ve iniş aşamalarında uçak ağırlığının ana takımlara verilmesi gerektiği, aşırı yüksek süratle gerçekleştirilen yaklaşmaların nosewheel üzerinde baskı yaratarak wheelbarrowing kazalarına yol açabileceği hatırlatıldı.",
+        "why_it_matters": "Stabilised approach kriterlerine uymanın ve doğru flare/touchdown tekniklerinin önemini vurgular.",
         "importance": 3,
         "confidence": "confirmed",
         "tags": [
-          "US Navy",
-          "Training",
-          "F-35",
-          "F/A-18"
+          "landing",
+          "stabilised_approach",
+          "wheelbarrowing"
         ],
-        "subcategory": "training_crm",
+        "subcategory": "sop_procedures",
         "regulators": [
-          "Other"
+          "None"
         ],
-        "operational_takeaway": "Erken aşamada modern jet platformlarına geçiş, pilotların sistem entegrasyon yetkinliğini artırır.",
-        "id": "f3f1290cf0",
+        "operational_takeaway": "VREF süratlerinin aşılmaması ve touchdown anında doğru pitch açısının korunması kritik önem taşır.",
+        "id": "c646b55277",
         "sources": [
           {
-            "name": "Simple Flying",
-            "url": "https://simpleflying.com/us-navy-pilots-training-carrier-landing-f-a-18-f-35/",
-            "published_at": "2026-12-30T23:00:20.000Z",
+            "name": "Boldmethod",
+            "url": "https://www.boldmethod.com/learn-to-fly/maneuvers/flat-landing-wheelbarrowing-accident-speed-control-final/",
+            "published_at": "2026-12-30T11:01:00.000Z",
             "origin": "rss"
           }
         ]
       },
       {
-        "headline": "FAA, Küba ve Karayipler üzerindeki hava sahası kısıtlamalarını uzattı",
-        "summary": "FAA, ABD askeri operasyonlarının ardından Küba'nın doğu hava sahası üzerindeki uçuş kısıtlamalarını Cuma öğleden sonraya kadar uzattı. Havayolları Karayip rotalarında sefer sürelerini uzatan alternatif rota planlamaları yapıyor.",
-        "why_it_matters": "NOTAM ve kriz yönetimi kapsamında rota planlama, yakıt hesaplamaları ve ETOPS alternatifleri için kritik bir operasyonel durumdur.",
+        "headline": "FAA, Doğu Küba Hava Sahasındaki Uçuş Kısıtlamalarını Uzattı",
+        "summary": "FAA, ABD'nin adadaki askeri operasyonları sonrasında doğu Küba hava sahası üzerinde uyguladığı uçuş kısıtlamalarını Cuma gününe kadar uzattı. Havana FIR sahasındaki güvenlik önlemleri sürmektedir.",
+        "why_it_matters": "Conflict zone operasyonları ve NOTAM takibinin uçuş planlamasındaki hayati rolünü gösterir.",
         "importance": 3,
         "confidence": "confirmed",
         "tags": [
           "FAA",
-          "Airspace",
-          "Cuba",
+          "airspace",
           "NOTAM"
         ],
-        "subcategory": "safety_alert",
+        "subcategory": "regulation",
         "regulators": [
           "FAA"
         ],
-        "operational_takeaway": "Kriz bölgelerindeki hava sahası kapatılmalarında alternatif rota ve contingency fuel planlaması eksiksiz yapılmalıdır.",
-        "id": "8fa87b5f54",
+        "operational_takeaway": "Çatışma bölgeleri ve FIR kapatmaları için güncel NOTAM ve route planning kontrolleri eksiksiz yapılmalıdır.",
+        "id": "bbbd33d72b",
         "sources": [
           {
             "name": "AVweb",
             "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/",
             "published_at": "2026-12-30T18:16:57.000Z",
-            "origin": "rss"
-          },
-          {
-            "name": "FlightGlobal",
-            "url": "https://www.flightglobal.com/airlines/2026/12/cuban-and-other-caribbean-flights-remain-disrupted-as-faa-scales-back-restrictions/",
-            "published_at": "2026-12-30T15:17:10.000Z",
             "origin": "rss"
           }
         ]
@@ -285,30 +370,51 @@
     ],
     "ai_developments": [
       {
-        "headline": "SpaceX'in Grok'u eğitmek için Anthropic AI kullandığı bildirildi",
-        "summary": "Medya raporlarına göre SpaceX, yapay zeka modeli Grok'u eğitmek amacıyla Anthropic yapay zeka teknolojilerinden yararlandı. Gelişme yapay zeka sektöründe veri ve model eğitimi konusundaki iş birliği dinamiklerini gözler önüne serdi.",
-        "why_it_matters": "Öncü AI laboratuvarlarının modellerinin diğer büyük ölçekli altyapılarda kullanım pratiklerini gösterir.",
-        "importance": 3,
-        "confidence": "unverified",
+        "headline": "Claude Sift Beacon Evidence Deposu Hacker News Gündeminde",
+        "summary": "Yapay zeka alanında Claude modellerine yönelik kanıt ve analiz araçlarını içeren açık kaynaklı projeler geliştiricilerin ilgi odağı oldu. Topluluk odaklı bu araçlar model çıktıları üzerinde inceleme imkanı tanıyor.",
+        "why_it_matters": "LLM çıktı güvenilirliği ve denetlenebilirliği açısından geliştirici iş akışlarını etkiler.",
+        "importance": 2,
+        "confidence": "confirmed",
         "tags": [
-          "SpaceX",
-          "Anthropic",
-          "Grok",
-          "AI"
+          "Claude",
+          "AI",
+          "open_source"
         ],
-        "subcategory": "research",
+        "subcategory": "open_source",
         "entities": [
-          "SpaceX",
-          "Anthropic",
-          "Grok"
+          "Claude"
         ],
-        "developer_impact": "Model eğitimi ve veri setleri paylaşımında şirketler arası entegrasyon yaklaşımlarının hukuki ve teknik sınırlarını etkiler.",
-        "id": "7315f5ee0b",
+        "developer_impact": "Model çıktı analizi ve güvenlik denetimleri için yeni araç entegrasyonları sağlar.",
+        "id": "d020f79295",
         "sources": [
           {
             "name": "Hacker News (AI)",
-            "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-            "published_at": "2026-12-30T18:09:34.000Z",
+            "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+            "published_at": "2026-12-31T08:50:46.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Sri Lanka Merkezli Eğitim Yapılarının Yapay Zeka Tabanlı İçerik Üretimi",
+        "summary": "Sri Lanka merkezli bazı oluşumların, yapay zeka araçlarını kullanarak büyük ölçekte otomatik ve yanıltıcı içerik üretimi konusunda eğitimler düzenlediği rapor edildi.",
+        "why_it_matters": "Yapay zeka güvenliği, dezenformasyon ve açık kaynaklı modellerin kötüye kullanımı risklerini gösterir.",
+        "importance": 2,
+        "confidence": "preliminary",
+        "tags": [
+          "AI_safety",
+          "policy",
+          "misinformation"
+        ],
+        "subcategory": "policy_safety",
+        "entities": [],
+        "developer_impact": "Model sağlayıcılarının kötüye kullanım tespiti ve güvenlik filtrelerini güçlendirmesini gerektirir.",
+        "id": "97f01c2a5b",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+            "published_at": "2026-12-31T09:16:33.000Z",
             "origin": "rss"
           }
         ]
@@ -316,65 +422,108 @@
     ],
     "tupras_energy": [
       {
-        "headline": "JCR Eurasia Rating, Opet'in AA+ kredi notunu teyit etti",
-        "summary": "JCR Eurasia Rating, Tüpraş iştiraki Opet Petrolcülük'ün AA+ (tr) seviyesindeki uzun vadeli ulusal kurum kredi notunu teyit etti. Opet'in hasılatı, satış hacmindeki artışla birlikte 2026'nın ilk yarısında reel olarak toparlanma kaydetti.",
-        "why_it_matters": "Tüpraş ekosisteminin finansal sağlamlığı, akaryakıt tedarik ve rafineri operasyonlarının sürdürülebilirliği açısından önem taşır.",
-        "importance": 3,
+        "headline": "EPDK Kararıyla Akaryakıtta 6 Ay Otomatik ÖTV Artışı Olmayacak",
+        "summary": "Akaryakıt ürünlerini kapsayan otomatik ÖTV artışının 2027'nin ilk altı ayında uygulanmaması kararlaştırıldı. Bu düzenlemeyle benzin ve motorin fiyatlarındaki olası vergi kaynaklı artışların önüne geçildi.",
+        "why_it_matters": "Akaryakıt ürünlerinin pompa fiyatlarını ve dolayısıyla iç piyasa ürün talep dengesini doğrudan etkiler.",
+        "importance": 4,
         "confidence": "confirmed",
         "tags": [
-          "Opet",
           "Tüpraş",
-          "Credit Rating",
-          "JCR"
+          "refining",
+          "fuel_prices",
+          "EPDK"
         ],
-        "subcategory": "tupras",
+        "subcategory": "regulation_carbon",
         "entities": [
-          "Opet",
-          "Tüpraş",
-          "JCR Eurasia Rating"
+          "EPDK"
         ],
-        "planning_impact": "İştiraklerin güçlü finansal yapısı, rafineri ürünlerinin dağıtım zinciri güvenliğini ve uzun vadeli yatırım kapasitesini destekler.",
-        "id": "5838e94be9",
+        "planning_impact": "Vergi istikrarı, ürün talebinin öngörülebilirliğini artırarak rafineri ürün dağıtım planlamasını destekler.",
+        "id": "d23ab6f167",
         "sources": [
           {
             "name": "Enerji Günlüğü",
-            "url": "https://www.enerjigunlugu.net/jcr-opetin-aa-notunu-korudu-71222h.htm",
-            "published_at": "2026-12-30T19:31:00.000Z",
+            "url": "https://www.enerjigunlugu.net/akaryakita-6-ay-otomatik-otv-zammi-yok-71224h.htm",
+            "published_at": "2026-12-31T09:15:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Jeopolitik Riskler ve Olası ABD Hamleleriyle Petrol Fiyatları Yükseldi",
+        "summary": "ABD'nin İran'a yönelik olası askeri adımları ve Orta Doğu'daki jeopolitik gerilimler nedeniyle Brent petrol varil başına 89 dolar seviyelerine yaklaşarak son beş yılın en büyük yıllık kazancına yöneldi.",
+        "why_it_matters": "Ham petrol maliyetleri ve crack spread dengeleri üzerinden tüm rafineri operasyonlarını etkiler.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "oil_prices",
+          "crude",
+          "geopolitics"
+        ],
+        "subcategory": "crude_supply",
+        "entities": [
+          "OPEC",
+          "Brent"
+        ],
+        "planning_impact": "Yüksek ham petrol fiyatları ve savaş primi, hammadde maliyet optimizasyonunu ve tedarik planlamasını zorunlu kılar.",
+        "id": "abeeb99ec4",
+        "sources": [
+          {
+            "name": "OilPrice.com",
+            "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+            "published_at": "2026-12-31T11:12:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "OilPrice.com",
+            "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+            "published_at": "2026-12-31T09:28:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Petrol Arz-Talep (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazg4SktERmdFSjJOZGdqWWtCM3ZmVHZuVUdkbmh4Y0NxTWRPWDhpTUNmdFRBakVzcVBKSV9LX2FaNnBEZXpjazk4Uk5yWUpUYlpvbFY5emV1VUFwZHczNGl1TVRGbWpjTVVId2pGd2w2N3Z5V0tkOUZYVFp3ZVRVQzBnVnJVVVJ4RkxjN2RWb284ZWZ5X0xEa2Q5ODdFX1pqQ3R2NVhlMDJVSkxFYkJUOFlLR3duVDg?oc=5",
+            "published_at": "2026-12-31T08:41:54.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Motorin Piyasasında Yeni Yıla Doğru Fiyat İndirimi Bekleniyor",
+        "summary": "Türkiye'de motorin pompa satış fiyatında yılın ilk günlerinde indirim yapılması bekleniyor. Akaryakıt türlerindeki bu fiyat hareketliliği ürün marjlarını etkilemektedir.",
+        "why_it_matters": "Tüpraş'ın ana ürünlerinden biri olan motorinin yerel pazar fiyatlandırması açısından takip edilir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "diesel",
+          "refining",
+          "prices"
+        ],
+        "subcategory": "refining_margins",
+        "entities": [
+          "Tüpraş"
+        ],
+        "planning_impact": "Ürün fiyatlarındaki dalgalanmalar yerel rafineri satış marjlarını kısa vadede etkileyebilir.",
+        "id": "4aa9cf7ea3",
+        "sources": [
+          {
+            "name": "Enerji Günlüğü",
+            "url": "https://www.enerjigunlugu.net/motorin-yeni-yila-indirimle-girecek-71223h.htm",
+            "published_at": "2026-12-31T08:46:00.000Z",
             "origin": "rss"
           }
         ]
       }
     ]
   },
-  "warnings": [
-    "The Aviation Herald RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=site:avherald.com+when:2d&hl=en-US&gl=US&ceid=US:en",
-    "Aviation Safety Network RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=site:aviation-safety.net+OR+\"aircraft+incident\"+OR+\"runway+excursion\"+when:1d&hl=en-US&gl=US&ceid=US:en",
-    "Boeing News (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=Boeing+when:2d&hl=en-US&gl=US&ceid=US:en",
-    "Airbus News (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=Airbus+when:2d&hl=en-US&gl=US&ceid=US:en",
-    "Türk Hava Yolları / THY (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=(%22Turkish+Airlines%22+OR+%22T%C3%BCrk+Hava+Yollar%C4%B1%22+OR+THY)+when:2d&hl=tr&gl=TR&ceid=TR:tr",
-    "Tüpraş (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=(intitle:T%C3%BCpra%C5%9F+OR+%22Dita%C5%9F%22+OR+%22Entek+Elektrik%22+OR+%22%C4%B0zmir+Rafinerisi%22+OR+%22%C4%B0zmit+Rafinerisi%22+OR+%22Star+Rafineri%22)+-Be%C5%9Fikta%C5%9F+-stadyum+-stadyumu+-stad%C4%B1+-%22T%C3%BCpra%C5%9F+Park%22+-ma%C3%A7+-konser+when:2d&hl=tr&gl=TR&ceid=TR:tr",
-    "Rafinaj Haberleri (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=(intitle:refinery+OR+intitle:refineries+OR+intitle:refiners+OR+%22refining+margins%22)+-gold+-lithium+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en",
-    "Petrol Arz-Talep (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=(OPEC+OR+IEA+OR+EIA)+(intitle:%22oil+demand%22+OR+intitle:%22oil+supply%22+OR+intitle:%22oil+market%22+OR+intitle:diesel+OR+intitle:crude)+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en",
-    "SAF & Biyoyakıt (GNews) RSS alınamadı: HTTP 503 (Service Unavailable) — https://news.google.com/rss/search?q=(intitle:%22aviation+fuel%22+OR+intitle:SAF+OR+ReFuelEU+OR+intitle:biofuel+OR+intitle:%22renewable+diesel%22)+(fuel+OR+refinery)+-site:energynow.com+-site:tradingview.com+-site:youtube.com+-site:reddit.com+-site:x.com+-site:opendataforafrica.org+when:1d&hl=en-US&gl=US&ceid=US:en"
-  ],
+  "warnings": [],
   "meta": {
-    "rss_feeds_ok": 16,
-    "rss_feeds_failed": [
-      "avherald_gnews",
-      "asn_gnews",
-      "boeing_gnews",
-      "airbus_gnews",
-      "thy_gnews",
-      "tupras_gnews",
-      "refining_gnews",
-      "oil_outlook_gnews",
-      "saf_gnews"
-    ],
-    "rss_items_fetched": 163,
-    "rss_items_used": 43,
+    "rss_feeds_ok": 25,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 294,
+    "rss_items_used": 80,
     "grounding_used": false,
     "grounding_queries": [],
     "dropped_items_no_source": 0,
-    "duration_ms": 229386
+    "duration_ms": 69150
   }
 }

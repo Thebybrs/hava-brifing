@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T06:17:20.323Z",
+  "updated_at": "2026-12-31T12:41:01.556Z",
   "latest": "2026-12-31",
   "briefings": [
     {
       "date": "2026-12-31",
       "path": "2026-12-31.json",
-      "headline": "Pentagon raporu Çin'in altıncı nesil savaş uçağını değerlendirdiğini açıkladı",
+      "headline": "FAA, Boeing 757 Uçakları İçin Acil Kanat Denetimi Emri Yayınladı; THY Airbus Siparişlerini Güncelledi",
       "counts": {
-        "commercial_aviation": 3,
+        "commercial_aviation": 4,
         "accidents_and_incidents": 3,
-        "piloting_and_ops": 2,
-        "ai_developments": 1,
-        "tupras_energy": 1
+        "piloting_and_ops": 3,
+        "ai_developments": 2,
+        "tupras_energy": 3
       },
-      "has_fatal_accident": true,
-      "max_importance": 4,
-      "generated_at": "2026-12-31T06:17:20.320Z"
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2026-12-31T12:41:01.549Z"
     },
     {
       "date": "2026-12-30",
