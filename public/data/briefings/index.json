@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T06:15:16.373Z",
-  "latest": "2026-12-30",
+  "updated_at": "2026-12-31T06:17:20.323Z",
+  "latest": "2026-12-31",
   "briefings": [
+    {
+      "date": "2026-12-31",
+      "path": "2026-12-31.json",
+      "headline": "Pentagon raporu Çin'in altıncı nesil savaş uçağını değerlendirdiğini açıkladı",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 3,
+        "piloting_and_ops": 2,
+        "ai_developments": 1,
+        "tupras_energy": 1
+      },
+      "has_fatal_accident": true,
+      "max_importance": 4,
+      "generated_at": "2026-12-31T06:17:20.320Z"
+    },
     {
       "date": "2026-12-30",
       "path": "2026-12-30.json",
