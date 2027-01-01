@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:48:49.441Z",
+  "window": {
+    "from": "2026-12-31T06:47:32.866Z",
+    "to": "2027-01-01T06:47:32.866Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "THY A350 siparişlerini güncellerken Air Europa ortaklığı 2027'ye ertelendi",
+  "tldr": [
+    "THY, A350 siparişlerinde partiyi -1000 varyantına çevirdi ve A350F kargo siparişini genişletti.",
+    "THY'nin Air Europa hisse alım takvimi, onay süreçleri nedeniyle resmi olarak 2027'ye ertelendi.",
+    "FAA, ABD merkezli 40 adet Boeing 757 uçağı için acil kanat çatlağı denetim emri yayımladı.",
+    "ABD'de imzalanan yeni yasayla FAA pilotlar için kabul edilebilir ilaç listesi yayımlayacak."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Turkish Airlines, A350 siparişlerinde -1000 ve A350F varyantlarına yöneldi",
+        "summary": "Türk Hava Yolları, mevcut Airbus A350 siparişlerinin bir bölümünü -1000 varyantına dönüştürürken, A350F kargo uçağı siparişini de genişletti. Bu hamle, havayolunun geniş gövde filosunu ve kargo kapasitesini güçlendirme stratejisinin bir parçası olarak öne çıkıyor.",
+        "why_it_matters": "THY'nin filo planlamasındaki bu değişiklik, uzun menzil kapasitesi ve kargo operasyonlarının operasyonel optimizasyonunu doğrudan etkiler.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Turkish Airlines",
+          "Airbus",
+          "A350-1000",
+          "A350F"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Turkish Airlines",
+          "Airbus",
+          "Airbus A350-1000",
+          "Airbus A350F"
+        ],
+        "id": "38d8ad4722",
+        "sources": [
+          {
+            "name": "FlightGlobal",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQWhuRHdLWVZWZ1RrY0dXZEFucVlhdmRxTzlHZk9hSzNZZkFGTzA1VVkycVlaeTBQWTZrVlp3ZTB1akVRaUJtVGpKNV9DczZ2VXd5NUVXNG4zS0hCb3ltVnU1WTduMEllenJ0ZS1hT3VHeXp3amQ4MW9md3FXS3IzRVVYZFA2UjZBQ0tYTDZQaWJ4OGRBOVlaMEJFMXhPdFZjY3l3MDBpbXp3RDJublRKaFJ3c01xTE04dzVsTEpGU0xnb1E?oc=5",
+            "published_at": "2026-12-31T19:18:50.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "THY'nin Air Europa hisse edinim takvimi 2027'ye ertelendi",
+        "summary": "Türk Hava Yolları'nın Air Europa hisse alım yatırımı ve ortaklık kapanış işlemleri resmen 2027 yılına ertelendi. İspanya ve 16 ülkeden onay alınmasına rağmen Brüksel'in rekabet incelemelerinin sürdüğü bildirildi.",
+        "why_it_matters": "THY'nin stratejik ortaklık ve büyüme takvimindeki kaymalar, uluslararası yatırım planlamasını yakından ilgilendirir.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "Turkish Airlines",
+          "Air Europa",
+          "M&A"
+        ],
+        "subcategory": "market_finance",
+        "entities": [
+          "Turkish Airlines",
+          "Air Europa"
+        ],
+        "id": "12c82a0dc5",
+        "sources": [
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXFaVUtIQlU2QzlTVDZzQ25iX3dPN3FBXzBDWkIxT05SUDgwWWhaeDFYcHFQTlRWMzdDaXpURk9aS1RWUE9EZzBZM28zWmpST2hsVC1SMURmZ2Z3ZXZWSERDZENxMGdlRDRFMmJmcTExd0FFODlvTTBkcDNVamZaWktuT29jQkZlYnRDaWNHWW1IcVlkc1llTzltbnRXNE1oN1RIN1BHOXo2aXFnT2g5aktVeURQWUI3bGRxZVh5bmFmdklEV2xz?oc=5",
+            "published_at": "2026-12-31T16:45:45.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcGlzUnIxcDBzclk1QlEybVE4b3c4alBVYlZDRHVTOXI1S043ZGxqbnJFX3VKSUxBdXFBLXdnNFIyUW9nTVUyZWJ3dDVTNTVLZVNfZjMxTFRObExDcGhhY0xxM1lBUzlic0NnbV9Vb2ZRbDJUd0xxS09SckV4MWkwQVh3Z2pzcmZ2eGNTMlVTcGxUNTNuQ0RndkFHSU9KVnAxamhHZ284anBCdDlhY2ZnZjFleG90SjNYdWRMb2VFX0Y5RnYzb2NRbkVjWGJzWEo5SnNDeHFrUVM0LVc0cDlKQUZMdHJveEVBTzJaaTJn?oc=5",
+            "published_at": "2026-12-31T16:08:28.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Türk Hava Yolları / THY (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUNyTUdlVkpNTVNWYzlhd1cwZVNJS0g4NkRMOERmWmQzNE8xaEFIQ0RnOV9lVjUzV3F1N0pWREFsV2VCZDZ3dVBubEQ4UzRXT09mTzRxbWs3SnBmRVlEcEtySTJJZEFnZDhIdzlxSUhwSHVEMGh4WWxlS2o2LTNOZTNGVmpZS0pDcF9qSEJYVW5jR0hadV8xeUNadHg0RUxoc25sTnd6dHEtUFpFVE51T2VuT3huV3PSAbcBQVVfeXFMTXlDck1HZVZKTU1TVmM5YXdXMGVTSUtIODZETDhEZlpkMzRPMWhBSENEZzlfZVY1M1dxdTdKVkRBbFdlQmQ2d3VQbmxEOFM0V09PZk80cW1rN0pwZkVZRHBLckkySWRBZ2Q4SHc5cUlIcEh1RDBoeFlsZUtqNi0zTmUzRlZqWUtKQ3BfakhCWFVuY0dIWnVfMXlDWnR4NEVMaHNubE53enRxLVBaRVROdU9lbk94bldz?oc=5",
+            "published_at": "2026-12-31T15:05:16.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA'dan ABD merkezli 40 adet Boeing 757 için acil kanat çatlağı denetim emri",
+        "summary": "FAA, belirli kanat ucu tipine sahip ABD merkezli 40 adet Boeing 757 uçağı için acil kanat çatlağı denetimleri talep etti. Otorite, uçakların bu gerekçeyle yere indirilmediğini ancak operasyonel güvenlik için planlı kontrollerin şart olduğunu vurguladı.",
+        "why_it_matters": "Boeing 757 filolarında yapısal bütünlüğün korunması, SOP ve maintenance programları açısından kritik önem taşır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "Boeing 757",
+          "AD",
+          "Wing Cracks"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Boeing 757 operatörleri, ilgili kanat ucu konfigürasyonuna sahip gövdeler için acil AD bültenindeki muayene periyotlarını ve limitlerini titizlikle takip etmelidir.",
+        "id": "9928f21eb4",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUlFBVElsQ0oxYXNSVmszenVKYXBBdzhQUFlLeFNNXzhzVFdnbGJ6NXdNajk2cW9kNzlfMVlIdG9GTDItcUZfUnB3N0I4aURFUHZKdHF5c0tBTkdQVlZqXzhvVFlyM1BiMUV4WTlVY081ajBtX1BtSFB4ZW43eGVoT3MxSGNTa0NoNkE?oc=5",
+            "published_at": "2027-01-01T04:03:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDBHWFdwY2xkNUtaTWNNSUNJeWYzUzdEYUpaM2VnQmQwLVgwRHJsWnFQbGdtcEhVQnNBVkVJWURhalJEOF83OXh2Q1NMczFES2lCeWdsaWdqRUdBZDRWVXp4aWd0cG16anFhLV9mQU5ncnZmekhlZkJUWlE1WmpFMnY5UElaX2U1ZTV2bXhIR1dSaVZ6OHVaNk1SakJZRHhqZk0yYno5VDJQd2YzZHV3?oc=5",
+            "published_at": "2026-12-31T16:03:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "ABD'de yeni yasa FAA'nın pilotlar için kabul edilebilir ilaç listesi yayımlamasını zorunlu kıldı",
+        "summary": "Başkan Donald Trump tarafından imzalanan Aviation Medication Transparency Act of 2026 yasası, FAA'nın pilotlar tarafından kullanımına izin verilen reçeteli ve reçetesiz ilaçların kapsamlı bir listesini yayımlamasını zorunlu hale getirdi.",
+        "why_it_matters": "Medical sertifikasyon süreçlerinde havacılık tıbbı ve pilotlar için yasal netlik sağlar.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "Medical",
+          "Regulation"
+        ],
+        "subcategory": "regulation",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Pilotlar, uçuş öncesi ilaç kullanım uygunluğunu FAA'nın güncellenen resmi referans listesinden doğrulayarak EASA/FAA medical uyumluluğunu güvence altına almalıdır.",
+        "id": "1df51861f3",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/new-law-faa-pilot-medication-list/",
+            "published_at": "2026-12-31T20:39:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [],
+    "tupras_energy": [
+      {
+        "headline": "Tüpraş iştirakinin gemisi T. Florya Türk Loydu'ndan klas sertifikası aldı",
+        "summary": "Ditaş denizcilik faaliyetleri kapsamında yer alan T. Florya gemisi, Türk Loydu'ndan klas sertifikası almaya hak kazandı. Gelişme, deniz operasyonları ve taşımacılık standartlarının tescili açısından önem taşıyor.",
+        "why_it_matters": "Tüpraş'ın lojistik ve denizcilik operasyonlarının emniyet ve uygunluk standartlarını doğrudan destekler.",
+        "importance": 2,
+        "confidence": "confirmed",
+        "tags": [
+          "Tüpraş",
+          "Ditaş",
+          "Türk Loydu"
+        ],
+        "subcategory": "tupras",
+        "entities": [
+          "Tüpraş",
+          "Ditaş",
+          "Türk Loydu"
+        ],
+        "planning_impact": "Denizcilik filosu varlıklarının klas sertifikasyon süreçlerinin tamamlanması, hammadde ve ürün sevkiyatlarının operasyonel sürekliliğini güvence altına alır.",
+        "id": "1b45e6c759",
+        "sources": [
+          {
+            "name": "Tüpraş (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDdfQ1c0SFBqMWFKMTZVVjNiUWk5MHU2OGJzY0hrSWtNWEcxVEhVb3RRaXFrZmNiSVVmZlJ3dHNDZW4yRm5xUFZHRUJwOGo1Z1pXenU2Z0pKdjRIa0xQZUJUaGZMTGIwZFhCZGtlN0JQMmRBeXJHRUk3dHdMZHBNbmNhRWZCQU1Fc1HSAZoBQVVfeXFMUF9MWmhZZWtzYTNRUzNRaUZGX24tSXE0U2s2Q1N2UEFtSFdJT1dWR3ZlVXkyTFRVNXZjYVg2YXNvZFhHWGpSSUd5NTBuWEFpSWtJbkJFd3dLdjY5bWNVbVdOVjRrVjM2NTY3S1lTclctMXEwX3lIM2tYMXZGbjdyY2RNVjAtZVBELW9KMmZLNlRnNm4xelNMaDh6Zw?oc=5",
+            "published_at": "2026-12-31T07:22:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Hacker News (AI) RSS alınamadı: This operation was aborted"
+  ],
+  "meta": {
+    "rss_feeds_ok": 24,
+    "rss_feeds_failed": [
+      "hn_ai"
+    ],
+    "rss_items_fetched": 279,
+    "rss_items_used": 79,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 76577
+  }
+}

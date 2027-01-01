@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T12:41:01.556Z",
-  "latest": "2026-12-31",
+  "updated_at": "2027-01-01T06:48:49.446Z",
+  "latest": "2027-01-01",
   "briefings": [
+    {
+      "date": "2027-01-01",
+      "path": "2027-01-01.json",
+      "headline": "THY A350 siparişlerini güncellerken Air Europa ortaklığı 2027'ye ertelendi",
+      "counts": {
+        "commercial_aviation": 2,
+        "accidents_and_incidents": 0,
+        "piloting_and_ops": 2,
+        "ai_developments": 0,
+        "tupras_energy": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 4,
+      "generated_at": "2027-01-01T06:48:49.441Z"
+    },
     {
       "date": "2026-12-31",
       "path": "2026-12-31.json",
