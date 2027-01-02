@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T06:48:49.446Z",
-  "latest": "2027-01-01",
+  "updated_at": "2027-01-02T06:04:01.972Z",
+  "latest": "2027-01-02",
   "briefings": [
+    {
+      "date": "2027-01-02",
+      "path": "2027-01-02.json",
+      "headline": "JetBlue Airbus A320 Fort Lauderdale Havalimani'nda burun dikmesi arızasıyla acil iniş yaptı",
+      "counts": {
+        "commercial_aviation": 3,
+        "accidents_and_incidents": 1,
+        "piloting_and_ops": 2,
+        "ai_developments": 1,
+        "tupras_energy": 1
+      },
+      "has_fatal_accident": false,
+      "max_importance": 5,
+      "generated_at": "2027-01-02T06:04:01.968Z"
+    },
     {
       "date": "2027-01-01",
       "path": "2027-01-01.json",

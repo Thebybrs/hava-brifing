@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:04:01.968Z",
+  "window": {
+    "from": "2027-01-01T06:03:01.487Z",
+    "to": "2027-01-02T06:03:01.487Z"
+  },
+  "model": "gemini-flash-lite-latest",
+  "headline": "JetBlue Airbus A320 Fort Lauderdale Havalimani'nda burun dikmesi arızasıyla acil iniş yaptı",
+  "tldr": [
+    "JetBlue'ya ait bir Airbus A320, hidrolik arızası ve burun dikmesinin açılamaması nedeniyle Fort Lauderdale'de acil iniş yaptı.",
+    "FAA, gövde çatlakları bulgularının ardından ABD merkezli Boeing 757-200 uçakları için acil kanat denetim talimatı yayımladı.",
+    "Airbus, 2026 yılında en az 830 ticari uçak teslimatı gerçekleştirdiğini açıkladı.",
+    "EPDK, 2027 yılı için Emisyon Ticaret Sistemi Piyasası spot işlem ücretini ton başına 4 lira olarak belirledi."
+  ],
+  "categories": {
+    "commercial_aviation": [
+      {
+        "headline": "Airbus 2026 yılında en az 830 ticari uçak teslimatı gerçekleştirdi",
+        "summary": "Ön verilere göre Airbus, 2026 yılı boyunca küresel çapta en az 830 ticari uçak teslimatı tamamladı. Şirket, Aralık ayındaki yoğun teslimat baskısını azaltmaya yönelik stratejiler üzerinde çalışırken, pazar payı ve sipariş defteri rekabetindeki konumunu korumaya devam ediyor.",
+        "why_it_matters": "Üreticinin yıllık üretim temposu ve tedarik zinciri sağlığı, havayolu filo planlamaları açısından doğrudan kritik önem taşır.",
+        "importance": 4,
+        "confidence": "preliminary",
+        "tags": [
+          "Airbus",
+          "Deliveries",
+          "Commercial Aviation"
+        ],
+        "subcategory": "airbus",
+        "entities": [
+          "Airbus"
+        ],
+        "id": "4f90edf6c3",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzNZLWg5QmZoalJSamt3QS1EakdoRXFtb0F5NklYbDJFUmxrMFhlajFYZlJLZFNydVhOZ1Q3elNqeTVPNnAyaHRETlZBbURkYlI5amxoM2pnOFdodld1eTYwSHk2ZzNjSGtkOEdtX2xkX2VBTDFQMEkwMFN3VkgyRXVMZE0wa09tT0c2MDNDczNyaFUtZ0VWdDhJY2hPZnhKdUJ2M1BzYm1oOGxBSmlCMDBMVQ?oc=5",
+            "published_at": "2027-01-01T15:17:32.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdGhHYTlTREJOUWxHNXU4T3o1WUNCcTlmTkpUazV0djNzTUVQTE4yQUZLNlZjd2FzTkRTbEtGTVIxUFlieEpnVFRuSHJpbXdncUs3X0pUN1Y2U3kxamxjLWFuQ0RWcWxpdk1sZ0ZGVUpGa2dTYlE?oc=5",
+            "published_at": "2027-01-01T15:10:00.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT2sxekJKRko1N1FtdWc5dHBCMlVPanhicGVuMjh0Mzl2RmVJWnU4VnBHQU1Edm9DTGFFUTlQMmtoVlNPU1c2U0FORDhsajdhZndueEF1V3E4X0piNzQ3aXdxS250UVZyZ1lpYzB0d1BpWVhLM1c5MUpfYmgzS0lwVGtnandYdG4xNV80?oc=5",
+            "published_at": "2027-01-01T11:43:57.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Indigo, 8 adet Airbus uçağı alımı için Citi ile finansman anlaşması imzaladı",
+        "summary": "Hintli havayolu şirketi Indigo, 8 adet Airbus uçak alımını finanse etmek üzere Citi ile 328 milyon dolarlık kredi ve finansman anlaşması imzaladı. Bu finansman hamlesi, taşıyıcının genişleme stratejisi kapsamındaki filo yatırımlarını destekleyecek.",
+        "why_it_matters": "Büyük ölçekli filo finansman yapıları, küresel havacılık finans piyasalarının likidite durumunu gösterir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Indigo",
+          "Airbus",
+          "Finance"
+        ],
+        "subcategory": "market_finance",
+        "entities": [
+          "Indigo",
+          "Airbus",
+          "Citi"
+        ],
+        "id": "4c30cd47c9",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNnJ2WWFSOHhFeElVQWpiX0xUVUlfejl3RERKRENlbVJEM2poOThpaE9pb3pPZV82UWxaQzhyYlJrMFFjVTZBeFNVTzcwbEhUcy1Jb0x0QXhwc0w3N2FMQVVlVHRCSUNmamU0akt5X0JaV1Z1WDdPYUNnNmJTX0RGdG16NGNJLTloWUszdUgySWhaQ014RnZEenV3Vm13c0VDMTlzMXpkbw?oc=5",
+            "published_at": "2027-01-02T04:48:04.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "Icelandair, Boeing 757 ve 767 filolarını 6 Ocak 2027'de emekliye ayırıyor",
+        "summary": "Icelandair, uzun yıllardır omurgasını oluşturan Boeing 757 ve Boeing 767 tipi uçaklardan oluşan dar ve geniş gövdeli filosunu 6 Ocak 2027 tarihi itibarıyla operasyondan çekerek emekliye ayıracağını duyurdu.",
+        "why_it_matters": "Köklü uçak tiplerinin operasyondan çekilmesi, ikinci el pazarını ve havayolunun operasyonel verimlilik dönüşümünü etkiler.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "Icelandair",
+          "Boeing 757",
+          "Fleet Retirement"
+        ],
+        "subcategory": "airline_fleet",
+        "entities": [
+          "Icelandair",
+          "Boeing 757",
+          "Boeing 767"
+        ],
+        "id": "ee212e95bf",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzd6S1gzQTNZamRKcXEzcC05eVBfdUN5OC01a0lwOUprYXhIeGxwVlZCeHFSeEdyR0dlRGFLcWtUdm9nT1ctUk1vcXNQOVRtakpENnNRakFIYzdSREFId3dwV2ZiM192Uk50OG9neFdjeGtCb3NGbG1iSlY1TWJQOXpzTXpQQ1E2YWNNTmlzWlVLNE1OSnh3a3dadDd1NktXb3hrTA?oc=5",
+            "published_at": "2027-01-01T23:03:36.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "accidents_and_incidents": [
+      {
+        "headline": "JetBlue Airbus A320 Fort Lauderdale'de burun dikmesi olmadan acil iniş yaptı",
+        "summary": "JetBlue Airways'e ait Airbus A320-232 (N536JB) yassı/hidrolik arızası nedeniyle Fort Lauderdale–Hollywood International Airport (FLL) havalimanına burun dikmesi (nose gear) açılmadan acil iniş gerçekleştirdi. Olay sonrası uçak pist üzerinde acil tahliye slaytları ile boşaltıldı, en az beş kişi hastaneye kaldırıldı.",
+        "why_it_matters": "Hidrolik sistem arızaları ve iniş takımı acil durum prosedürleri, kokpit ekibinin QRH yönetimi ve CRM uyumunun hayati önemini gösterir.",
+        "importance": 5,
+        "confidence": "confirmed",
+        "tags": [
+          "JetBlue",
+          "Airbus A320",
+          "Emergency Landing",
+          "Gear Failure"
+        ],
+        "occurrence_class": "serious_incident",
+        "occurred_at_utc": "2027-01-01T22:00:00Z",
+        "location": "Fort Lauderdale, KFLL, ABD",
+        "aircraft_type": "Airbus A320-232",
+        "registration": "N536JB",
+        "operator": "JetBlue Airways",
+        "flight_number": null,
+        "flight_phase": "landing",
+        "occupants": 141,
+        "fatalities": 0,
+        "injuries": 5,
+        "technical_findings": [
+          "Hydraulic issue",
+          "Nose gear fails to extend"
+        ],
+        "operational_findings": [
+          "Emergency slide evacuation",
+          "Fort Lauderdale airport emergency response"
+        ],
+        "investigation_status": "ongoing",
+        "investigating_authority": "NTSB",
+        "id": "e94864d2bf",
+        "sources": [
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFZxa216UjZiUDczOWFTSUFjN3RUSXNaaWdDdmlOcS12T1dFN094aXJhVzhya04xUDY5T2thOWlfc0kwcVV0Z2pXR0h6bnhVaVB3ZEN5dkEwUVpGMnlvWU9OeVJxay1lOHF1SmZzSUEtcU13TzU1b21SOWZNOXNVU2pnc2FGVGVPYXRN0gGTAUFVX3lxTE5TQm9DWDhrSlVuY2ViQllmN2pzeGxoc0JlOXVGU2U3V1oyYTNvZnBzdldTVnJ1UkpHYmNuTG5FYlhXNWhxX0NFWUI2UlFqNGQ3TG91WUk1Q2M3Z2NlczZqWWdVZktUbUM2ZUNDemxaclR6QWpnSUJWUjgwTUhFUkg0N2NudGNPZEczTV9tcURndk1yUQ?oc=5",
+            "published_at": "2027-01-02T04:09:31.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ1JxN3VmVEloLUp6aE1BQzdWclRYSjV6MDMxYW9PcmdhbUJxdEJqbGNreXhwYjcta0xvWGczUzQ4Q2JNQThNVU9MVEVSdDUtV01XUXVKcXY5SERBVW0tek1YaWRwSzNxdVdyMEpsOVhKWUE4Y3NXbmV1R2ViOFZ3eE52VkpoUWYwdWZuN0tJaVRfcDkzbTdGVlA2X1FJQ0tSd2JOcDR2aW80UFlOV2NheUJzT1h1S0dyMEgtQzN3Mmp3SXA0RHJWZXZSalh2SU1RWGp2M2ZnZFBzLTVZYXljeklZd1dHX0RmR1Z3cE9PWQ?oc=5",
+            "published_at": "2027-01-02T00:50:28.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNVA2d0JFY2lSYUs1LUpDOEhFUmJNWnM4U3o2U3JTZEJkZWtrY3dqRXMtNnVRNXpvMVlvZU5RZFhuOHJaYklyd2JKWFNrMWYzX2pEZmY0dDZnZ3Q5T0lWLUs0bEdOcXlpNXY4dXdrTGtlbUhva2ktR3FGS2Vra1lkWkhKamY5SkFGNUwwUzdaclJJSkZsU1NESGhoZnp5MnQ5bTRUYlk2SWFZLUZmQXhqeFFzdXZncmhhSUcyQUo4aXR4Wi1zMF9QaUVwZno5VDNhU0ZoeERLaF90cmpzdGtGbg?oc=5",
+            "published_at": "2027-01-02T00:28:35.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Airbus News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUluRHRyZmVuZ1NQZzFtZ2pnU3otSGt6Q3plNW4zSFh3V3Y0Zk1vbEowN09CMlQtQTl0QU8xVktLNHRkWlBPREhXSERyRHpQZ09SbDJUXzJ2eTBmdkJZcDZoS0pYejJvWFRmSkhRQXN3TzlKcF9VSXlBYzAzQmNhb0pCMmFUSWd0X2tldzRDN0hwcnFEMTl4ZWVQNklBZExVQWVnN1pQdGVQNlBMcjl4V0lndkZvblZYM0E?oc=5",
+            "published_at": "2027-01-01T23:09:33.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "piloting_and_ops": [
+      {
+        "headline": "FAA, kanat çatlağı bulguları nedeniyle Boeing 757-200 için denetim emri yayımladı",
+        "summary": "FAA, tespit edilen kanat çatlakları sonrasında ABD merkezli Boeing 757-200 uçakları için acil kanat yapısı denetim talimatı çıkardı. Operatörlerin uçuş emniyeti adına belirlenen periyotlarda detaylı NDT (tahribatsız muayene) yapması zorunlu kılındı.",
+        "why_it_matters": "Yapısal yorgunluk ve AD uyumluluğu, filo airworthiness (uçuşa elverişlilik) statüsü için kritik operasyonel sınırlamalardır.",
+        "importance": 4,
+        "confidence": "confirmed",
+        "tags": [
+          "FAA",
+          "Boeing 757",
+          "Airworthiness Directive",
+          "Inspection"
+        ],
+        "subcategory": "safety_alert",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Boeing 757 filosu işleten ekiplerin AD bültenindeki yapısal kontrol zaman çizelgelerine ve NDT prosedürlerine tam riayet etmesi gereklidir.",
+        "id": "09032446a4",
+        "sources": [
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWdkVkRQbEFFN19SYkNEa2lKWWxDbVRhYXNhRVVQb0d0dHN4WHZKdFotcFZwQzB5SW1pUnVDT1c2ck8yREJER2VtUV9ac1RHMW1jY2pLaTYwelhwX2hUX2ludVRjV1pRLTlCdnltSFNlRjJ6R29Yc3NTVEo0WEViVzJvRjg0OV9mNnZaZVFaWXd2a0FKZlJn?oc=5",
+            "published_at": "2027-01-02T05:02:20.000Z",
+            "origin": "rss"
+          },
+          {
+            "name": "Boeing News (GNews)",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOajltSzlFZ1c2cTVESkQ3Mm5UejZkUEYzZUVrbzNXN3lCZENrTG1Xalk1a0tjajZiMlY2TTdJczJ1SEtoN2lQNDdEYmpOOHdZbHY3cHFpU25xRUlfcl8zVDFPSms5RXB4UTF4YmJpR290VEJsRjBKU2ZmTno5SHc0S3ZWM0NnZUdwOFBrb1hQNWJtSVFydThJWkMydTI3azdiQmt3dlN6X1NDUDRZMHkyalRoSFU1MUU1Q2JBMFBoaUtabnfSAdcBQVVfeXFMTzB0M01zZ1VCUEp2NFp1ZGdhdlBBV2J6RGtfdFd2c0JlMFZocnhpVlc5d3AtbWhzNWFUcXpEcVdCWHFGbXliYlE4OWlSX0RDWUN1T0lnUHVUd2xSYm9mVkRXX25yZXp0X2U4cjZmUHBiNUwwNFJZQ0NfemZWcE1QN0ZlcWRBbXN1NVlnUFhWVy1JaVhxOHZOY3pDZjJneDFaMXQyMVdaQUxoUnl5dW9oYmRyUGhfM1R3Vjd2VWRGVm40Q1Z3NndjSENHMDJxRl9DcEo2cW9sWGM?oc=5",
+            "published_at": "2027-01-01T08:00:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      },
+      {
+        "headline": "United pilotları Miami Havalimanı'nda frenleme koşullarından endişe duydu",
+        "summary": "United Airlines'a ait bir Boeing 737 ekibi, hafif yağmur altında Miami International Airport Runway 8L pistine iniş yaptıktan sonra frenleme koşullarının yetersizliğinden endişe duyduklarını ATC'ye bildirdi. Aynı pistte daha önce bir FedEx kargo uçağı runway excursion yaşamıştı.",
+        "why_it_matters": "Islak pist performans hesapları, akvaplaning riskleri ve braking action raporlaması düşük görüş ve yağışlı operasyonlarda hayati öneme sahiptir.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "United Airlines",
+          "Boeing 737",
+          "Runway Condition",
+          "Braking"
+        ],
+        "subcategory": "sop_procedures",
+        "regulators": [
+          "FAA"
+        ],
+        "operational_takeaway": "Islak pist operasyonlarında Landing Distance Assessment (iniş mesafesi değerlendirmesi) ve RCR (Runway Condition Reading) raporları yakından takip edilmelidir.",
+        "id": "4224fbea3d",
+        "sources": [
+          {
+            "name": "AVweb",
+            "url": "https://avweb.com/aviation-news/united-pilots-question-braking-miami-runway/",
+            "published_at": "2027-01-01T17:53:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "ai_developments": [
+      {
+        "headline": "Hacker News tartışmalarında AI kodlama ajanları ve araç kilidi endişeleri öne çıktı",
+        "summary": "Yazılım geliştirme ekosisteminde, 2026 yılı boyunca AI kodlama ajanlarının iş altyapısının vazgeçilmez bir parçası haline geldiği ancak satıcı kilitlenmesine (AI vendor lock-in) karşı alternatif açık araç arayışlarının arttığı tartışılıyor.",
+        "why_it_matters": "Yazılım mimarları ve geliştiriciler için iş akışında bağımlılık yönetimi ve veri güvenliği stratejik riskler barındırır.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "AI",
+          "Developer Tools",
+          "Lock-in"
+        ],
+        "subcategory": "dev_tools",
+        "entities": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "developer_impact": "Geliştiriciler, tek bir LLM sağlayıcısına bağımlı kalmamak için soyutlama katmanları ve open-weights modellere yönelmektedir.",
+        "id": "f936d1e7b9",
+        "sources": [
+          {
+            "name": "Hacker News (AI)",
+            "url": "https://news.ycombinator.com/item?id=51147014",
+            "published_at": "2027-01-01T14:12:19.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ],
+    "tupras_energy": [
+      {
+        "headline": "EPDK, 2027 Emisyon Ticaret Sistemi Piyasası spot işlem ücretini belirledi",
+        "summary": "Enerji Piyasası Düzenleme Kurumu (EPDK), Emisyon Ticaret Sistemi Piyasası'nda 2027 yılı boyunca geçerli olacak maliyetleri duyurdu. Buna göre spot işlemlerde ton karbondioksit eşdeğeri başına 4 lira alınacak, yıllık katılım ücreti ise 150 bin lira olarak uygulanacak.",
+        "why_it_matters": "Karbon maliyetleri ve ETS regülasyonları, rafineri operasyonları ile uzun vadeli karbon yönetimi bütçelemesini doğrudan etkiler.",
+        "importance": 3,
+        "confidence": "confirmed",
+        "tags": [
+          "EPDK",
+          "Carbon Market",
+          "ETS",
+          "Regulation"
+        ],
+        "subcategory": "regulation_carbon",
+        "entities": [
+          "EPDK",
+          "Tüpraş"
+        ],
+        "planning_impact": "Karbon fiyatlandırma mekanizmaları, rafineri süreçlerinde sera gazı emisyonlarının azaltılması ve birim maliyet hesaplamalarına entegre edilmelidir.",
+        "id": "1685368f49",
+        "sources": [
+          {
+            "name": "Enerji Günlüğü",
+            "url": "https://www.enerjigunlugu.net/epdk-karbon-piyasasi-ucretlerini-belirledi-71241h.htm",
+            "published_at": "2027-01-01T12:36:00.000Z",
+            "origin": "rss"
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "rss_feeds_ok": 25,
+    "rss_feeds_failed": [],
+    "rss_items_fetched": 294,
+    "rss_items_used": 80,
+    "grounding_used": false,
+    "grounding_queries": [],
+    "dropped_items_no_source": 0,
+    "duration_ms": 60482
+  }
+}
